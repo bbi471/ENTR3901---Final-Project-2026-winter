@@ -1,0 +1,12 @@
+{
+  "asset": "public/brand/social-share-card.png",
+  "width": 1200,
+  "height": 630,
+  "headline": "Find the right story for your game.",
+  "supporting_copy": "Turn community signals into a strategy your team can review and approve.",
+  "composition": "Logo and wordmark at top left; headline prominent; original illustration of a game community conversation becoming a content plan on the right.",
+  "colors": {"text":"#102A43","background":"#F7F9FC","action":"#006D77","decorative":["#A33B20","#F6C453"]},
+  "alt": "GameWiseMatch helps game teams turn community signals into a content strategy they can review and approve.",
+  "image_prompt": "Create an original 1200x630 social share card for fictional GameWiseMatch. Use the supplied original logo, the exact headline 'Find the right story for your game.' and supporting copy 'Turn community signals into a strategy your team can review and approve.' Show a clear illustration of game-community signals becoming a four-week content plan. Use navy text, pale background, teal action accent, restrained coral and yellow. Ensure readable text and strong contrast.",
+  "negative_prompt": "No real game artwork, logos, characters, screenshots, real people, fake metrics, garbled text, watermark."
+}

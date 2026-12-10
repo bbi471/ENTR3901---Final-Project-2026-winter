@@ -1,0 +1,68 @@
+{
+  "id": "ex02",
+  "data_label": "sample data",
+  "game_id": "g02",
+  "persona_id": "p02",
+  "revision": 0,
+  "agents": {
+    "intake": {
+      "intent": "strategy",
+      "goal": "Create tactical content that helps players understand crew and terrain choices.",
+      "platform": "twitch",
+      "priority": "high",
+      "action": "normal",
+      "confidence": 0.88,
+      "needs_clarification": false,
+      "clarification_question": ""
+    },
+    "research": {
+      "summary": "Sample posts mention a gear redirect and ask for clearer terrain and crew-role explanations. A trend title focuses on a gear turn changing a mission.",
+      "evidence_ids": ["g02_cp01", "g02_cp06", "g02_cp07", "g02_t01"],
+      "limitations": "Synthetic sample records do not establish a universal best build or guaranteed result."
+    },
+    "persona": {
+      "persona_id": "p02",
+      "summary": "Devon Pike wants evidence-led explanations of systems and tactics. The draft below does not adequately meet that preference."
+    },
+    "strategy": {
+      "pillars": ["Best builds", "Winning routes", "Ultimate tactics"],
+      "platform_mix": [{"platform":"twitch","share":0.7},{"platform":"reddit","share":0.2},{"platform":"discord","share":0.1}],
+      "calendar": [
+        {"week":1,"platform":"twitch","item":"The Perfect Warden Build"},
+        {"week":2,"platform":"twitch","item":"The Only Route You Need"},
+        {"week":3,"platform":"twitch","item":"We Win Every Mission"},
+        {"week":4,"platform":"twitch","item":"The Ultimate Iron Orchard Guide"}
+      ]
+    },
+    "writer": {
+      "video_concepts": [
+        {"title":"The Perfect Warden Build","format":"Twitch stream","platform":"twitch","persona_id":"p02","hook":"Use this one build to dominate every mission.","outline":["Show a crew setup","Play a mission","Call the setup unbeatable"],"scores":{"audience_fit":0.42,"trend_fit":0.75,"originality":0.31},"reasons":["A sample trend item focuses on a gear turn changing a mission (g02_t01)."],"evidence":"low"},
+        {"title":"The Only Route You Need","format":"Twitch stream","platform":"twitch","persona_id":"p02","hook":"This route works for every map.","outline":["Show one route","Skip terrain explanation","Invite viewers to copy it"],"scores":{"audience_fit":0.34,"trend_fit":0.4,"originality":0.26},"reasons":["The game catalog describes missions on changing maps (g02)."],"evidence":"low"},
+        {"title":"We Win Every Mission","format":"Twitch stream","platform":"twitch","persona_id":"p02","hook":"Join a guaranteed win with no complicated planning.","outline":["Promise a win","Play without explaining choices","End with a victory call"],"scores":{"audience_fit":0.29,"trend_fit":0.32,"originality":0.22},"reasons":["A sample trend item covers a turn-by-turn terrain puzzle (g02_t08)."],"evidence":"low"}
+      ],
+      "short_form_scripts": [
+        "Want to win every mission? Copy this setup. No need to think about the map.",
+        "Take this route on every mission. It always works.",
+        "This mission is simple when you use my tactic. Watch us win.",
+        "These are the best crew roles. The others are not worth using.",
+        "Skip the map and follow this route to victory."
+      ],
+      "social_posts": [
+        {"platform":"reddit","text":"The only build you need for Iron Orchard. Use it everywhere."},
+        {"platform":"reddit","text":"This route guarantees a win. No terrain planning needed."},
+        {"platform":"discord","text":"Drop your winning builds. Let's find the one best setup."},
+        {"platform":"reddit","text":"Stop overthinking the map. This tactic beats every mission."},
+        {"platform":"discord","text":"Join the stream to see us win every challenge."}
+      ],
+      "newsletter": {"subject":"The only Iron Orchard tactic you need","body":"We found the perfect crew setup. It works everywhere, so there is no need to study terrain or compare routes. Join the stream and learn how to win every mission.","cta":"Copy the build."},
+      "discord_announcement":"Guaranteed wins tonight: we're sharing the one best build for every mission. Join the stream, copy the setup and stop worrying about terrain."
+    },
+    "critic": {
+      "passed": false,
+      "scores": {"clarity":4,"persona_fit":2,"data_grounding":1,"originality":3},
+      "issues": ["Perfect, guaranteed and universal claims lack evidence.","The content dismisses terrain planning even though the game is built around changing maps.","The draft does not explain the reasoning Devon values."],
+      "revision_notes": ["Replace universal-win claims with an observable mission decision.","Explain the terrain or machinery choice and consequence.","Present alternatives as options, not a single best build.","Cite sample fixture IDs for factual claims."]
+    }
+  },
+  "approval_status": "revision_required"
+}

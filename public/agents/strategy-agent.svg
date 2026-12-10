@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-labelledby="t d">
+  <title id="t">Strategy Agent</title><desc id="d">A compass pointing toward a four-part plan.</desc>
+  <rect x="4" y="4" width="120" height="120" rx="32" fill="#102A43"/>
+  <circle cx="54" cy="57" r="31" fill="none" stroke="#fff" stroke-width="7"/>
+  <path d="m68 40-9 25-22 10 10-23z" fill="#006D77"/><circle cx="54" cy="57" r="5" fill="#F6C453"/>
+  <rect x="80" y="75" width="29" height="29" rx="6" fill="#fff"/>
+  <path d="M87 84h15M87 91h15M87 98h10" stroke="#A33B20" stroke-width="3" stroke-linecap="round"/>
+</svg>

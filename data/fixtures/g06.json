@@ -1,0 +1,622 @@
+{
+  "game_id": "g06",
+  "data_label": "sample data",
+  "community_posts": [
+    {
+      "id": "g06_cp01",
+      "game_id": "g06",
+      "source": "forum",
+      "text": "Seeing progress on rainy-day seed deck keeps me playing.",
+      "likes": 13,
+      "timestamp": "2026-11-18T18:00:00Z",
+      "sentiment": "positive",
+      "synthetic": true,
+      "data_label": "sample data"
+    },
+    {
+      "id": "g06_cp02",
+      "game_id": "g06",
+      "source": "reddit_style",
+      "text": "Can someone explain how rainy-day seed deck works?",
+      "likes": 20,
+      "timestamp": "2026-11-18T11:00:00Z",
+      "sentiment": "neutral",
+      "synthetic": true,
+      "data_label": "sample data"
+    },
+    {
+      "id": "g06_cp03",
+      "game_id": "g06",
+      "source": "video_comment",
+      "text": "I would like clearer guidance for rainy-day seed deck.",
+      "likes": 27,
+      "timestamp": "2026-11-18T04:00:00Z",
+      "sentiment": "negative",
+      "synthetic": true,
+      "data_label": "sample data"
+    },
+    {
+      "id": "g06_cp04",
+      "game_id": "g06",
+      "source": "forum",
+      "text": "greenhouse wagon makes the game world feel more alive.",
+      "likes": 34,
+      "timestamp": "2026-11-17T21:00:00Z",
+      "sentiment": "positive",
+      "synthetic": true,
+      "data_label": "sample data"
+    },
+    {
+      "id": "g06_cp05",
+      "game_id": "g06",
+      "source": "reddit_style",
+      "text": "Where should I look for more about greenhouse wagon?",
+      "likes": 41,
+      "timestamp": "2026-11-17T14:00:00Z",
+      "sentiment": "neutral",
+      "synthetic": true,
+      "data_label": "sample data"
+    },
+    {
+      "id": "g06_cp06",
+      "game_id": "g06",
+      "source": "video_comment",
+      "text": "It was hard to understand greenhouse wagon at first.",
+      "likes": 6,
+      "timestamp": "2026-11-17T07:00:00Z",
+      "sentiment": "negative",
+      "synthetic": true,
+      "data_label": "sample data"
+    },
+    {
+      "id": "g06_cp07",
+      "game_id": "g06",
+      "source": "forum",
+      "text": "My favorite part was weather charm.",
+      "likes": 13,
+      "timestamp": "2026-11-17T00:00:00Z",
+      "sentiment": "positive",
+      "synthetic": true,
+      "data_label": "sample data"
+    },
+    {
+      "id": "g06_cp08",
+      "game_id": "g06",
+      "source": "reddit_style",
+      "text": "Does weather charm change later in the game?",
+      "likes": 20,
+      "timestamp": "2026-11-16T17:00:00Z",
+      "sentiment": "neutral",
+      "synthetic": true,
+      "data_label": "sample data"
+    },
+    {
+      "id": "g06_cp09",
+      "game_id": "g06",
+      "source": "video_comment",
+      "text": "I missed the cue for weather charm.",
+      "likes": 27,
+      "timestamp": "2026-11-16T10:00:00Z",
+      "sentiment": "negative",
+      "synthetic": true,
+      "data_label": "sample data"
+    },
+    {
+      "id": "g06_cp10",
+      "game_id": "g06",
+      "source": "forum",
+      "text": "That moment with plant or travel choice felt satisfying.",
+      "likes": 34,
+      "timestamp": "2026-11-16T03:00:00Z",
+      "sentiment": "positive",
+      "synthetic": true,
+      "data_label": "sample data"
+    },
+    {
+      "id": "g06_cp11",
+      "game_id": "g06",
+      "source": "reddit_style",
+      "text": "Which option did you choose for plant or travel choice?",
+      "likes": 41,
+      "timestamp": "2026-11-15T20:00:00Z",
+      "sentiment": "neutral",
+      "synthetic": true,
+      "data_label": "sample data"
+    },
+    {
+      "id": "g06_cp12",
+      "game_id": "g06",
+      "source": "video_comment",
+      "text": "The game could explain plant or travel choice earlier.",
+      "likes": 6,
+      "timestamp": "2026-11-15T13:00:00Z",
+      "sentiment": "negative",
+      "synthetic": true,
+      "data_label": "sample data"
+    },
+    {
+      "id": "g06_cp13",
+      "game_id": "g06",
+      "source": "forum",
+      "text": "I like that seed and tool cards invites a slower pace.",
+      "likes": 13,
+      "timestamp": "2026-11-15T06:00:00Z",
+      "sentiment": "positive",
+      "synthetic": true,
+      "data_label": "sample data"
+    },
+    {
+      "id": "g06_cp14",
+      "game_id": "g06",
+      "source": "reddit_style",
+      "text": "Is there a guide to seed and tool cards?",
+      "likes": 20,
+      "timestamp": "2026-11-14T23:00:00Z",
+      "sentiment": "neutral",
+      "synthetic": true,
+      "data_label": "sample data"
+    },
+    {
+      "id": "g06_cp15",
+      "game_id": "g06",
+      "source": "video_comment",
+      "text": "I found seed and tool cards difficult to track.",
+      "likes": 27,
+      "timestamp": "2026-11-14T16:00:00Z",
+      "sentiment": "negative",
+      "synthetic": true,
+      "data_label": "sample data"
+    },
+    {
+      "id": "g06_cp16",
+      "game_id": "g06",
+      "source": "forum",
+      "text": "harvest sharing gives me something small to return to.",
+      "likes": 34,
+      "timestamp": "2026-11-14T09:00:00Z",
+      "sentiment": "positive",
+      "synthetic": true,
+      "data_label": "sample data"
+    },
+    {
+      "id": "g06_cp17",
+      "game_id": "g06",
+      "source": "reddit_style",
+      "text": "I am still deciding what to try with harvest sharing.",
+      "likes": 41,
+      "timestamp": "2026-11-14T02:00:00Z",
+      "sentiment": "neutral",
+      "synthetic": true,
+      "data_label": "sample data"
+    },
+    {
+      "id": "g06_cp18",
+      "game_id": "g06",
+      "source": "video_comment",
+      "text": "I wanted a clearer reminder about harvest sharing.",
+      "likes": 6,
+      "timestamp": "2026-11-13T19:00:00Z",
+      "sentiment": "negative",
+      "synthetic": true,
+      "data_label": "sample data"
+    },
+    {
+      "id": "g06_cp19",
+      "game_id": "g06",
+      "source": "forum",
+      "text": "I noticed new details during garden layout.",
+      "likes": 13,
+      "timestamp": "2026-11-13T12:00:00Z",
+      "sentiment": "positive",
+      "synthetic": true,
+      "data_label": "sample data"
+    },
+    {
+      "id": "g06_cp20",
+      "game_id": "g06",
+      "source": "reddit_style",
+      "text": "What did you notice about garden layout?",
+      "likes": 20,
+      "timestamp": "2026-11-13T05:00:00Z",
+      "sentiment": "neutral",
+      "synthetic": true,
+      "data_label": "sample data"
+    },
+    {
+      "id": "g06_cp21",
+      "game_id": "g06",
+      "source": "video_comment",
+      "text": "The display made garden layout hard to read.",
+      "likes": 27,
+      "timestamp": "2026-11-12T22:00:00Z",
+      "sentiment": "negative",
+      "synthetic": true,
+      "data_label": "sample data"
+    },
+    {
+      "id": "g06_cp22",
+      "game_id": "g06",
+      "source": "forum",
+      "text": "changing route was a good surprise.",
+      "likes": 34,
+      "timestamp": "2026-11-12T15:00:00Z",
+      "sentiment": "positive",
+      "synthetic": true,
+      "data_label": "sample data"
+    },
+    {
+      "id": "g06_cp23",
+      "game_id": "g06",
+      "source": "reddit_style",
+      "text": "Can changing route be approached another way?",
+      "likes": 41,
+      "timestamp": "2026-11-12T08:00:00Z",
+      "sentiment": "neutral",
+      "synthetic": true,
+      "data_label": "sample data"
+    },
+    {
+      "id": "g06_cp24",
+      "game_id": "g06",
+      "source": "video_comment",
+      "text": "I needed more context for changing route.",
+      "likes": 6,
+      "timestamp": "2026-11-12T01:00:00Z",
+      "sentiment": "negative",
+      "synthetic": true,
+      "data_label": "sample data"
+    },
+    {
+      "id": "g06_cp25",
+      "game_id": "g06",
+      "source": "forum",
+      "text": "I would enjoy seeing more of first garden trip.",
+      "likes": 13,
+      "timestamp": "2026-11-11T18:00:00Z",
+      "sentiment": "positive",
+      "synthetic": true,
+      "data_label": "sample data"
+    },
+    {
+      "id": "g06_cp26",
+      "game_id": "g06",
+      "source": "reddit_style",
+      "text": "I have a question about first garden trip.",
+      "likes": 20,
+      "timestamp": "2026-11-11T11:00:00Z",
+      "sentiment": "neutral",
+      "synthetic": true,
+      "data_label": "sample data"
+    },
+    {
+      "id": "g06_cp27",
+      "game_id": "g06",
+      "source": "video_comment",
+      "text": "I lost track of first garden trip during the session.",
+      "likes": 27,
+      "timestamp": "2026-11-11T04:00:00Z",
+      "sentiment": "negative",
+      "synthetic": true,
+      "data_label": "sample data"
+    },
+    {
+      "id": "g06_cp28",
+      "game_id": "g06",
+      "source": "forum",
+      "text": "I came back to explore card combination again.",
+      "likes": 34,
+      "timestamp": "2026-11-10T21:00:00Z",
+      "sentiment": "positive",
+      "synthetic": true,
+      "data_label": "sample data"
+    },
+    {
+      "id": "g06_cp29",
+      "game_id": "g06",
+      "source": "reddit_style",
+      "text": "What would you explore next after card combination?",
+      "likes": 41,
+      "timestamp": "2026-11-10T14:00:00Z",
+      "sentiment": "neutral",
+      "synthetic": true,
+      "data_label": "sample data"
+    },
+    {
+      "id": "g06_cp30",
+      "game_id": "g06",
+      "source": "video_comment",
+      "text": "I would change how the game presents card combination.",
+      "likes": 6,
+      "timestamp": "2026-11-10T07:00:00Z",
+      "sentiment": "negative",
+      "synthetic": true,
+      "data_label": "sample data"
+    }
+  ],
+  "reviews": [
+    {
+      "id": "g06_r01",
+      "game_id": "g06",
+      "rating": 5,
+      "recommended": true,
+      "review_text": "The rainy-day seed deck makes the game memorable.",
+      "helpful_votes": 4,
+      "synthetic": true,
+      "data_label": "sample data"
+    },
+    {
+      "id": "g06_r02",
+      "game_id": "g06",
+      "rating": 4,
+      "recommended": true,
+      "review_text": "I enjoy how the game handles greenhouse wagon.",
+      "helpful_votes": 7,
+      "synthetic": true,
+      "data_label": "sample data"
+    },
+    {
+      "id": "g06_r03",
+      "game_id": "g06",
+      "rating": 4,
+      "recommended": true,
+      "review_text": "Good ideas, though weather charm could be clearer.",
+      "helpful_votes": 10,
+      "synthetic": true,
+      "data_label": "sample data"
+    },
+    {
+      "id": "g06_r04",
+      "game_id": "g06",
+      "rating": 3,
+      "recommended": true,
+      "review_text": "A satisfying experience centered on plant or travel choice.",
+      "helpful_votes": 13,
+      "synthetic": true,
+      "data_label": "sample data"
+    },
+    {
+      "id": "g06_r05",
+      "game_id": "g06",
+      "rating": 2,
+      "recommended": false,
+      "review_text": "I wanted more guidance around seed and tool cards.",
+      "helpful_votes": 16,
+      "synthetic": true,
+      "data_label": "sample data"
+    },
+    {
+      "id": "g06_r06",
+      "game_id": "g06",
+      "rating": 5,
+      "recommended": true,
+      "review_text": "The harvest sharing gave me a reason to return.",
+      "helpful_votes": 19,
+      "synthetic": true,
+      "data_label": "sample data"
+    },
+    {
+      "id": "g06_r07",
+      "game_id": "g06",
+      "rating": 4,
+      "recommended": true,
+      "review_text": "A pleasant game with thoughtful garden layout.",
+      "helpful_votes": 22,
+      "synthetic": true,
+      "data_label": "sample data"
+    },
+    {
+      "id": "g06_r08",
+      "game_id": "g06",
+      "rating": 3,
+      "recommended": true,
+      "review_text": "I found changing route difficult to follow.",
+      "helpful_votes": 25,
+      "synthetic": true,
+      "data_label": "sample data"
+    },
+    {
+      "id": "g06_r09",
+      "game_id": "g06",
+      "rating": 5,
+      "recommended": true,
+      "review_text": "The game makes first garden trip feel rewarding.",
+      "helpful_votes": 28,
+      "synthetic": true,
+      "data_label": "sample data"
+    },
+    {
+      "id": "g06_r10",
+      "game_id": "g06",
+      "rating": 4,
+      "recommended": true,
+      "review_text": "A strong setting and enjoyable card combination.",
+      "helpful_votes": 31,
+      "synthetic": true,
+      "data_label": "sample data"
+    },
+    {
+      "id": "g06_r11",
+      "game_id": "g06",
+      "rating": 1,
+      "recommended": false,
+      "review_text": "I would not recommend it because rainy-day seed deck confused me.",
+      "helpful_votes": 34,
+      "synthetic": true,
+      "data_label": "sample data"
+    },
+    {
+      "id": "g06_r12",
+      "game_id": "g06",
+      "rating": 4,
+      "recommended": true,
+      "review_text": "The greenhouse wagon is a highlight for me.",
+      "helpful_votes": 37,
+      "synthetic": true,
+      "data_label": "sample data"
+    },
+    {
+      "id": "g06_r13",
+      "game_id": "g06",
+      "rating": 5,
+      "recommended": true,
+      "review_text": "There is room to improve weather charm, but I enjoyed it.",
+      "helpful_votes": 40,
+      "synthetic": true,
+      "data_label": "sample data"
+    },
+    {
+      "id": "g06_r14",
+      "game_id": "g06",
+      "rating": 3,
+      "recommended": true,
+      "review_text": "I liked the pace and the plant or travel choice.",
+      "helpful_votes": 43,
+      "synthetic": true,
+      "data_label": "sample data"
+    },
+    {
+      "id": "g06_r15",
+      "game_id": "g06",
+      "rating": 4,
+      "recommended": true,
+      "review_text": "A good fit if you enjoy seed and tool cards.",
+      "helpful_votes": 46,
+      "synthetic": true,
+      "data_label": "sample data"
+    }
+  ],
+  "trends": [
+    {
+      "id": "g06_t01",
+      "game_id": "g06",
+      "video_title": "Building a Deck for Rainy Routes",
+      "views": 6751,
+      "platform": "youtube",
+      "posted_days_ago": 2
+    },
+    {
+      "id": "g06_t02",
+      "game_id": "g06",
+      "video_title": "One Planting Day with the Full Deck",
+      "views": 8688,
+      "platform": "tiktok",
+      "posted_days_ago": 4
+    },
+    {
+      "id": "g06_t03",
+      "game_id": "g06",
+      "video_title": "The Greenhouse Wagon Changes as You Travel",
+      "views": 10625,
+      "platform": "youtube",
+      "posted_days_ago": 6
+    },
+    {
+      "id": "g06_t04",
+      "game_id": "g06",
+      "video_title": "Sproutbound: First Garden Trip",
+      "views": 12562,
+      "platform": "youtube",
+      "posted_days_ago": 8
+    },
+    {
+      "id": "g06_t05",
+      "game_id": "g06",
+      "video_title": "Seed and Tool Cards That Work Together",
+      "views": 14499,
+      "platform": "tiktok",
+      "posted_days_ago": 10
+    },
+    {
+      "id": "g06_t06",
+      "game_id": "g06",
+      "video_title": "Plant or Travel? Choosing the Next Move",
+      "views": 16436,
+      "platform": "youtube",
+      "posted_days_ago": 12
+    },
+    {
+      "id": "g06_t07",
+      "game_id": "g06",
+      "video_title": "A Calm Garden Session",
+      "views": 18373,
+      "platform": "youtube",
+      "posted_days_ago": 14
+    },
+    {
+      "id": "g06_t08",
+      "game_id": "g06",
+      "video_title": "What the Weather Charm Protects",
+      "views": 20310,
+      "platform": "tiktok",
+      "posted_days_ago": 16
+    },
+    {
+      "id": "g06_t09",
+      "game_id": "g06",
+      "video_title": "A Harvest Shared Along the Road",
+      "views": 22247,
+      "platform": "youtube",
+      "posted_days_ago": 18
+    },
+    {
+      "id": "g06_t10",
+      "game_id": "g06",
+      "video_title": "My Favorite Greenhouse Wagon Layout",
+      "views": 24184,
+      "platform": "youtube",
+      "posted_days_ago": 20
+    }
+  ],
+  "competitor_channels": [
+    {
+      "id": "g06_c01",
+      "game_id": "g06",
+      "channel_name": "Seedpath Stories",
+      "platform": "youtube",
+      "summary": "Fictional channel; shares deckbuilding farming adventure discussions and practical gameplay examples.",
+      "sample_data": true
+    },
+    {
+      "id": "g06_c02",
+      "game_id": "g06",
+      "channel_name": "Pocket Greenhouse Clips",
+      "platform": "tiktok",
+      "summary": "Fictional channel; shares deckbuilding farming adventure discussions and practical gameplay examples.",
+      "sample_data": true
+    },
+    {
+      "id": "g06_c03",
+      "game_id": "g06",
+      "channel_name": "Weather Card Journal",
+      "platform": "youtube",
+      "summary": "Fictional channel; shares deckbuilding farming adventure discussions and practical gameplay examples.",
+      "sample_data": true
+    },
+    {
+      "id": "g06_c04",
+      "game_id": "g06",
+      "channel_name": "The Traveling Garden Thread",
+      "platform": "reddit",
+      "summary": "Fictional channel; shares deckbuilding farming adventure discussions and practical gameplay examples.",
+      "sample_data": true
+    },
+    {
+      "id": "g06_c05",
+      "game_id": "g06",
+      "channel_name": "Sproutbound Seed Circle",
+      "platform": "discord",
+      "summary": "Fictional channel; shares deckbuilding farming adventure discussions and practical gameplay examples.",
+      "sample_data": true
+    }
+  ],
+  "keywords": [
+    "deckbuilding farming adventure",
+    "gameplay guide",
+    "rainy-day seed deck",
+    "weather charm",
+    "seed and tool cards",
+    "garden layout",
+    "first garden trip",
+    "community discussion"
+  ]
+}

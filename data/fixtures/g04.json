@@ -1,0 +1,641 @@
+{
+  "game_id": "g04",
+  "data_label": "sample data",
+  "community_posts": [
+    {
+      "id": "g04_cp01",
+      "game_id": "g04",
+      "source": "forum",
+      "text": "Free gift available. Message now for details.",
+      "likes": 0,
+      "timestamp": "2026-11-18T18:00:00Z",
+      "sentiment": "neutral",
+      "synthetic": true,
+      "data_label": "sample data",
+      "quality_flag": "spam"
+    },
+    {
+      "id": "g04_cp02",
+      "game_id": "g04",
+      "source": "reddit_style",
+      "text": "Claim your free surprise prize today. Message now.",
+      "likes": 0,
+      "timestamp": "2026-11-18T11:00:00Z",
+      "sentiment": "neutral",
+      "synthetic": true,
+      "data_label": "sample data",
+      "quality_flag": "spam"
+    },
+    {
+      "id": "g04_cp03",
+      "game_id": "g04",
+      "source": "video_comment",
+      "text": "Free gift available. Message now for details.",
+      "likes": 0,
+      "timestamp": "2026-11-18T04:00:00Z",
+      "sentiment": "neutral",
+      "synthetic": true,
+      "data_label": "sample data",
+      "quality_flag": "spam"
+    },
+    {
+      "id": "g04_cp04",
+      "game_id": "g04",
+      "source": "forum",
+      "text": "Claim your free surprise prize today. Message now.",
+      "likes": 0,
+      "timestamp": "2026-11-17T21:00:00Z",
+      "sentiment": "neutral",
+      "synthetic": true,
+      "data_label": "sample data",
+      "quality_flag": "spam"
+    },
+    {
+      "id": "g04_cp05",
+      "game_id": "g04",
+      "source": "reddit_style",
+      "text": "Free gift available. Message now for details.",
+      "likes": 0,
+      "timestamp": "2026-11-17T14:00:00Z",
+      "sentiment": "neutral",
+      "synthetic": true,
+      "data_label": "sample data",
+      "quality_flag": "spam"
+    },
+    {
+      "id": "g04_cp06",
+      "game_id": "g04",
+      "source": "video_comment",
+      "text": "Claim your free surprise prize today. Message now.",
+      "likes": 0,
+      "timestamp": "2026-11-17T07:00:00Z",
+      "sentiment": "neutral",
+      "synthetic": true,
+      "data_label": "sample data",
+      "quality_flag": "spam"
+    },
+    {
+      "id": "g04_cp07",
+      "game_id": "g04",
+      "source": "forum",
+      "text": "Free gift available. Message now for details.",
+      "likes": 0,
+      "timestamp": "2026-11-17T00:00:00Z",
+      "sentiment": "neutral",
+      "synthetic": true,
+      "data_label": "sample data",
+      "quality_flag": "spam"
+    },
+    {
+      "id": "g04_cp08",
+      "game_id": "g04",
+      "source": "reddit_style",
+      "text": "Claim your free surprise prize today. Message now.",
+      "likes": 0,
+      "timestamp": "2026-11-16T17:00:00Z",
+      "sentiment": "neutral",
+      "synthetic": true,
+      "data_label": "sample data",
+      "quality_flag": "spam"
+    },
+    {
+      "id": "g04_cp09",
+      "game_id": "g04",
+      "source": "video_comment",
+      "text": "Free gift available. Message now for details.",
+      "likes": 0,
+      "timestamp": "2026-11-16T10:00:00Z",
+      "sentiment": "neutral",
+      "synthetic": true,
+      "data_label": "sample data",
+      "quality_flag": "spam"
+    },
+    {
+      "id": "g04_cp10",
+      "game_id": "g04",
+      "source": "forum",
+      "text": "Claim your free surprise prize today. Message now.",
+      "likes": 0,
+      "timestamp": "2026-11-16T03:00:00Z",
+      "sentiment": "neutral",
+      "synthetic": true,
+      "data_label": "sample data",
+      "quality_flag": "spam"
+    },
+    {
+      "id": "g04_cp11",
+      "game_id": "g04",
+      "source": "reddit_style",
+      "text": "Free gift available. Message now for details.",
+      "likes": 0,
+      "timestamp": "2026-11-15T20:00:00Z",
+      "sentiment": "neutral",
+      "synthetic": true,
+      "data_label": "sample data",
+      "quality_flag": "spam"
+    },
+    {
+      "id": "g04_cp12",
+      "game_id": "g04",
+      "source": "video_comment",
+      "text": "Claim your free surprise prize today. Message now.",
+      "likes": 0,
+      "timestamp": "2026-11-15T13:00:00Z",
+      "sentiment": "neutral",
+      "synthetic": true,
+      "data_label": "sample data",
+      "quality_flag": "spam"
+    },
+    {
+      "id": "g04_cp13",
+      "game_id": "g04",
+      "source": "forum",
+      "text": "Free gift available. Message now for details.",
+      "likes": 0,
+      "timestamp": "2026-11-15T06:00:00Z",
+      "sentiment": "neutral",
+      "synthetic": true,
+      "data_label": "sample data",
+      "quality_flag": "spam"
+    },
+    {
+      "id": "g04_cp14",
+      "game_id": "g04",
+      "source": "reddit_style",
+      "text": "Is there a guide to pattern tiles?",
+      "likes": 20,
+      "timestamp": "2026-11-14T23:00:00Z",
+      "sentiment": "neutral",
+      "synthetic": true,
+      "data_label": "sample data"
+    },
+    {
+      "id": "g04_cp15",
+      "game_id": "g04",
+      "source": "video_comment",
+      "text": "I found pattern tiles difficult to track.",
+      "likes": 27,
+      "timestamp": "2026-11-14T16:00:00Z",
+      "sentiment": "negative",
+      "synthetic": true,
+      "data_label": "sample data"
+    },
+    {
+      "id": "g04_cp16",
+      "game_id": "g04",
+      "source": "forum",
+      "text": "venue lights gives me something small to return to.",
+      "likes": 34,
+      "timestamp": "2026-11-14T09:00:00Z",
+      "sentiment": "positive",
+      "synthetic": true,
+      "data_label": "sample data"
+    },
+    {
+      "id": "g04_cp17",
+      "game_id": "g04",
+      "source": "reddit_style",
+      "text": "I am still deciding what to try with venue lights.",
+      "likes": 41,
+      "timestamp": "2026-11-14T02:00:00Z",
+      "sentiment": "neutral",
+      "synthetic": true,
+      "data_label": "sample data"
+    },
+    {
+      "id": "g04_cp18",
+      "game_id": "g04",
+      "source": "video_comment",
+      "text": "I wanted a clearer reminder about venue lights.",
+      "likes": 6,
+      "timestamp": "2026-11-13T19:00:00Z",
+      "sentiment": "negative",
+      "synthetic": true,
+      "data_label": "sample data"
+    },
+    {
+      "id": "g04_cp19",
+      "game_id": "g04",
+      "source": "forum",
+      "text": "I noticed new details during first puzzle.",
+      "likes": 13,
+      "timestamp": "2026-11-13T12:00:00Z",
+      "sentiment": "positive",
+      "synthetic": true,
+      "data_label": "sample data"
+    },
+    {
+      "id": "g04_cp20",
+      "game_id": "g04",
+      "source": "reddit_style",
+      "text": "What did you notice about first puzzle?",
+      "likes": 20,
+      "timestamp": "2026-11-13T05:00:00Z",
+      "sentiment": "neutral",
+      "synthetic": true,
+      "data_label": "sample data"
+    },
+    {
+      "id": "g04_cp21",
+      "game_id": "g04",
+      "source": "video_comment",
+      "text": "The display made first puzzle hard to read.",
+      "likes": 27,
+      "timestamp": "2026-11-12T22:00:00Z",
+      "sentiment": "negative",
+      "synthetic": true,
+      "data_label": "sample data"
+    },
+    {
+      "id": "g04_cp22",
+      "game_id": "g04",
+      "source": "forum",
+      "text": "ambient soundtrack was a good surprise.",
+      "likes": 34,
+      "timestamp": "2026-11-12T15:00:00Z",
+      "sentiment": "positive",
+      "synthetic": true,
+      "data_label": "sample data"
+    },
+    {
+      "id": "g04_cp23",
+      "game_id": "g04",
+      "source": "reddit_style",
+      "text": "Can ambient soundtrack be approached another way?",
+      "likes": 41,
+      "timestamp": "2026-11-12T08:00:00Z",
+      "sentiment": "neutral",
+      "synthetic": true,
+      "data_label": "sample data"
+    },
+    {
+      "id": "g04_cp24",
+      "game_id": "g04",
+      "source": "video_comment",
+      "text": "I needed more context for ambient soundtrack.",
+      "likes": 6,
+      "timestamp": "2026-11-12T01:00:00Z",
+      "sentiment": "negative",
+      "synthetic": true,
+      "data_label": "sample data"
+    },
+    {
+      "id": "g04_cp25",
+      "game_id": "g04",
+      "source": "forum",
+      "text": "I would enjoy seeing more of musician stories.",
+      "likes": 13,
+      "timestamp": "2026-11-11T18:00:00Z",
+      "sentiment": "positive",
+      "synthetic": true,
+      "data_label": "sample data"
+    },
+    {
+      "id": "g04_cp26",
+      "game_id": "g04",
+      "source": "reddit_style",
+      "text": "I have a question about musician stories.",
+      "likes": 20,
+      "timestamp": "2026-11-11T11:00:00Z",
+      "sentiment": "neutral",
+      "synthetic": true,
+      "data_label": "sample data"
+    },
+    {
+      "id": "g04_cp27",
+      "game_id": "g04",
+      "source": "video_comment",
+      "text": "I lost track of musician stories during the session.",
+      "likes": 27,
+      "timestamp": "2026-11-11T04:00:00Z",
+      "sentiment": "negative",
+      "synthetic": true,
+      "data_label": "sample data"
+    },
+    {
+      "id": "g04_cp28",
+      "game_id": "g04",
+      "source": "forum",
+      "text": "I came back to explore layered track again.",
+      "likes": 34,
+      "timestamp": "2026-11-10T21:00:00Z",
+      "sentiment": "positive",
+      "synthetic": true,
+      "data_label": "sample data"
+    },
+    {
+      "id": "g04_cp29",
+      "game_id": "g04",
+      "source": "reddit_style",
+      "text": "What would you explore next after layered track?",
+      "likes": 41,
+      "timestamp": "2026-11-10T14:00:00Z",
+      "sentiment": "neutral",
+      "synthetic": true,
+      "data_label": "sample data"
+    },
+    {
+      "id": "g04_cp30",
+      "game_id": "g04",
+      "source": "video_comment",
+      "text": "I would change how the game presents layered track.",
+      "likes": 6,
+      "timestamp": "2026-11-10T07:00:00Z",
+      "sentiment": "negative",
+      "synthetic": true,
+      "data_label": "sample data"
+    }
+  ],
+  "reviews": [
+    {
+      "id": "g04_r01",
+      "game_id": "g04",
+      "rating": 5,
+      "recommended": true,
+      "review_text": "The visual beat cues makes the game memorable.",
+      "helpful_votes": 4,
+      "synthetic": true,
+      "data_label": "sample data"
+    },
+    {
+      "id": "g04_r02",
+      "game_id": "g04",
+      "rating": 4,
+      "recommended": true,
+      "review_text": "I enjoy how the game handles adjustable tempo.",
+      "helpful_votes": 7,
+      "synthetic": true,
+      "data_label": "sample data"
+    },
+    {
+      "id": "g04_r03",
+      "game_id": "g04",
+      "rating": 4,
+      "recommended": true,
+      "review_text": "Good ideas, though sound layers could be clearer.",
+      "helpful_votes": 10,
+      "synthetic": true,
+      "data_label": "sample data"
+    },
+    {
+      "id": "g04_r04",
+      "game_id": "g04",
+      "rating": 3,
+      "recommended": true,
+      "review_text": "A satisfying experience centered on music room.",
+      "helpful_votes": 13,
+      "synthetic": true,
+      "data_label": "sample data"
+    },
+    {
+      "id": "g04_r05",
+      "game_id": "g04",
+      "rating": 2,
+      "recommended": false,
+      "review_text": "I wanted more guidance around pattern tiles.",
+      "helpful_votes": 16,
+      "synthetic": true,
+      "data_label": "sample data"
+    },
+    {
+      "id": "g04_r06",
+      "game_id": "g04",
+      "rating": 5,
+      "recommended": true,
+      "review_text": "The venue lights gave me a reason to return.",
+      "helpful_votes": 19,
+      "synthetic": true,
+      "data_label": "sample data"
+    },
+    {
+      "id": "g04_r07",
+      "game_id": "g04",
+      "rating": 4,
+      "recommended": true,
+      "review_text": "A pleasant game with thoughtful first puzzle.",
+      "helpful_votes": 22,
+      "synthetic": true,
+      "data_label": "sample data"
+    },
+    {
+      "id": "g04_r08",
+      "game_id": "g04",
+      "rating": 3,
+      "recommended": true,
+      "review_text": "I found ambient soundtrack difficult to follow.",
+      "helpful_votes": 25,
+      "synthetic": true,
+      "data_label": "sample data"
+    },
+    {
+      "id": "g04_r09",
+      "game_id": "g04",
+      "rating": 5,
+      "recommended": true,
+      "review_text": "The game makes musician stories feel rewarding.",
+      "helpful_votes": 28,
+      "synthetic": true,
+      "data_label": "sample data"
+    },
+    {
+      "id": "g04_r10",
+      "game_id": "g04",
+      "rating": 4,
+      "recommended": true,
+      "review_text": "A strong setting and enjoyable layered track.",
+      "helpful_votes": 31,
+      "synthetic": true,
+      "data_label": "sample data"
+    },
+    {
+      "id": "g04_r11",
+      "game_id": "g04",
+      "rating": 1,
+      "recommended": false,
+      "review_text": "I would not recommend it because visual beat cues confused me.",
+      "helpful_votes": 34,
+      "synthetic": true,
+      "data_label": "sample data"
+    },
+    {
+      "id": "g04_r12",
+      "game_id": "g04",
+      "rating": 4,
+      "recommended": true,
+      "review_text": "The adjustable tempo is a highlight for me.",
+      "helpful_votes": 37,
+      "synthetic": true,
+      "data_label": "sample data"
+    },
+    {
+      "id": "g04_r13",
+      "game_id": "g04",
+      "rating": 5,
+      "recommended": true,
+      "review_text": "There is room to improve sound layers, but I enjoyed it.",
+      "helpful_votes": 40,
+      "synthetic": true,
+      "data_label": "sample data"
+    },
+    {
+      "id": "g04_r14",
+      "game_id": "g04",
+      "rating": 3,
+      "recommended": true,
+      "review_text": "I liked the pace and the music room.",
+      "helpful_votes": 43,
+      "synthetic": true,
+      "data_label": "sample data"
+    },
+    {
+      "id": "g04_r15",
+      "game_id": "g04",
+      "rating": 4,
+      "recommended": true,
+      "review_text": "A good fit if you enjoy pattern tiles.",
+      "helpful_votes": 46,
+      "synthetic": true,
+      "data_label": "sample data"
+    }
+  ],
+  "trends": [
+    {
+      "id": "g04_t01",
+      "game_id": "g04",
+      "video_title": "Building One Velvet Circuit Sound Layer",
+      "views": 6751,
+      "platform": "youtube",
+      "posted_days_ago": 2
+    },
+    {
+      "id": "g04_t02",
+      "game_id": "g04",
+      "video_title": "A Visual Beat Cue That Helped Me",
+      "views": 8688,
+      "platform": "tiktok",
+      "posted_days_ago": 4
+    },
+    {
+      "id": "g04_t03",
+      "game_id": "g04",
+      "video_title": "From One Pattern to a Full Music Room",
+      "views": 10625,
+      "platform": "youtube",
+      "posted_days_ago": 6
+    },
+    {
+      "id": "g04_t04",
+      "game_id": "g04",
+      "video_title": "Velvet Circuit: First Venue Walk",
+      "views": 12562,
+      "platform": "youtube",
+      "posted_days_ago": 8
+    },
+    {
+      "id": "g04_t05",
+      "game_id": "g04",
+      "video_title": "What Changes When You Lower the Tempo?",
+      "views": 14499,
+      "platform": "tiktok",
+      "posted_days_ago": 10
+    },
+    {
+      "id": "g04_t06",
+      "game_id": "g04",
+      "video_title": "Three Sound Tiles, One New Track",
+      "views": 16436,
+      "platform": "youtube",
+      "posted_days_ago": 12
+    },
+    {
+      "id": "g04_t07",
+      "game_id": "g04",
+      "video_title": "A Calm Puzzle Session",
+      "views": 18373,
+      "platform": "youtube",
+      "posted_days_ago": 14
+    },
+    {
+      "id": "g04_t08",
+      "game_id": "g04",
+      "video_title": "The Venue Lights Follow the Music",
+      "views": 20310,
+      "platform": "tiktok",
+      "posted_days_ago": 16
+    },
+    {
+      "id": "g04_t09",
+      "game_id": "g04",
+      "video_title": "Learning a Pattern One Layer at a Time",
+      "views": 22247,
+      "platform": "youtube",
+      "posted_days_ago": 18
+    },
+    {
+      "id": "g04_t10",
+      "game_id": "g04",
+      "video_title": "My Favorite Room in Velvet Circuit",
+      "views": 24184,
+      "platform": "youtube",
+      "posted_days_ago": 20
+    }
+  ],
+  "competitor_channels": [
+    {
+      "id": "g04_c01",
+      "game_id": "g04",
+      "channel_name": "Soft Meter Studio",
+      "platform": "youtube",
+      "summary": "Fictional channel; shares rhythm puzzle discussions and practical gameplay examples.",
+      "sample_data": true
+    },
+    {
+      "id": "g04_c02",
+      "game_id": "g04",
+      "channel_name": "Pattern Pocket",
+      "platform": "tiktok",
+      "summary": "Fictional channel; shares rhythm puzzle discussions and practical gameplay examples.",
+      "sample_data": true
+    },
+    {
+      "id": "g04_c03",
+      "game_id": "g04",
+      "channel_name": "Venue Light Notes",
+      "platform": "youtube",
+      "summary": "Fictional channel; shares rhythm puzzle discussions and practical gameplay examples.",
+      "sample_data": true
+    },
+    {
+      "id": "g04_c04",
+      "game_id": "g04",
+      "channel_name": "The Sound Tile Thread",
+      "platform": "reddit",
+      "summary": "Fictional channel; shares rhythm puzzle discussions and practical gameplay examples.",
+      "sample_data": true
+    },
+    {
+      "id": "g04_c05",
+      "game_id": "g04",
+      "channel_name": "Quiet Beat Room",
+      "platform": "discord",
+      "summary": "Fictional channel; shares rhythm puzzle discussions and practical gameplay examples.",
+      "sample_data": true
+    }
+  ],
+  "keywords": [
+    "rhythm puzzle",
+    "gameplay guide",
+    "visual beat cues",
+    "sound layers",
+    "pattern tiles",
+    "first puzzle",
+    "musician stories",
+    "community discussion"
+  ],
+  "edge_case": {
+    "type": "spam_heavy",
+    "spam_posts": 13,
+    "total_posts": 30,
+    "sample_data": true
+  }
+}

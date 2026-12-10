@@ -1,0 +1,622 @@
+{
+  "game_id": "g05",
+  "data_label": "sample data",
+  "community_posts": [
+    {
+      "id": "g05_cp01",
+      "game_id": "g05",
+      "source": "forum",
+      "text": "Seeing progress on repair task planning keeps me playing.",
+      "likes": 13,
+      "timestamp": "2026-11-18T18:00:00Z",
+      "sentiment": "positive",
+      "synthetic": true,
+      "data_label": "sample data"
+    },
+    {
+      "id": "g05_cp02",
+      "game_id": "g05",
+      "source": "reddit_style",
+      "text": "Can someone explain how repair task planning works?",
+      "likes": 20,
+      "timestamp": "2026-11-18T11:00:00Z",
+      "sentiment": "neutral",
+      "synthetic": true,
+      "data_label": "sample data"
+    },
+    {
+      "id": "g05_cp03",
+      "game_id": "g05",
+      "source": "video_comment",
+      "text": "I would like clearer guidance for repair task planning.",
+      "likes": 27,
+      "timestamp": "2026-11-18T04:00:00Z",
+      "sentiment": "negative",
+      "synthetic": true,
+      "data_label": "sample data"
+    },
+    {
+      "id": "g05_cp04",
+      "game_id": "g05",
+      "source": "forum",
+      "text": "radio clues makes the game world feel more alive.",
+      "likes": 34,
+      "timestamp": "2026-11-17T21:00:00Z",
+      "sentiment": "positive",
+      "synthetic": true,
+      "data_label": "sample data"
+    },
+    {
+      "id": "g05_cp05",
+      "game_id": "g05",
+      "source": "reddit_style",
+      "text": "Where should I look for more about radio clues?",
+      "likes": 41,
+      "timestamp": "2026-11-17T14:00:00Z",
+      "sentiment": "neutral",
+      "synthetic": true,
+      "data_label": "sample data"
+    },
+    {
+      "id": "g05_cp06",
+      "game_id": "g05",
+      "source": "video_comment",
+      "text": "It was hard to understand radio clues at first.",
+      "likes": 6,
+      "timestamp": "2026-11-17T07:00:00Z",
+      "sentiment": "negative",
+      "synthetic": true,
+      "data_label": "sample data"
+    },
+    {
+      "id": "g05_cp07",
+      "game_id": "g05",
+      "source": "forum",
+      "text": "My favorite part was shared supplies.",
+      "likes": 13,
+      "timestamp": "2026-11-17T00:00:00Z",
+      "sentiment": "positive",
+      "synthetic": true,
+      "data_label": "sample data"
+    },
+    {
+      "id": "g05_cp08",
+      "game_id": "g05",
+      "source": "reddit_style",
+      "text": "Does shared supplies change later in the game?",
+      "likes": 20,
+      "timestamp": "2026-11-16T17:00:00Z",
+      "sentiment": "neutral",
+      "synthetic": true,
+      "data_label": "sample data"
+    },
+    {
+      "id": "g05_cp09",
+      "game_id": "g05",
+      "source": "video_comment",
+      "text": "I missed the cue for shared supplies.",
+      "likes": 27,
+      "timestamp": "2026-11-16T10:00:00Z",
+      "sentiment": "negative",
+      "synthetic": true,
+      "data_label": "sample data"
+    },
+    {
+      "id": "g05_cp10",
+      "game_id": "g05",
+      "source": "forum",
+      "text": "That moment with station map felt satisfying.",
+      "likes": 34,
+      "timestamp": "2026-11-16T03:00:00Z",
+      "sentiment": "positive",
+      "synthetic": true,
+      "data_label": "sample data"
+    },
+    {
+      "id": "g05_cp11",
+      "game_id": "g05",
+      "source": "reddit_style",
+      "text": "Which option did you choose for station map?",
+      "likes": 41,
+      "timestamp": "2026-11-15T20:00:00Z",
+      "sentiment": "neutral",
+      "synthetic": true,
+      "data_label": "sample data"
+    },
+    {
+      "id": "g05_cp12",
+      "game_id": "g05",
+      "source": "video_comment",
+      "text": "The game could explain station map earlier.",
+      "likes": 6,
+      "timestamp": "2026-11-15T13:00:00Z",
+      "sentiment": "negative",
+      "synthetic": true,
+      "data_label": "sample data"
+    },
+    {
+      "id": "g05_cp13",
+      "game_id": "g05",
+      "source": "forum",
+      "text": "I like that adjustable threat invites a slower pace.",
+      "likes": 13,
+      "timestamp": "2026-11-15T06:00:00Z",
+      "sentiment": "positive",
+      "synthetic": true,
+      "data_label": "sample data"
+    },
+    {
+      "id": "g05_cp14",
+      "game_id": "g05",
+      "source": "reddit_style",
+      "text": "Is there a guide to adjustable threat?",
+      "likes": 20,
+      "timestamp": "2026-11-14T23:00:00Z",
+      "sentiment": "neutral",
+      "synthetic": true,
+      "data_label": "sample data"
+    },
+    {
+      "id": "g05_cp15",
+      "game_id": "g05",
+      "source": "video_comment",
+      "text": "I found adjustable threat difficult to track.",
+      "likes": 27,
+      "timestamp": "2026-11-14T16:00:00Z",
+      "sentiment": "negative",
+      "synthetic": true,
+      "data_label": "sample data"
+    },
+    {
+      "id": "g05_cp16",
+      "game_id": "g05",
+      "source": "forum",
+      "text": "first night gives me something small to return to.",
+      "likes": 34,
+      "timestamp": "2026-11-14T09:00:00Z",
+      "sentiment": "positive",
+      "synthetic": true,
+      "data_label": "sample data"
+    },
+    {
+      "id": "g05_cp17",
+      "game_id": "g05",
+      "source": "reddit_style",
+      "text": "I am still deciding what to try with first night.",
+      "likes": 41,
+      "timestamp": "2026-11-14T02:00:00Z",
+      "sentiment": "neutral",
+      "synthetic": true,
+      "data_label": "sample data"
+    },
+    {
+      "id": "g05_cp18",
+      "game_id": "g05",
+      "source": "video_comment",
+      "text": "I wanted a clearer reminder about first night.",
+      "likes": 6,
+      "timestamp": "2026-11-13T19:00:00Z",
+      "sentiment": "negative",
+      "synthetic": true,
+      "data_label": "sample data"
+    },
+    {
+      "id": "g05_cp19",
+      "game_id": "g05",
+      "source": "forum",
+      "text": "I noticed new details during group coordination.",
+      "likes": 13,
+      "timestamp": "2026-11-13T12:00:00Z",
+      "sentiment": "positive",
+      "synthetic": true,
+      "data_label": "sample data"
+    },
+    {
+      "id": "g05_cp20",
+      "game_id": "g05",
+      "source": "reddit_style",
+      "text": "What did you notice about group coordination?",
+      "likes": 20,
+      "timestamp": "2026-11-13T05:00:00Z",
+      "sentiment": "neutral",
+      "synthetic": true,
+      "data_label": "sample data"
+    },
+    {
+      "id": "g05_cp21",
+      "game_id": "g05",
+      "source": "video_comment",
+      "text": "The display made group coordination hard to read.",
+      "likes": 27,
+      "timestamp": "2026-11-12T22:00:00Z",
+      "sentiment": "negative",
+      "synthetic": true,
+      "data_label": "sample data"
+    },
+    {
+      "id": "g05_cp22",
+      "game_id": "g05",
+      "source": "forum",
+      "text": "fog outside was a good surprise.",
+      "likes": 34,
+      "timestamp": "2026-11-12T15:00:00Z",
+      "sentiment": "positive",
+      "synthetic": true,
+      "data_label": "sample data"
+    },
+    {
+      "id": "g05_cp23",
+      "game_id": "g05",
+      "source": "reddit_style",
+      "text": "Can fog outside be approached another way?",
+      "likes": 41,
+      "timestamp": "2026-11-12T08:00:00Z",
+      "sentiment": "neutral",
+      "synthetic": true,
+      "data_label": "sample data"
+    },
+    {
+      "id": "g05_cp24",
+      "game_id": "g05",
+      "source": "video_comment",
+      "text": "I needed more context for fog outside.",
+      "likes": 6,
+      "timestamp": "2026-11-12T01:00:00Z",
+      "sentiment": "negative",
+      "synthetic": true,
+      "data_label": "sample data"
+    },
+    {
+      "id": "g05_cp25",
+      "game_id": "g05",
+      "source": "forum",
+      "text": "I would enjoy seeing more of supply checklist.",
+      "likes": 13,
+      "timestamp": "2026-11-11T18:00:00Z",
+      "sentiment": "positive",
+      "synthetic": true,
+      "data_label": "sample data"
+    },
+    {
+      "id": "g05_cp26",
+      "game_id": "g05",
+      "source": "reddit_style",
+      "text": "I have a question about supply checklist.",
+      "likes": 20,
+      "timestamp": "2026-11-11T11:00:00Z",
+      "sentiment": "neutral",
+      "synthetic": true,
+      "data_label": "sample data"
+    },
+    {
+      "id": "g05_cp27",
+      "game_id": "g05",
+      "source": "video_comment",
+      "text": "I lost track of supply checklist during the session.",
+      "likes": 27,
+      "timestamp": "2026-11-11T04:00:00Z",
+      "sentiment": "negative",
+      "synthetic": true,
+      "data_label": "sample data"
+    },
+    {
+      "id": "g05_cp28",
+      "game_id": "g05",
+      "source": "forum",
+      "text": "I came back to explore quiet clue again.",
+      "likes": 34,
+      "timestamp": "2026-11-10T21:00:00Z",
+      "sentiment": "positive",
+      "synthetic": true,
+      "data_label": "sample data"
+    },
+    {
+      "id": "g05_cp29",
+      "game_id": "g05",
+      "source": "reddit_style",
+      "text": "What would you explore next after quiet clue?",
+      "likes": 41,
+      "timestamp": "2026-11-10T14:00:00Z",
+      "sentiment": "neutral",
+      "synthetic": true,
+      "data_label": "sample data"
+    },
+    {
+      "id": "g05_cp30",
+      "game_id": "g05",
+      "source": "video_comment",
+      "text": "I would change how the game presents quiet clue.",
+      "likes": 6,
+      "timestamp": "2026-11-10T07:00:00Z",
+      "sentiment": "negative",
+      "synthetic": true,
+      "data_label": "sample data"
+    }
+  ],
+  "reviews": [
+    {
+      "id": "g05_r01",
+      "game_id": "g05",
+      "rating": 5,
+      "recommended": true,
+      "review_text": "The repair task planning makes the game memorable.",
+      "helpful_votes": 4,
+      "synthetic": true,
+      "data_label": "sample data"
+    },
+    {
+      "id": "g05_r02",
+      "game_id": "g05",
+      "rating": 4,
+      "recommended": true,
+      "review_text": "I enjoy how the game handles radio clues.",
+      "helpful_votes": 7,
+      "synthetic": true,
+      "data_label": "sample data"
+    },
+    {
+      "id": "g05_r03",
+      "game_id": "g05",
+      "rating": 4,
+      "recommended": true,
+      "review_text": "Good ideas, though shared supplies could be clearer.",
+      "helpful_votes": 10,
+      "synthetic": true,
+      "data_label": "sample data"
+    },
+    {
+      "id": "g05_r04",
+      "game_id": "g05",
+      "rating": 3,
+      "recommended": true,
+      "review_text": "A satisfying experience centered on station map.",
+      "helpful_votes": 13,
+      "synthetic": true,
+      "data_label": "sample data"
+    },
+    {
+      "id": "g05_r05",
+      "game_id": "g05",
+      "rating": 2,
+      "recommended": false,
+      "review_text": "I wanted more guidance around adjustable threat.",
+      "helpful_votes": 16,
+      "synthetic": true,
+      "data_label": "sample data"
+    },
+    {
+      "id": "g05_r06",
+      "game_id": "g05",
+      "rating": 5,
+      "recommended": true,
+      "review_text": "The first night gave me a reason to return.",
+      "helpful_votes": 19,
+      "synthetic": true,
+      "data_label": "sample data"
+    },
+    {
+      "id": "g05_r07",
+      "game_id": "g05",
+      "rating": 4,
+      "recommended": true,
+      "review_text": "A pleasant game with thoughtful group coordination.",
+      "helpful_votes": 22,
+      "synthetic": true,
+      "data_label": "sample data"
+    },
+    {
+      "id": "g05_r08",
+      "game_id": "g05",
+      "rating": 3,
+      "recommended": true,
+      "review_text": "I found fog outside difficult to follow.",
+      "helpful_votes": 25,
+      "synthetic": true,
+      "data_label": "sample data"
+    },
+    {
+      "id": "g05_r09",
+      "game_id": "g05",
+      "rating": 5,
+      "recommended": true,
+      "review_text": "The game makes supply checklist feel rewarding.",
+      "helpful_votes": 28,
+      "synthetic": true,
+      "data_label": "sample data"
+    },
+    {
+      "id": "g05_r10",
+      "game_id": "g05",
+      "rating": 4,
+      "recommended": true,
+      "review_text": "A strong setting and enjoyable quiet clue.",
+      "helpful_votes": 31,
+      "synthetic": true,
+      "data_label": "sample data"
+    },
+    {
+      "id": "g05_r11",
+      "game_id": "g05",
+      "rating": 1,
+      "recommended": false,
+      "review_text": "I would not recommend it because repair task planning confused me.",
+      "helpful_votes": 34,
+      "synthetic": true,
+      "data_label": "sample data"
+    },
+    {
+      "id": "g05_r12",
+      "game_id": "g05",
+      "rating": 4,
+      "recommended": true,
+      "review_text": "The radio clues is a highlight for me.",
+      "helpful_votes": 37,
+      "synthetic": true,
+      "data_label": "sample data"
+    },
+    {
+      "id": "g05_r13",
+      "game_id": "g05",
+      "rating": 5,
+      "recommended": true,
+      "review_text": "There is room to improve shared supplies, but I enjoyed it.",
+      "helpful_votes": 40,
+      "synthetic": true,
+      "data_label": "sample data"
+    },
+    {
+      "id": "g05_r14",
+      "game_id": "g05",
+      "rating": 3,
+      "recommended": true,
+      "review_text": "I liked the pace and the station map.",
+      "helpful_votes": 43,
+      "synthetic": true,
+      "data_label": "sample data"
+    },
+    {
+      "id": "g05_r15",
+      "game_id": "g05",
+      "rating": 4,
+      "recommended": true,
+      "review_text": "A good fit if you enjoy adjustable threat.",
+      "helpful_votes": 46,
+      "synthetic": true,
+      "data_label": "sample data"
+    }
+  ],
+  "trends": [
+    {
+      "id": "g05_t01",
+      "game_id": "g05",
+      "video_title": "Our First Night at Hollow Relay",
+      "views": 6751,
+      "platform": "youtube",
+      "posted_days_ago": 2
+    },
+    {
+      "id": "g05_t02",
+      "game_id": "g05",
+      "video_title": "Splitting Repair Tasks as a Team",
+      "views": 8688,
+      "platform": "tiktok",
+      "posted_days_ago": 4
+    },
+    {
+      "id": "g05_t03",
+      "game_id": "g05",
+      "video_title": "What We Learned from the Radio Clues",
+      "views": 10625,
+      "platform": "youtube",
+      "posted_days_ago": 6
+    },
+    {
+      "id": "g05_t04",
+      "game_id": "g05",
+      "video_title": "Hollow Relay: Lower Threat Session",
+      "views": 12562,
+      "platform": "youtube",
+      "posted_days_ago": 8
+    },
+    {
+      "id": "g05_t05",
+      "game_id": "g05",
+      "video_title": "A Supply Checklist Saved Our Trip",
+      "views": 14499,
+      "platform": "tiktok",
+      "posted_days_ago": 10
+    },
+    {
+      "id": "g05_t06",
+      "game_id": "g05",
+      "video_title": "Co-op Station Repair, Start to Finish",
+      "views": 16436,
+      "platform": "youtube",
+      "posted_days_ago": 12
+    },
+    {
+      "id": "g05_t07",
+      "game_id": "g05",
+      "video_title": "The Quietest Clue Was the Best One",
+      "views": 18373,
+      "platform": "youtube",
+      "posted_days_ago": 14
+    },
+    {
+      "id": "g05_t08",
+      "game_id": "g05",
+      "video_title": "Three Ways Our Group Divided the Work",
+      "views": 20310,
+      "platform": "tiktok",
+      "posted_days_ago": 16
+    },
+    {
+      "id": "g05_t09",
+      "game_id": "g05",
+      "video_title": "A Spoiler-Free Look at the Relay Station",
+      "views": 22247,
+      "platform": "youtube",
+      "posted_days_ago": 18
+    },
+    {
+      "id": "g05_t10",
+      "game_id": "g05",
+      "video_title": "We Solved the Radio Puzzle Together",
+      "views": 24184,
+      "platform": "youtube",
+      "posted_days_ago": 20
+    }
+  ],
+  "competitor_channels": [
+    {
+      "id": "g05_c01",
+      "game_id": "g05",
+      "channel_name": "Relay Room Replays",
+      "platform": "youtube",
+      "summary": "Fictional channel; shares cooperative survival discussions and practical gameplay examples.",
+      "sample_data": true
+    },
+    {
+      "id": "g05_c02",
+      "game_id": "g05",
+      "channel_name": "Fogline Clips",
+      "platform": "tiktok",
+      "summary": "Fictional channel; shares cooperative survival discussions and practical gameplay examples.",
+      "sample_data": true
+    },
+    {
+      "id": "g05_c03",
+      "game_id": "g05",
+      "channel_name": "Radio Quiet Hour",
+      "platform": "youtube",
+      "summary": "Fictional channel; shares cooperative survival discussions and practical gameplay examples.",
+      "sample_data": true
+    },
+    {
+      "id": "g05_c04",
+      "game_id": "g05",
+      "channel_name": "Station Crew Thread",
+      "platform": "reddit",
+      "summary": "Fictional channel; shares cooperative survival discussions and practical gameplay examples.",
+      "sample_data": true
+    },
+    {
+      "id": "g05_c05",
+      "game_id": "g05",
+      "channel_name": "Mountain Relay Circle",
+      "platform": "discord",
+      "summary": "Fictional channel; shares cooperative survival discussions and practical gameplay examples.",
+      "sample_data": true
+    }
+  ],
+  "keywords": [
+    "cooperative survival",
+    "gameplay guide",
+    "repair task planning",
+    "shared supplies",
+    "adjustable threat",
+    "group coordination",
+    "supply checklist",
+    "community discussion"
+  ]
+}

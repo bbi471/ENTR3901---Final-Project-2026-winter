@@ -1,0 +1,34 @@
+{
+  "data_label": "sample data",
+  "empty_page": {
+    "game_id": "g05",
+    "source": "forum",
+    "http_status": 200,
+    "items": [],
+    "expected_branch": "low_data_fallback",
+    "fallback_label": "low-data fallback",
+    "fallback_basis": "Qualitative cooperative-survival genre benchmarks; do not present them as observations about Hollow Relay."
+  },
+  "rate_limited_response": {
+    "game_id": "g06",
+    "source": "video_trends",
+    "http_status": 429,
+    "retry_after_seconds": 60,
+    "items": [],
+    "expected_behavior": "Report that this source could not be fetched; do not invent trend items. Continue only with available data or the labeled low-data fallback."
+  },
+  "very_vague_request": {
+    "request_text": "Make it better on all platforms.",
+    "expected_intake": {
+      "intent": "strategy",
+      "goal": "",
+      "platform": "multi",
+      "priority": "medium",
+      "action": "review",
+      "confidence": 0.24,
+      "needs_clarification": true,
+      "clarification_question": "Which game or niche and what outcome should this strategy focus on?"
+    },
+    "expected_behavior": "Ask this single clarifying question before research; do not infer a game or goal."
+  }
+}

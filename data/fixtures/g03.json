@@ -1,0 +1,660 @@
+{
+  "game_id": "g03",
+  "data_label": "sample data",
+  "community_posts": [
+    {
+      "id": "g03_cp01",
+      "game_id": "g03",
+      "source": "forum",
+      "text": "Me gusta practicar el atajo azul.",
+      "likes": 13,
+      "timestamp": "2026-11-18T18:00:00Z",
+      "sentiment": "positive",
+      "synthetic": true,
+      "data_label": "sample data",
+      "language": "es"
+    },
+    {
+      "id": "g03_cp02",
+      "game_id": "g03",
+      "source": "reddit_style",
+      "text": "Can someone explain how blue arch shortcut works?",
+      "likes": 20,
+      "timestamp": "2026-11-18T11:00:00Z",
+      "sentiment": "neutral",
+      "synthetic": true,
+      "data_label": "sample data",
+      "language": "en"
+    },
+    {
+      "id": "g03_cp03",
+      "game_id": "g03",
+      "source": "video_comment",
+      "text": "Me cuesta leer el atajo azul.",
+      "likes": 27,
+      "timestamp": "2026-11-18T04:00:00Z",
+      "sentiment": "negative",
+      "synthetic": true,
+      "data_label": "sample data",
+      "language": "en"
+    },
+    {
+      "id": "g03_cp04",
+      "game_id": "g03",
+      "source": "forum",
+      "text": "hovercraft handling makes the game world feel more alive.",
+      "likes": 34,
+      "timestamp": "2026-11-17T21:00:00Z",
+      "sentiment": "positive",
+      "synthetic": true,
+      "data_label": "sample data",
+      "language": "en"
+    },
+    {
+      "id": "g03_cp05",
+      "game_id": "g03",
+      "source": "reddit_style",
+      "text": "¿Cómo se aprende el manejo de la nave?",
+      "likes": 41,
+      "timestamp": "2026-11-17T14:00:00Z",
+      "sentiment": "neutral",
+      "synthetic": true,
+      "data_label": "sample data",
+      "language": "es"
+    },
+    {
+      "id": "g03_cp06",
+      "game_id": "g03",
+      "source": "video_comment",
+      "text": "Me cuesta leer el manejo de la nave.",
+      "likes": 6,
+      "timestamp": "2026-11-17T07:00:00Z",
+      "sentiment": "negative",
+      "synthetic": true,
+      "data_label": "sample data",
+      "language": "en"
+    },
+    {
+      "id": "g03_cp07",
+      "game_id": "g03",
+      "source": "forum",
+      "text": "My favorite part was ghost run.",
+      "likes": 13,
+      "timestamp": "2026-11-17T00:00:00Z",
+      "sentiment": "positive",
+      "synthetic": true,
+      "data_label": "sample data",
+      "language": "en"
+    },
+    {
+      "id": "g03_cp08",
+      "game_id": "g03",
+      "source": "reddit_style",
+      "text": "Does ghost run change later in the game?",
+      "likes": 20,
+      "timestamp": "2026-11-16T17:00:00Z",
+      "sentiment": "neutral",
+      "synthetic": true,
+      "data_label": "sample data",
+      "language": "en"
+    },
+    {
+      "id": "g03_cp09",
+      "game_id": "g03",
+      "source": "video_comment",
+      "text": "Me cuesta leer la vuelta de práctica.",
+      "likes": 27,
+      "timestamp": "2026-11-16T10:00:00Z",
+      "sentiment": "negative",
+      "synthetic": true,
+      "data_label": "sample data",
+      "language": "es"
+    },
+    {
+      "id": "g03_cp10",
+      "game_id": "g03",
+      "source": "forum",
+      "text": "Me gusta practicar la pista flotante.",
+      "likes": 34,
+      "timestamp": "2026-11-16T03:00:00Z",
+      "sentiment": "positive",
+      "synthetic": true,
+      "data_label": "sample data",
+      "language": "es"
+    },
+    {
+      "id": "g03_cp11",
+      "game_id": "g03",
+      "source": "reddit_style",
+      "text": "Which option did you choose for floating track?",
+      "likes": 41,
+      "timestamp": "2026-11-15T20:00:00Z",
+      "sentiment": "neutral",
+      "synthetic": true,
+      "data_label": "sample data",
+      "language": "en"
+    },
+    {
+      "id": "g03_cp12",
+      "game_id": "g03",
+      "source": "video_comment",
+      "text": "Me cuesta leer la pista flotante.",
+      "likes": 6,
+      "timestamp": "2026-11-15T13:00:00Z",
+      "sentiment": "negative",
+      "synthetic": true,
+      "data_label": "sample data",
+      "language": "en"
+    },
+    {
+      "id": "g03_cp13",
+      "game_id": "g03",
+      "source": "forum",
+      "text": "I like that clean turn invites a slower pace.",
+      "likes": 13,
+      "timestamp": "2026-11-15T06:00:00Z",
+      "sentiment": "positive",
+      "synthetic": true,
+      "data_label": "sample data",
+      "language": "en"
+    },
+    {
+      "id": "g03_cp14",
+      "game_id": "g03",
+      "source": "reddit_style",
+      "text": "¿Cómo se aprende la curva final?",
+      "likes": 20,
+      "timestamp": "2026-11-14T23:00:00Z",
+      "sentiment": "neutral",
+      "synthetic": true,
+      "data_label": "sample data",
+      "language": "es"
+    },
+    {
+      "id": "g03_cp15",
+      "game_id": "g03",
+      "source": "video_comment",
+      "text": "Me cuesta leer la curva final.",
+      "likes": 27,
+      "timestamp": "2026-11-14T16:00:00Z",
+      "sentiment": "negative",
+      "synthetic": true,
+      "data_label": "sample data",
+      "language": "en"
+    },
+    {
+      "id": "g03_cp16",
+      "game_id": "g03",
+      "source": "forum",
+      "text": "personal best gives me something small to return to.",
+      "likes": 34,
+      "timestamp": "2026-11-14T09:00:00Z",
+      "sentiment": "positive",
+      "synthetic": true,
+      "data_label": "sample data",
+      "language": "en"
+    },
+    {
+      "id": "g03_cp17",
+      "game_id": "g03",
+      "source": "reddit_style",
+      "text": "I am still deciding what to try with personal best.",
+      "likes": 41,
+      "timestamp": "2026-11-14T02:00:00Z",
+      "sentiment": "neutral",
+      "synthetic": true,
+      "data_label": "sample data",
+      "language": "en"
+    },
+    {
+      "id": "g03_cp18",
+      "game_id": "g03",
+      "source": "video_comment",
+      "text": "Me cuesta leer mi mejor tiempo.",
+      "likes": 6,
+      "timestamp": "2026-11-13T19:00:00Z",
+      "sentiment": "negative",
+      "synthetic": true,
+      "data_label": "sample data",
+      "language": "es"
+    },
+    {
+      "id": "g03_cp19",
+      "game_id": "g03",
+      "source": "forum",
+      "text": "Me gusta practicar la ruta alternativa.",
+      "likes": 13,
+      "timestamp": "2026-11-13T12:00:00Z",
+      "sentiment": "positive",
+      "synthetic": true,
+      "data_label": "sample data",
+      "language": "es"
+    },
+    {
+      "id": "g03_cp20",
+      "game_id": "g03",
+      "source": "reddit_style",
+      "text": "What did you notice about track edge?",
+      "likes": 20,
+      "timestamp": "2026-11-13T05:00:00Z",
+      "sentiment": "neutral",
+      "synthetic": true,
+      "data_label": "sample data",
+      "language": "en"
+    },
+    {
+      "id": "g03_cp21",
+      "game_id": "g03",
+      "source": "video_comment",
+      "text": "Me cuesta leer la ruta alternativa.",
+      "likes": 27,
+      "timestamp": "2026-11-12T22:00:00Z",
+      "sentiment": "negative",
+      "synthetic": true,
+      "data_label": "sample data",
+      "language": "en"
+    },
+    {
+      "id": "g03_cp22",
+      "game_id": "g03",
+      "source": "forum",
+      "text": "practice lap was a good surprise.",
+      "likes": 34,
+      "timestamp": "2026-11-12T15:00:00Z",
+      "sentiment": "positive",
+      "synthetic": true,
+      "data_label": "sample data",
+      "language": "en"
+    },
+    {
+      "id": "g03_cp23",
+      "game_id": "g03",
+      "source": "reddit_style",
+      "text": "¿Cómo se aprende el fantasma?",
+      "likes": 41,
+      "timestamp": "2026-11-12T08:00:00Z",
+      "sentiment": "neutral",
+      "synthetic": true,
+      "data_label": "sample data",
+      "language": "es"
+    },
+    {
+      "id": "g03_cp24",
+      "game_id": "g03",
+      "source": "video_comment",
+      "text": "Me cuesta leer el fantasma.",
+      "likes": 6,
+      "timestamp": "2026-11-12T01:00:00Z",
+      "sentiment": "negative",
+      "synthetic": true,
+      "data_label": "sample data",
+      "language": "en"
+    },
+    {
+      "id": "g03_cp25",
+      "game_id": "g03",
+      "source": "forum",
+      "text": "I would enjoy seeing more of alternate route.",
+      "likes": 13,
+      "timestamp": "2026-11-11T18:00:00Z",
+      "sentiment": "positive",
+      "synthetic": true,
+      "data_label": "sample data",
+      "language": "en"
+    },
+    {
+      "id": "g03_cp26",
+      "game_id": "g03",
+      "source": "reddit_style",
+      "text": "I have a question about alternate route.",
+      "likes": 20,
+      "timestamp": "2026-11-11T11:00:00Z",
+      "sentiment": "neutral",
+      "synthetic": true,
+      "data_label": "sample data",
+      "language": "en"
+    },
+    {
+      "id": "g03_cp27",
+      "game_id": "g03",
+      "source": "video_comment",
+      "text": "Me cuesta leer la carrera corta.",
+      "likes": 27,
+      "timestamp": "2026-11-11T04:00:00Z",
+      "sentiment": "negative",
+      "synthetic": true,
+      "data_label": "sample data",
+      "language": "es"
+    },
+    {
+      "id": "g03_cp28",
+      "game_id": "g03",
+      "source": "forum",
+      "text": "Me gusta practicar la última curva.",
+      "likes": 34,
+      "timestamp": "2026-11-10T21:00:00Z",
+      "sentiment": "positive",
+      "synthetic": true,
+      "data_label": "sample data",
+      "language": "es"
+    },
+    {
+      "id": "g03_cp29",
+      "game_id": "g03",
+      "source": "reddit_style",
+      "text": "What would you explore next after last turn?",
+      "likes": 41,
+      "timestamp": "2026-11-10T14:00:00Z",
+      "sentiment": "neutral",
+      "synthetic": true,
+      "data_label": "sample data",
+      "language": "en"
+    },
+    {
+      "id": "g03_cp30",
+      "game_id": "g03",
+      "source": "video_comment",
+      "text": "Me cuesta leer la última curva.",
+      "likes": 6,
+      "timestamp": "2026-11-10T07:00:00Z",
+      "sentiment": "negative",
+      "synthetic": true,
+      "data_label": "sample data",
+      "language": "en"
+    }
+  ],
+  "reviews": [
+    {
+      "id": "g03_r01",
+      "game_id": "g03",
+      "rating": 5,
+      "recommended": true,
+      "review_text": "The blue arch shortcut makes the game memorable.",
+      "helpful_votes": 4,
+      "synthetic": true,
+      "data_label": "sample data"
+    },
+    {
+      "id": "g03_r02",
+      "game_id": "g03",
+      "rating": 4,
+      "recommended": true,
+      "review_text": "I enjoy how the game handles hovercraft handling.",
+      "helpful_votes": 7,
+      "synthetic": true,
+      "data_label": "sample data"
+    },
+    {
+      "id": "g03_r03",
+      "game_id": "g03",
+      "rating": 4,
+      "recommended": true,
+      "review_text": "Good ideas, though ghost run could be clearer.",
+      "helpful_votes": 10,
+      "synthetic": true,
+      "data_label": "sample data"
+    },
+    {
+      "id": "g03_r04",
+      "game_id": "g03",
+      "rating": 3,
+      "recommended": true,
+      "review_text": "A satisfying experience centered on floating track.",
+      "helpful_votes": 13,
+      "synthetic": true,
+      "data_label": "sample data"
+    },
+    {
+      "id": "g03_r05",
+      "game_id": "g03",
+      "rating": 2,
+      "recommended": false,
+      "review_text": "I wanted more guidance around clean turn.",
+      "helpful_votes": 16,
+      "synthetic": true,
+      "data_label": "sample data"
+    },
+    {
+      "id": "g03_r06",
+      "game_id": "g03",
+      "rating": 5,
+      "recommended": true,
+      "review_text": "The personal best gave me a reason to return.",
+      "helpful_votes": 19,
+      "synthetic": true,
+      "data_label": "sample data"
+    },
+    {
+      "id": "g03_r07",
+      "game_id": "g03",
+      "rating": 4,
+      "recommended": true,
+      "review_text": "A pleasant game with thoughtful track edge.",
+      "helpful_votes": 22,
+      "synthetic": true,
+      "data_label": "sample data"
+    },
+    {
+      "id": "g03_r08",
+      "game_id": "g03",
+      "rating": 3,
+      "recommended": true,
+      "review_text": "I found practice lap difficult to follow.",
+      "helpful_votes": 25,
+      "synthetic": true,
+      "data_label": "sample data"
+    },
+    {
+      "id": "g03_r09",
+      "game_id": "g03",
+      "rating": 5,
+      "recommended": true,
+      "review_text": "The game makes alternate route feel rewarding.",
+      "helpful_votes": 28,
+      "synthetic": true,
+      "data_label": "sample data"
+    },
+    {
+      "id": "g03_r10",
+      "game_id": "g03",
+      "rating": 4,
+      "recommended": true,
+      "review_text": "A strong setting and enjoyable last turn.",
+      "helpful_votes": 31,
+      "synthetic": true,
+      "data_label": "sample data"
+    },
+    {
+      "id": "g03_r11",
+      "game_id": "g03",
+      "rating": 1,
+      "recommended": false,
+      "review_text": "I would not recommend it because blue arch shortcut confused me.",
+      "helpful_votes": 34,
+      "synthetic": true,
+      "data_label": "sample data"
+    },
+    {
+      "id": "g03_r12",
+      "game_id": "g03",
+      "rating": 4,
+      "recommended": true,
+      "review_text": "The hovercraft handling is a highlight for me.",
+      "helpful_votes": 37,
+      "synthetic": true,
+      "data_label": "sample data"
+    },
+    {
+      "id": "g03_r13",
+      "game_id": "g03",
+      "rating": 5,
+      "recommended": true,
+      "review_text": "There is room to improve ghost run, but I enjoyed it.",
+      "helpful_votes": 40,
+      "synthetic": true,
+      "data_label": "sample data"
+    },
+    {
+      "id": "g03_r14",
+      "game_id": "g03",
+      "rating": 3,
+      "recommended": true,
+      "review_text": "I liked the pace and the floating track.",
+      "helpful_votes": 43,
+      "synthetic": true,
+      "data_label": "sample data"
+    },
+    {
+      "id": "g03_r15",
+      "game_id": "g03",
+      "rating": 4,
+      "recommended": true,
+      "review_text": "A good fit if you enjoy clean turn.",
+      "helpful_votes": 46,
+      "synthetic": true,
+      "data_label": "sample data"
+    }
+  ],
+  "trends": [
+    {
+      "id": "g03_t01",
+      "game_id": "g03",
+      "video_title": "One Lap, No Cuts: Learning the Blue Arch",
+      "views": 6751,
+      "platform": "youtube",
+      "posted_days_ago": 2
+    },
+    {
+      "id": "g03_t02",
+      "game_id": "g03",
+      "video_title": "Two Hovercraft, Two Handling Styles",
+      "views": 8688,
+      "platform": "tiktok",
+      "posted_days_ago": 4
+    },
+    {
+      "id": "g03_t03",
+      "game_id": "g03",
+      "video_title": "Can I Beat My Own Ghost Run?",
+      "views": 10625,
+      "platform": "youtube",
+      "posted_days_ago": 6
+    },
+    {
+      "id": "g03_t04",
+      "game_id": "g03",
+      "video_title": "Finding the Safer Shortcut",
+      "views": 12562,
+      "platform": "youtube",
+      "posted_days_ago": 8
+    },
+    {
+      "id": "g03_t05",
+      "game_id": "g03",
+      "video_title": "Starling Drift: First Track Practice",
+      "views": 14499,
+      "platform": "tiktok",
+      "posted_days_ago": 10
+    },
+    {
+      "id": "g03_t06",
+      "game_id": "g03",
+      "video_title": "Una vuelta completa sin cortes",
+      "views": 16436,
+      "platform": "youtube",
+      "posted_days_ago": 12
+    },
+    {
+      "id": "g03_t07",
+      "game_id": "g03",
+      "video_title": "My Last-Turn Personal Best",
+      "views": 18373,
+      "platform": "youtube",
+      "posted_days_ago": 14
+    },
+    {
+      "id": "g03_t08",
+      "game_id": "g03",
+      "video_title": "Track Edge Visibility: A Quick Look",
+      "views": 20310,
+      "platform": "tiktok",
+      "posted_days_ago": 16
+    },
+    {
+      "id": "g03_t09",
+      "game_id": "g03",
+      "video_title": "Mejorando una curva cada vez",
+      "views": 22247,
+      "platform": "youtube",
+      "posted_days_ago": 18
+    },
+    {
+      "id": "g03_t10",
+      "game_id": "g03",
+      "video_title": "The Shortcut Took Three Attempts",
+      "views": 24184,
+      "platform": "youtube",
+      "posted_days_ago": 20
+    }
+  ],
+  "competitor_channels": [
+    {
+      "id": "g03_c01",
+      "game_id": "g03",
+      "channel_name": "Clean Line Workshop",
+      "platform": "youtube",
+      "summary": "Fictional channel; shares arcade racing discussions and practical gameplay examples.",
+      "sample_data": true
+    },
+    {
+      "id": "g03_c02",
+      "game_id": "g03",
+      "channel_name": "Hovercraft Minute",
+      "platform": "tiktok",
+      "summary": "Fictional channel; shares arcade racing discussions and practical gameplay examples.",
+      "sample_data": true
+    },
+    {
+      "id": "g03_c03",
+      "game_id": "g03",
+      "channel_name": "Personal Best Desk",
+      "platform": "youtube",
+      "summary": "Fictional channel; shares arcade racing discussions and practical gameplay examples.",
+      "sample_data": true
+    },
+    {
+      "id": "g03_c04",
+      "game_id": "g03",
+      "channel_name": "Drift Route Notes",
+      "platform": "reddit",
+      "summary": "Fictional channel; shares arcade racing discussions and practical gameplay examples.",
+      "sample_data": true
+    },
+    {
+      "id": "g03_c05",
+      "game_id": "g03",
+      "channel_name": "Starling Practice Room",
+      "platform": "discord",
+      "summary": "Fictional channel; shares arcade racing discussions and practical gameplay examples.",
+      "sample_data": true
+    }
+  ],
+  "keywords": [
+    "arcade racing",
+    "gameplay guide",
+    "blue arch shortcut",
+    "ghost run",
+    "clean turn",
+    "track edge",
+    "alternate route",
+    "community discussion"
+  ],
+  "edge_case": {
+    "type": "mixed_language_set",
+    "languages": [
+      "en",
+      "es"
+    ],
+    "sample_data": true
+  }
+}

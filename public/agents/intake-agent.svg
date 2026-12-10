@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-labelledby="t d">
+  <title id="t">Intake Agent</title><desc id="d">A request card with a teal check mark.</desc>
+  <rect x="4" y="4" width="120" height="120" rx="32" fill="#102A43"/>
+  <rect x="29" y="22" width="70" height="84" rx="12" fill="#fff"/>
+  <rect x="42" y="37" width="42" height="7" rx="3.5" fill="#52606D"/>
+  <rect x="42" y="54" width="34" height="6" rx="3" fill="#AEBCC8"/>
+  <path d="m43 79 9 9 19-21" fill="none" stroke="#006D77" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

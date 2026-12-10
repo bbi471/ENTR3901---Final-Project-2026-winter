@@ -1,0 +1,63 @@
+{
+  "id": "ex04",
+  "data_label": "sample data",
+  "game_id": "g05",
+  "persona_id": "p06",
+  "agents": {
+    "intake": {
+      "intent": "strategy",
+      "goal": "Introduce Hollow Relay's cooperative planning to community organizers.",
+      "platform": "discord",
+      "priority": "medium",
+      "action": "normal",
+      "confidence": 0.87,
+      "needs_clarification": false,
+      "clarification_question": ""
+    },
+    "research": {
+      "summary": "The simulated forum source returned an empty page. This run has no usable community, review, trend or competitor records. Low-data fallback: use qualitative cooperative-survival genre guidance, not claims about Hollow Relay players.",
+      "evidence_ids": ["branch_cases.empty_page", "g05"],
+      "fallback_label": "low-data fallback",
+      "fallback_basis": "Qualitative cooperative-survival genre benchmarks; do not present them as observations about Hollow Relay."
+    },
+    "persona": {
+      "persona_id": "p06",
+      "summary": "Nessa Quill organizes group sessions and prefers clear event details, flexible participation and welcoming discussion. These are persona-library details, not scraped findings."
+    },
+    "strategy": {
+      "pillars": ["Plan together", "Follow radio clues", "Choose a comfortable challenge"],
+      "platform_mix": [{"platform":"discord","share":0.5},{"platform":"twitch","share":0.3},{"platform":"youtube","share":0.2}],
+      "calendar": [
+        {"week":1,"platform":"discord","item":"Welcome post about cooperative repair and supply planning"},
+        {"week":2,"platform":"twitch","item":"Group coordination session"},
+        {"week":3,"platform":"youtube","item":"Spoiler-safe radio-network overview"},
+        {"week":4,"platform":"discord","item":"Group-play preferences and adjustable challenge discussion"}
+      ]
+    },
+    "writer": {
+      "video_concepts": [
+        {"title":"How Could Your Group Divide the Repair Tasks?","format":"Discord discussion","platform":"discord","persona_id":"p06","hook":"A repair station gives a group a planning question: who takes which task?","outline":["Introduce cooperative repair","Offer two possible ways to divide work","Invite approaches","Make reading along welcome"],"scores":{"audience_fit":0.84,"trend_fit":0.4,"originality":0.74},"reasons":["The game catalog describes cooperative repair and shared supplies (g05).","Nessa's persona values flexible group events (p06)."],"evidence":"low"},
+        {"title":"A Spoiler-Safe Look at the Radio Network","format":"YouTube overview","platform":"youtube","persona_id":"p06","hook":"How can a group compare clues without revealing story endings?","outline":["Describe the radio network","Show how players can discuss clues","Avoid plot conclusions","Invite spoiler-safe questions"],"scores":{"audience_fit":0.78,"trend_fit":0.35,"originality":0.72},"reasons":["The game catalog describes a radio network used to piece together events (g05).","The persona record favors welcoming group communication (p06)."],"evidence":"low"},
+        {"title":"Pick a Threat Setting That Fits Your Group","format":"Twitch session","platform":"twitch","persona_id":"p06","hook":"Before a group session, talk about what challenge level feels comfortable.","outline":["Introduce adjustable threat intensity","Describe the option without ranking players","Invite preferences","Respect different comfort levels"],"scores":{"audience_fit":0.82,"trend_fit":0.3,"originality":0.7},"reasons":["The game feature list includes adjustable threat intensity (g05).","Nessa's persona values flexible participation (p06)."],"evidence":"low"}
+      ],
+      "short_form_scripts": [
+        "A co-op repair task can start with one question: who wants to handle what?",
+        "The game includes shared supplies. How would your group decide what to bring?",
+        "Compare a radio clue without sharing the ending. What would you ask first?",
+        "Hollow Relay has adjustable threat intensity. Talk about what feels comfortable for your session.",
+        "Join the session, follow the discussion or skip this one. Choose what suits you."
+      ],
+      "social_posts": [
+        {"platform":"discord","text":"Low-data fallback idea: how would your group divide cooperative repair tasks?"},
+        {"platform":"discord","text":"Spoiler-safe radio-clue discussion: share a question, not a story reveal."},
+        {"platform":"twitch","text":"Tonight's session looks at group coordination. We will explain our choices as we go."},
+        {"platform":"youtube","text":"Hollow Relay includes adjustable threat intensity. What helps your group choose a comfortable setting?"},
+        {"platform":"discord","text":"You're welcome to join the session or read along later. No response is required."}
+      ],
+      "newsletter": {"subject":"A low-data plan for cooperative play","body":"Our research source returned an empty page, so this plan uses a clearly labeled low-data fallback rather than claims about community sentiment. Hollow Relay's catalog description includes repair tasks, shared supplies, a radio network and adjustable threat intensity.","cta":"Reply with a cooperative-play question you would like us to explore."},
+      "discord_announcement":"Low-data fallback: our sample research page was empty, so this is a genre-informed prompt, not a summary of community opinion. Hollow Relay includes cooperative repair and shared supplies. How would your group divide the work? Join in or read along."
+    },
+    "critic": {"passed":true,"scores":{"clarity":9,"persona_fit":9,"data_grounding":8,"originality":7},"issues":[],"revision_notes":[]}
+  },
+  "approval_status": "awaiting_human_approval"
+}

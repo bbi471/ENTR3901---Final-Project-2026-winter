@@ -1,0 +1,510 @@
+{
+  "product": "GameWiseMatch",
+  "alt_text_policy": "Use informative alt text for meaningful images. Decorative imagery uses empty alt. Every interface icon has a visible label or the manifest label as its aria-label.",
+  "naming_convention": "Lowercase kebab-case filenames; stable game IDs g01-g12 and persona IDs p01-p08.",
+  "attribution": {
+    "original": "GameWiseMatch logo, favicon, agent avatars, icon drawings, fictional data and art prompts are original project content.",
+    "icons": "Icon IDs correspond to the requested Lucide names; the included SVG drawings are original simplified line art, not copied Lucide artwork.",
+    "fonts": "Manrope and Atkinson Hyperlegible are Google Fonts distributed under the SIL Open Font License; retain license notices if bundled."
+  },
+  "assets": [
+    {
+      "path": "public/brand/logo.svg",
+      "alt": "GameWiseMatch logo: a conversation card with game controls beside the GameWiseMatch wordmark.",
+      "delivery": "svg",
+      "source": "public/brand/logo.svg"
+    },
+    {
+      "path": "public/brand/favicon.svg",
+      "alt": "GameWiseMatch",
+      "delivery": "svg",
+      "source": "public/brand/favicon.svg"
+    },
+    {
+      "path": "public/icons/layout-dashboard.svg",
+      "alt": "Dashboard",
+      "delivery": "labeled SVG icon",
+      "source": "public/icons/icons.svg#layout-dashboard"
+    },
+    {
+      "path": "public/icons/gamepad-2.svg",
+      "alt": "Choose a game",
+      "delivery": "labeled SVG icon",
+      "source": "public/icons/icons.svg#gamepad-2"
+    },
+    {
+      "path": "public/icons/target.svg",
+      "alt": "Set a goal",
+      "delivery": "labeled SVG icon",
+      "source": "public/icons/icons.svg#target"
+    },
+    {
+      "path": "public/icons/panels-top-left.svg",
+      "alt": "Choose platforms",
+      "delivery": "labeled SVG icon",
+      "source": "public/icons/icons.svg#panels-top-left"
+    },
+    {
+      "path": "public/icons/list-checks.svg",
+      "alt": "Intake decision",
+      "delivery": "labeled SVG icon",
+      "source": "public/icons/icons.svg#list-checks"
+    },
+    {
+      "path": "public/icons/search.svg",
+      "alt": "Search",
+      "delivery": "labeled SVG icon",
+      "source": "public/icons/icons.svg#search"
+    },
+    {
+      "path": "public/icons/radar.svg",
+      "alt": "Trend signals",
+      "delivery": "labeled SVG icon",
+      "source": "public/icons/icons.svg#radar"
+    },
+    {
+      "path": "public/icons/users-round.svg",
+      "alt": "Personas",
+      "delivery": "labeled SVG icon",
+      "source": "public/icons/icons.svg#users-round"
+    },
+    {
+      "path": "public/icons/tags.svg",
+      "alt": "Content pillars",
+      "delivery": "labeled SVG icon",
+      "source": "public/icons/icons.svg#tags"
+    },
+    {
+      "path": "public/icons/calendar-days.svg",
+      "alt": "Four-week calendar",
+      "delivery": "labeled SVG icon",
+      "source": "public/icons/icons.svg#calendar-days"
+    },
+    {
+      "path": "public/icons/clapperboard.svg",
+      "alt": "Video concepts",
+      "delivery": "labeled SVG icon",
+      "source": "public/icons/icons.svg#clapperboard"
+    },
+    {
+      "path": "public/icons/captions.svg",
+      "alt": "Short-form scripts",
+      "delivery": "labeled SVG icon",
+      "source": "public/icons/icons.svg#captions"
+    },
+    {
+      "path": "public/icons/message-circle.svg",
+      "alt": "Community posts",
+      "delivery": "labeled SVG icon",
+      "source": "public/icons/icons.svg#message-circle"
+    },
+    {
+      "path": "public/icons/mail.svg",
+      "alt": "Newsletter",
+      "delivery": "labeled SVG icon",
+      "source": "public/icons/icons.svg#mail"
+    },
+    {
+      "path": "public/icons/megaphone.svg",
+      "alt": "Discord announcement",
+      "delivery": "labeled SVG icon",
+      "source": "public/icons/icons.svg#megaphone"
+    },
+    {
+      "path": "public/icons/shield-check.svg",
+      "alt": "Critic review",
+      "delivery": "labeled SVG icon",
+      "source": "public/icons/icons.svg#shield-check"
+    },
+    {
+      "path": "public/icons/gauge.svg",
+      "alt": "Critic scores",
+      "delivery": "labeled SVG icon",
+      "source": "public/icons/icons.svg#gauge"
+    },
+    {
+      "path": "public/icons/git-branch.svg",
+      "alt": "Revision loop",
+      "delivery": "labeled SVG icon",
+      "source": "public/icons/icons.svg#git-branch"
+    },
+    {
+      "path": "public/icons/circle-help.svg",
+      "alt": "Clarifying question",
+      "delivery": "labeled SVG icon",
+      "source": "public/icons/icons.svg#circle-help"
+    },
+    {
+      "path": "public/icons/database.svg",
+      "alt": "Research data coverage",
+      "delivery": "labeled SVG icon",
+      "source": "public/icons/icons.svg#database"
+    },
+    {
+      "path": "public/icons/lock-keyhole.svg",
+      "alt": "Privacy and account security",
+      "delivery": "labeled SVG icon",
+      "source": "public/icons/icons.svg#lock-keyhole"
+    },
+    {
+      "path": "public/icons/clipboard-check.svg",
+      "alt": "Human approval",
+      "delivery": "labeled SVG icon",
+      "source": "public/icons/icons.svg#clipboard-check"
+    },
+    {
+      "path": "public/icons/download.svg",
+      "alt": "Approved export",
+      "delivery": "labeled SVG icon",
+      "source": "public/icons/icons.svg#download"
+    },
+    {
+      "path": "public/icons/bookmark.svg",
+      "alt": "Saved strategy",
+      "delivery": "labeled SVG icon",
+      "source": "public/icons/icons.svg#bookmark"
+    },
+    {
+      "path": "public/icons/sliders-horizontal.svg",
+      "alt": "Filters",
+      "delivery": "labeled SVG icon",
+      "source": "public/icons/icons.svg#sliders-horizontal"
+    },
+    {
+      "path": "public/icons/settings-2.svg",
+      "alt": "Preferences",
+      "delivery": "labeled SVG icon",
+      "source": "public/icons/icons.svg#settings-2"
+    },
+    {
+      "path": "public/icons/circle-alert.svg",
+      "alt": "Error or limitation",
+      "delivery": "labeled SVG icon",
+      "source": "public/icons/icons.svg#circle-alert"
+    },
+    {
+      "path": "public/icons/check.svg",
+      "alt": "Completed step",
+      "delivery": "labeled SVG icon",
+      "source": "public/icons/icons.svg#check"
+    },
+    {
+      "path": "public/icons/loader-circle.svg",
+      "alt": "Loading",
+      "delivery": "labeled SVG icon",
+      "source": "public/icons/icons.svg#loader-circle"
+    },
+    {
+      "path": "public/icons/accessibility.svg",
+      "alt": "Accessibility preferences",
+      "delivery": "labeled SVG icon",
+      "source": "public/icons/icons.svg#accessibility"
+    },
+    {
+      "path": "public/agents/intake-agent.svg",
+      "alt": "A request card with a teal check mark.",
+      "delivery": "svg",
+      "source": "public/agents/intake-agent.svg"
+    },
+    {
+      "path": "public/agents/research-agent.svg",
+      "alt": "A lens examining three community signal points.",
+      "delivery": "svg",
+      "source": "public/agents/research-agent.svg"
+    },
+    {
+      "path": "public/agents/persona-agent.svg",
+      "alt": "Three abstract audience profiles grouped together.",
+      "delivery": "svg",
+      "source": "public/agents/persona-agent.svg"
+    },
+    {
+      "path": "public/agents/strategy-agent.svg",
+      "alt": "A compass pointing toward a four-part plan.",
+      "delivery": "svg",
+      "source": "public/agents/strategy-agent.svg"
+    },
+    {
+      "path": "public/agents/writer-agent.svg",
+      "alt": "A speech bubble and a teal writing pen.",
+      "delivery": "svg",
+      "source": "public/agents/writer-agent.svg"
+    },
+    {
+      "path": "public/agents/critic-agent.svg",
+      "alt": "A shield with a scored review and check mark.",
+      "delivery": "svg",
+      "source": "public/agents/critic-agent.svg"
+    },
+    {
+      "path": "public/illustrations/spots/landing-hero.webp",
+      "alt": "Community conversation signals arranged into a four-week content plan.",
+      "delivery": "image prompt",
+      "source": "data/illustration-prompts.json#landing-hero"
+    },
+    {
+      "path": "public/illustrations/spots/research-signals.webp",
+      "alt": "A lens connecting public discussion cards to an evidence summary.",
+      "delivery": "image prompt",
+      "source": "data/illustration-prompts.json#research-signals"
+    },
+    {
+      "path": "public/illustrations/spots/persona-motivations.webp",
+      "alt": "Three fictional player archetypes shown through distinct play-style symbols.",
+      "delivery": "image prompt",
+      "source": "data/illustration-prompts.json#persona-motivations"
+    },
+    {
+      "path": "public/illustrations/spots/four-week-calendar.webp",
+      "alt": "A four-week content calendar with varied formats and a review marker.",
+      "delivery": "image prompt",
+      "source": "data/illustration-prompts.json#four-week-calendar"
+    },
+    {
+      "path": "public/illustrations/spots/low-data-fallback.webp",
+      "alt": "A few evidence cards beside a separate genre-reference compass.",
+      "delivery": "image prompt",
+      "source": "data/illustration-prompts.json#low-data-fallback"
+    },
+    {
+      "path": "public/illustrations/spots/human-approval.webp",
+      "alt": "A content card waiting for a human approval check before export.",
+      "delivery": "image prompt",
+      "source": "data/illustration-prompts.json#human-approval"
+    },
+    {
+      "path": "public/illustrations/spots/empty-dashboard.webp",
+      "alt": "An open strategy notebook ready for a game team's first plan.",
+      "delivery": "image prompt",
+      "source": "data/illustration-prompts.json#empty-dashboard"
+    },
+    {
+      "path": "public/illustrations/spots/workflow-help.webp",
+      "alt": "Six connected shapes represent intake, research, personas, strategy, writing and critique.",
+      "delivery": "image prompt",
+      "source": "data/illustration-prompts.json#workflow-help"
+    },
+    {
+      "path": "public/illustrations/covers/g01-mosslight-harbor.webp",
+      "alt": "A lantern-lit coastal harbor with a small boat and moss-green workshop",
+      "delivery": "image prompt",
+      "source": "data/games.json#g01.cover_art_prompt"
+    },
+    {
+      "path": "public/illustrations/covers/g02-iron-orchard.webp",
+      "alt": "A green orchard and small crew set among giant rusted machines",
+      "delivery": "image prompt",
+      "source": "data/games.json#g02.cover_art_prompt"
+    },
+    {
+      "path": "public/illustrations/covers/g03-starling-drift.webp",
+      "alt": "A teal hovercraft banking around a floating race track",
+      "delivery": "image prompt",
+      "source": "data/games.json#g03.cover_art_prompt"
+    },
+    {
+      "path": "public/illustrations/covers/g04-velvet-circuit.webp",
+      "alt": "Sound rings linking small music venues in a city at dusk",
+      "delivery": "image prompt",
+      "source": "data/games.json#g04.cover_art_prompt"
+    },
+    {
+      "path": "public/illustrations/covers/g05-hollow-relay.webp",
+      "alt": "A lit mountain relay station surrounded by fog",
+      "delivery": "image prompt",
+      "source": "data/games.json#g05.cover_art_prompt"
+    },
+    {
+      "path": "public/illustrations/covers/g06-sproutbound.webp",
+      "alt": "A glass greenhouse wagon crossing a green hillside",
+      "delivery": "image prompt",
+      "source": "data/games.json#g06.cover_art_prompt"
+    },
+    {
+      "path": "public/illustrations/covers/g07-tern-tallow.webp",
+      "alt": "A small island galley meal with a tern at the porthole",
+      "delivery": "image prompt",
+      "source": "data/games.json#g07.cover_art_prompt"
+    },
+    {
+      "path": "public/illustrations/covers/g08-rookery-9.webp",
+      "alt": "A cliffside settlement connected by bridges and workshops",
+      "delivery": "image prompt",
+      "source": "data/games.json#g08.cover_art_prompt"
+    },
+    {
+      "path": "public/illustrations/covers/g09-cloudwhistle.webp",
+      "alt": "A small courier gliding between cloud islands",
+      "delivery": "image prompt",
+      "source": "data/games.json#g09.cover_art_prompt"
+    },
+    {
+      "path": "public/illustrations/covers/g10-glass-meridian.webp",
+      "alt": "Light passing through glass lenses inside an orbital observatory",
+      "delivery": "image prompt",
+      "source": "data/games.json#g10.cover_art_prompt"
+    },
+    {
+      "path": "public/illustrations/covers/g11-lantern-league.webp",
+      "alt": "A glowing lanternball above a neighborhood court at twilight",
+      "delivery": "image prompt",
+      "source": "data/games.json#g11.cover_art_prompt"
+    },
+    {
+      "path": "public/illustrations/covers/g12-pebblewake.webp",
+      "alt": "Tiny imaginary fish swimming above patterned stones in a calm aquarium",
+      "delivery": "image prompt",
+      "source": "data/games.json#g12.cover_art_prompt"
+    },
+    {
+      "path": "public/illustrations/personas/p01-mira-vale.webp",
+      "alt": "Teal moth token beside a small sprout",
+      "delivery": "image prompt",
+      "source": "data/personas.json#p01.avatar_prompt"
+    },
+    {
+      "path": "public/illustrations/personas/p02-devon-pike.webp",
+      "alt": "Navy tactics token on a route with two decision nodes",
+      "delivery": "image prompt",
+      "source": "data/personas.json#p02.avatar_prompt"
+    },
+    {
+      "path": "public/illustrations/personas/p03-jo-kestrel.webp",
+      "alt": "Open storybook with a teal feather and amber star",
+      "delivery": "image prompt",
+      "source": "data/personas.json#p03.avatar_prompt"
+    },
+    {
+      "path": "public/illustrations/personas/p04-linh-orin.webp",
+      "alt": "Interface tiles showing a toggle, captions and focus indicator",
+      "delivery": "image prompt",
+      "source": "data/personas.json#p04.avatar_prompt"
+    },
+    {
+      "path": "public/illustrations/personas/p05-rafi-calder.webp",
+      "alt": "Coral comet circling a teal checkpoint ring",
+      "delivery": "image prompt",
+      "source": "data/personas.json#p05.avatar_prompt"
+    },
+    {
+      "path": "public/illustrations/personas/p06-nessa-quill.webp",
+      "alt": "Community lantern with conversation dots and a welcome ribbon",
+      "delivery": "image prompt",
+      "source": "data/personas.json#p06.avatar_prompt"
+    },
+    {
+      "path": "public/illustrations/personas/p07-owen-sable.webp",
+      "alt": "A game token beside a simple clock and bookmark",
+      "delivery": "image prompt",
+      "source": "data/personas.json#p07.avatar_prompt"
+    },
+    {
+      "path": "public/illustrations/personas/p08-tavi-rowan.webp",
+      "alt": "A play window, audience bubble and branching path",
+      "delivery": "image prompt",
+      "source": "data/personas.json#p08.avatar_prompt"
+    },
+    {
+      "path": "design/mockup-prompts.json#landing",
+      "alt": "GameWiseMatch landing page showing the hero, six-agent workflow and sample strategy.",
+      "delivery": "mockup prompt",
+      "source": "design/mockup-prompts.json"
+    },
+    {
+      "path": "design/mockup-prompts.json#sign-in",
+      "alt": "GameWiseMatch sign-in form with email, password and account links.",
+      "delivery": "mockup prompt",
+      "source": "design/mockup-prompts.json"
+    },
+    {
+      "path": "design/mockup-prompts.json#sign-up",
+      "alt": "GameWiseMatch account form with password guidance and privacy links.",
+      "delivery": "mockup prompt",
+      "source": "design/mockup-prompts.json"
+    },
+    {
+      "path": "design/mockup-prompts.json#dashboard",
+      "alt": "GameWiseMatch dashboard with a new-strategy action and sample strategy.",
+      "delivery": "mockup prompt",
+      "source": "design/mockup-prompts.json"
+    },
+    {
+      "path": "design/mockup-prompts.json#new-strategy",
+      "alt": "GameWiseMatch form for game, goal, platform and audience context.",
+      "delivery": "mockup prompt",
+      "source": "design/mockup-prompts.json"
+    },
+    {
+      "path": "design/mockup-prompts.json#progress",
+      "alt": "Six-agent workflow with Research active for a sample game request.",
+      "delivery": "mockup prompt",
+      "source": "design/mockup-prompts.json"
+    },
+    {
+      "path": "design/mockup-prompts.json#result",
+      "alt": "Sample research, persona, pillars, calendar and Critic status.",
+      "delivery": "mockup prompt",
+      "source": "design/mockup-prompts.json"
+    },
+    {
+      "path": "design/mockup-prompts.json#personas",
+      "alt": "Fictional persona Mira Vale and her preferred content formats.",
+      "delivery": "mockup prompt",
+      "source": "design/mockup-prompts.json"
+    },
+    {
+      "path": "design/mockup-prompts.json#calendar",
+      "alt": "Four-week Mosslight Harbor plan with items awaiting approval.",
+      "delivery": "mockup prompt",
+      "source": "design/mockup-prompts.json"
+    },
+    {
+      "path": "design/mockup-prompts.json#saved",
+      "alt": "Sample Mosslight Harbor and Iron Orchard strategy rows.",
+      "delivery": "mockup prompt",
+      "source": "design/mockup-prompts.json"
+    },
+    {
+      "path": "design/mockup-prompts.json#approval",
+      "alt": "A sample content item, evidence note and human review actions.",
+      "delivery": "mockup prompt",
+      "source": "design/mockup-prompts.json"
+    },
+    {
+      "path": "design/mockup-prompts.json#pricing",
+      "alt": "GameWiseMatch pricing page with three monthly plans and feature lists.",
+      "delivery": "mockup prompt",
+      "source": "design/mockup-prompts.json"
+    },
+    {
+      "path": "design/mockup-prompts.json#help",
+      "alt": "GameWiseMatch help page with research and approval answers.",
+      "delivery": "mockup prompt",
+      "source": "design/mockup-prompts.json"
+    },
+    {
+      "path": "design/mockup-prompts.json#settings",
+      "alt": "GameWiseMatch accessibility, account and data settings.",
+      "delivery": "mockup prompt",
+      "source": "design/mockup-prompts.json"
+    },
+    {
+      "path": "design/mockup-prompts.json#not-found",
+      "alt": "GameWiseMatch page-not-found message with recovery actions.",
+      "delivery": "mockup prompt",
+      "source": "design/mockup-prompts.json"
+    },
+    {
+      "path": "public/brand/social-share-card.png",
+      "alt": "GameWiseMatch helps game teams turn community signals into a content strategy they can review and approve.",
+      "delivery": "image prompt",
+      "source": "design/social-share-card.json"
+    },
+    {
+      "path": "public/icons/icons.svg",
+      "alt": "Reusable set of thirty labeled interface icon symbols.",
+      "delivery": "SVG sprite",
+      "source": "public/icons/icons.svg"
+    }
+  ]
+}

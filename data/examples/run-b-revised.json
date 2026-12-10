@@ -1,0 +1,63 @@
+{
+  "id": "ex03",
+  "data_label": "sample data",
+  "game_id": "g02",
+  "persona_id": "p02",
+  "revision": 1,
+  "agents": {
+    "intake": {
+      "intent": "strategy",
+      "goal": "Create tactical content that helps players understand crew and terrain choices.",
+      "platform": "twitch",
+      "priority": "high",
+      "action": "normal",
+      "confidence": 0.88,
+      "needs_clarification": false,
+      "clarification_question": ""
+    },
+    "research": {
+      "summary": "Sample posts mention a gear redirect, changing terrain and crew-role questions. The evidence supports explaining specific choices, not claiming a universal route.",
+      "evidence_ids": ["g02_cp01", "g02_cp04", "g02_cp07", "g02_t01", "g02_t07"],
+      "limitations": "All research references are synthetic sample data."
+    },
+    "persona": {
+      "persona_id": "p02",
+      "summary": "Devon Pike prefers tactical breakdowns that show a choice, its context and what changed."
+    },
+    "strategy": {
+      "pillars": ["One tactical decision", "Terrain as a puzzle", "Crew-role discussion"],
+      "platform_mix": [{"platform":"twitch","share":0.65},{"platform":"reddit","share":0.25},{"platform":"discord","share":0.1}],
+      "calendar": [
+        {"week":1,"platform":"twitch","item":"Break down one gear redirect and route change"},
+        {"week":2,"platform":"reddit","item":"Compare two approaches to one mission"},
+        {"week":3,"platform":"twitch","item":"Explain one crew-role choice in context"},
+        {"week":4,"platform":"discord","item":"Ask a map question; follow with a Twitch reasoning recap"}
+      ]
+    },
+    "writer": {
+      "video_concepts": [
+        {"title":"One Gear Redirect, One Route Change","format":"Twitch tactical breakdown","platform":"twitch","persona_id":"p02","hook":"What changes when the crew redirects this gear?","outline":["Show mission context","Explain the route before the move","Redirect the gear","Compare the route afterward","Invite another approach"],"scores":{"audience_fit":0.91,"trend_fit":0.86,"originality":0.82},"reasons":["A sample post mentions a gear redirect changing the mission approach (g02_cp01).","A sample trend title focuses on a gear turn changing a mission (g02_t01)."],"evidence":"ok"},
+        {"title":"Two Routes, Same Objective","format":"Twitch mission discussion","platform":"twitch","persona_id":"p02","hook":"Two routes, one objective. What does the terrain change?","outline":["Show the objective","Lay out route options","Discuss terrain trade-offs","Ask chat which approach to test"],"scores":{"audience_fit":0.88,"trend_fit":0.83,"originality":0.8},"reasons":["The sample trend list includes this route-comparison title (g02_t06).","The game catalog describes missions on changing maps (g02)."],"evidence":"ok"},
+        {"title":"A Crew Role in Context","format":"Twitch tactical breakdown","platform":"twitch","persona_id":"p02","hook":"Instead of ranking crew roles, let's look at one mission choice.","outline":["Introduce mission context","Explain one role's purpose","Show the decision it supports","Invite a different role for comparison"],"scores":{"audience_fit":0.9,"trend_fit":0.78,"originality":0.84},"reasons":["A sample post discusses crew roles (g02_cp07).","A sample trend title covers warden crew use (g02_t07)."],"evidence":"ok"}
+      ],
+      "short_form_scripts": [
+        "Show the route before and after the gear move. Ask: What option would you test?",
+        "Two routes, one objective. Which terrain trade-off would you take?",
+        "This is one way a crew role can fit this situation, not a universal best pick.",
+        "Objective. Route. Terrain. Start with what the map asks you to solve.",
+        "A sample player discusses a gear redirect. What would you compare next? Cite g02_cp01."
+      ],
+      "social_posts": [
+        {"platform":"reddit","text":"A sample player says a gear redirect changed their mission approach (g02_cp01). What terrain change would you like explained?"},
+        {"platform":"reddit","text":"Two routes can lead to the same objective. What do you check before choosing?"},
+        {"platform":"discord","text":"Share one mission situation where you would test a different crew role. Keep it about the situation, not a universal tier list."},
+        {"platform":"reddit","text":"Which would help more: clearer terrain explanations or a crew-role walkthrough?"},
+        {"platform":"discord","text":"Tonight's stream looks at one gear redirect and the route choices around it. Bring another approach to compare."}
+      ],
+      "newsletter": {"subject":"One gear turn, a different route","body":"This week's breakdown follows a gear redirect discussed in our sample research. We'll show the mission context, explain the choice and leave room for alternatives. The fixture is synthetic, not live community data.","cta":"Reply with a terrain or crew-role question."},
+      "discord_announcement":"Tactical breakdown: one gear redirect, its route implications and alternatives a player might consider. We will explain the decision in context, not call it the only right answer."
+    },
+    "critic": {"passed":true,"scores":{"clarity":9,"persona_fit":9,"data_grounding":9,"originality":8},"issues":[],"revision_notes":[]}
+  },
+  "approval_status": "awaiting_human_approval"
+}

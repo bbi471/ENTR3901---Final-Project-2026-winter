@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-labelledby="t d">
+  <title id="t">Writer Agent</title><desc id="d">A speech bubble and a teal writing pen.</desc>
+  <rect x="4" y="4" width="120" height="120" rx="32" fill="#102A43"/>
+  <path d="M25 25h65a10 10 0 0 1 10 10v35a10 10 0 0 1-10 10H57L37 96V80h-2a10 10 0 0 1-10-10V35a10 10 0 0 1 10-10Z" fill="#fff"/>
+  <path d="M43 46h39M43 59h28" stroke="#52606D" stroke-width="6" stroke-linecap="round"/>
+  <path d="m74 91 23-23 9 9-23 23-13 4z" fill="#006D77"/><path d="m70 104 4-13 9 9z" fill="#F6C453"/>
+</svg>

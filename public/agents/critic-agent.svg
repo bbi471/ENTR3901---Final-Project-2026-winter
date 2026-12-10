@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-labelledby="t d">
+  <title id="t">Critic Agent</title><desc id="d">A shield with a scored review and check mark.</desc>
+  <rect x="4" y="4" width="120" height="120" rx="32" fill="#102A43"/>
+  <path d="M64 19 99 32v27c0 25-15 39-35 50C44 98 29 84 29 59V32z" fill="#fff"/>
+  <path d="M45 51h24M45 63h17" stroke="#52606D" stroke-width="6" stroke-linecap="round"/>
+  <path d="m55 77 8 8 16-19" fill="none" stroke="#006D77" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="88" cy="40" r="7" fill="#F6C453"/>
+</svg>

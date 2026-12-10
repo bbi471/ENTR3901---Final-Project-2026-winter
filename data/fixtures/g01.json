@@ -1,0 +1,622 @@
+{
+  "game_id": "g01",
+  "data_label": "sample data",
+  "community_posts": [
+    {
+      "id": "g01_cp01",
+      "game_id": "g01",
+      "source": "forum",
+      "text": "Seeing progress on blue skiff repair keeps me playing.",
+      "likes": 13,
+      "timestamp": "2026-11-18T18:00:00Z",
+      "sentiment": "positive",
+      "synthetic": true,
+      "data_label": "sample data"
+    },
+    {
+      "id": "g01_cp02",
+      "game_id": "g01",
+      "source": "reddit_style",
+      "text": "Can someone explain how blue skiff repair works?",
+      "likes": 20,
+      "timestamp": "2026-11-18T11:00:00Z",
+      "sentiment": "neutral",
+      "synthetic": true,
+      "data_label": "sample data"
+    },
+    {
+      "id": "g01_cp03",
+      "game_id": "g01",
+      "source": "video_comment",
+      "text": "I would like clearer guidance for blue skiff repair.",
+      "likes": 27,
+      "timestamp": "2026-11-18T04:00:00Z",
+      "sentiment": "negative",
+      "synthetic": true,
+      "data_label": "sample data"
+    },
+    {
+      "id": "g01_cp04",
+      "game_id": "g01",
+      "source": "forum",
+      "text": "tidepool path makes the game world feel more alive.",
+      "likes": 34,
+      "timestamp": "2026-11-17T21:00:00Z",
+      "sentiment": "positive",
+      "synthetic": true,
+      "data_label": "sample data"
+    },
+    {
+      "id": "g01_cp05",
+      "game_id": "g01",
+      "source": "reddit_style",
+      "text": "Where should I look for more about tidepool path?",
+      "likes": 41,
+      "timestamp": "2026-11-17T14:00:00Z",
+      "sentiment": "neutral",
+      "synthetic": true,
+      "data_label": "sample data"
+    },
+    {
+      "id": "g01_cp06",
+      "game_id": "g01",
+      "source": "video_comment",
+      "text": "It was hard to understand tidepool path at first.",
+      "likes": 6,
+      "timestamp": "2026-11-17T07:00:00Z",
+      "sentiment": "negative",
+      "synthetic": true,
+      "data_label": "sample data"
+    },
+    {
+      "id": "g01_cp07",
+      "game_id": "g01",
+      "source": "forum",
+      "text": "My favorite part was resident favors.",
+      "likes": 13,
+      "timestamp": "2026-11-17T00:00:00Z",
+      "sentiment": "positive",
+      "synthetic": true,
+      "data_label": "sample data"
+    },
+    {
+      "id": "g01_cp08",
+      "game_id": "g01",
+      "source": "reddit_style",
+      "text": "Does resident favors change later in the game?",
+      "likes": 20,
+      "timestamp": "2026-11-16T17:00:00Z",
+      "sentiment": "neutral",
+      "synthetic": true,
+      "data_label": "sample data"
+    },
+    {
+      "id": "g01_cp09",
+      "game_id": "g01",
+      "source": "video_comment",
+      "text": "I missed the cue for resident favors.",
+      "likes": 27,
+      "timestamp": "2026-11-16T10:00:00Z",
+      "sentiment": "negative",
+      "synthetic": true,
+      "data_label": "sample data"
+    },
+    {
+      "id": "g01_cp10",
+      "game_id": "g01",
+      "source": "forum",
+      "text": "That moment with shoreline plants felt satisfying.",
+      "likes": 34,
+      "timestamp": "2026-11-16T03:00:00Z",
+      "sentiment": "positive",
+      "synthetic": true,
+      "data_label": "sample data"
+    },
+    {
+      "id": "g01_cp11",
+      "game_id": "g01",
+      "source": "reddit_style",
+      "text": "Which option did you choose for shoreline plants?",
+      "likes": 41,
+      "timestamp": "2026-11-15T20:00:00Z",
+      "sentiment": "neutral",
+      "synthetic": true,
+      "data_label": "sample data"
+    },
+    {
+      "id": "g01_cp12",
+      "game_id": "g01",
+      "source": "video_comment",
+      "text": "The game could explain shoreline plants earlier.",
+      "likes": 6,
+      "timestamp": "2026-11-15T13:00:00Z",
+      "sentiment": "negative",
+      "synthetic": true,
+      "data_label": "sample data"
+    },
+    {
+      "id": "g01_cp13",
+      "game_id": "g01",
+      "source": "forum",
+      "text": "I like that old dock invites a slower pace.",
+      "likes": 13,
+      "timestamp": "2026-11-15T06:00:00Z",
+      "sentiment": "positive",
+      "synthetic": true,
+      "data_label": "sample data"
+    },
+    {
+      "id": "g01_cp14",
+      "game_id": "g01",
+      "source": "reddit_style",
+      "text": "Is there a guide to old dock?",
+      "likes": 20,
+      "timestamp": "2026-11-14T23:00:00Z",
+      "sentiment": "neutral",
+      "synthetic": true,
+      "data_label": "sample data"
+    },
+    {
+      "id": "g01_cp15",
+      "game_id": "g01",
+      "source": "video_comment",
+      "text": "I found old dock difficult to track.",
+      "likes": 27,
+      "timestamp": "2026-11-14T16:00:00Z",
+      "sentiment": "negative",
+      "synthetic": true,
+      "data_label": "sample data"
+    },
+    {
+      "id": "g01_cp16",
+      "game_id": "g01",
+      "source": "forum",
+      "text": "boat colors gives me something small to return to.",
+      "likes": 34,
+      "timestamp": "2026-11-14T09:00:00Z",
+      "sentiment": "positive",
+      "synthetic": true,
+      "data_label": "sample data"
+    },
+    {
+      "id": "g01_cp17",
+      "game_id": "g01",
+      "source": "reddit_style",
+      "text": "I am still deciding what to try with boat colors.",
+      "likes": 41,
+      "timestamp": "2026-11-14T02:00:00Z",
+      "sentiment": "neutral",
+      "synthetic": true,
+      "data_label": "sample data"
+    },
+    {
+      "id": "g01_cp18",
+      "game_id": "g01",
+      "source": "video_comment",
+      "text": "I wanted a clearer reminder about boat colors.",
+      "likes": 6,
+      "timestamp": "2026-11-13T19:00:00Z",
+      "sentiment": "negative",
+      "synthetic": true,
+      "data_label": "sample data"
+    },
+    {
+      "id": "g01_cp19",
+      "game_id": "g01",
+      "source": "forum",
+      "text": "I noticed new details during dusk harbor walk.",
+      "likes": 13,
+      "timestamp": "2026-11-13T12:00:00Z",
+      "sentiment": "positive",
+      "synthetic": true,
+      "data_label": "sample data"
+    },
+    {
+      "id": "g01_cp20",
+      "game_id": "g01",
+      "source": "reddit_style",
+      "text": "What did you notice about dusk harbor walk?",
+      "likes": 20,
+      "timestamp": "2026-11-13T05:00:00Z",
+      "sentiment": "neutral",
+      "synthetic": true,
+      "data_label": "sample data"
+    },
+    {
+      "id": "g01_cp21",
+      "game_id": "g01",
+      "source": "video_comment",
+      "text": "The display made dusk harbor walk hard to read.",
+      "likes": 27,
+      "timestamp": "2026-11-12T22:00:00Z",
+      "sentiment": "negative",
+      "synthetic": true,
+      "data_label": "sample data"
+    },
+    {
+      "id": "g01_cp22",
+      "game_id": "g01",
+      "source": "forum",
+      "text": "workshop materials was a good surprise.",
+      "likes": 34,
+      "timestamp": "2026-11-12T15:00:00Z",
+      "sentiment": "positive",
+      "synthetic": true,
+      "data_label": "sample data"
+    },
+    {
+      "id": "g01_cp23",
+      "game_id": "g01",
+      "source": "reddit_style",
+      "text": "Can workshop materials be approached another way?",
+      "likes": 41,
+      "timestamp": "2026-11-12T08:00:00Z",
+      "sentiment": "neutral",
+      "synthetic": true,
+      "data_label": "sample data"
+    },
+    {
+      "id": "g01_cp24",
+      "game_id": "g01",
+      "source": "video_comment",
+      "text": "I needed more context for workshop materials.",
+      "likes": 6,
+      "timestamp": "2026-11-12T01:00:00Z",
+      "sentiment": "negative",
+      "synthetic": true,
+      "data_label": "sample data"
+    },
+    {
+      "id": "g01_cp25",
+      "game_id": "g01",
+      "source": "forum",
+      "text": "I would enjoy seeing more of short sessions.",
+      "likes": 13,
+      "timestamp": "2026-11-11T18:00:00Z",
+      "sentiment": "positive",
+      "synthetic": true,
+      "data_label": "sample data"
+    },
+    {
+      "id": "g01_cp26",
+      "game_id": "g01",
+      "source": "reddit_style",
+      "text": "I have a question about short sessions.",
+      "likes": 20,
+      "timestamp": "2026-11-11T11:00:00Z",
+      "sentiment": "neutral",
+      "synthetic": true,
+      "data_label": "sample data"
+    },
+    {
+      "id": "g01_cp27",
+      "game_id": "g01",
+      "source": "video_comment",
+      "text": "I lost track of short sessions during the session.",
+      "likes": 27,
+      "timestamp": "2026-11-11T04:00:00Z",
+      "sentiment": "negative",
+      "synthetic": true,
+      "data_label": "sample data"
+    },
+    {
+      "id": "g01_cp28",
+      "game_id": "g01",
+      "source": "forum",
+      "text": "I came back to explore town map again.",
+      "likes": 34,
+      "timestamp": "2026-11-10T21:00:00Z",
+      "sentiment": "positive",
+      "synthetic": true,
+      "data_label": "sample data"
+    },
+    {
+      "id": "g01_cp29",
+      "game_id": "g01",
+      "source": "reddit_style",
+      "text": "What would you explore next after town map?",
+      "likes": 41,
+      "timestamp": "2026-11-10T14:00:00Z",
+      "sentiment": "neutral",
+      "synthetic": true,
+      "data_label": "sample data"
+    },
+    {
+      "id": "g01_cp30",
+      "game_id": "g01",
+      "source": "video_comment",
+      "text": "I would change how the game presents town map.",
+      "likes": 6,
+      "timestamp": "2026-11-10T07:00:00Z",
+      "sentiment": "negative",
+      "synthetic": true,
+      "data_label": "sample data"
+    }
+  ],
+  "reviews": [
+    {
+      "id": "g01_r01",
+      "game_id": "g01",
+      "rating": 5,
+      "recommended": true,
+      "review_text": "The blue skiff repair makes the game memorable.",
+      "helpful_votes": 4,
+      "synthetic": true,
+      "data_label": "sample data"
+    },
+    {
+      "id": "g01_r02",
+      "game_id": "g01",
+      "rating": 4,
+      "recommended": true,
+      "review_text": "I enjoy how the game handles tidepool path.",
+      "helpful_votes": 7,
+      "synthetic": true,
+      "data_label": "sample data"
+    },
+    {
+      "id": "g01_r03",
+      "game_id": "g01",
+      "rating": 4,
+      "recommended": true,
+      "review_text": "Good ideas, though resident favors could be clearer.",
+      "helpful_votes": 10,
+      "synthetic": true,
+      "data_label": "sample data"
+    },
+    {
+      "id": "g01_r04",
+      "game_id": "g01",
+      "rating": 3,
+      "recommended": true,
+      "review_text": "A satisfying experience centered on shoreline plants.",
+      "helpful_votes": 13,
+      "synthetic": true,
+      "data_label": "sample data"
+    },
+    {
+      "id": "g01_r05",
+      "game_id": "g01",
+      "rating": 2,
+      "recommended": false,
+      "review_text": "I wanted more guidance around old dock.",
+      "helpful_votes": 16,
+      "synthetic": true,
+      "data_label": "sample data"
+    },
+    {
+      "id": "g01_r06",
+      "game_id": "g01",
+      "rating": 5,
+      "recommended": true,
+      "review_text": "The boat colors gave me a reason to return.",
+      "helpful_votes": 19,
+      "synthetic": true,
+      "data_label": "sample data"
+    },
+    {
+      "id": "g01_r07",
+      "game_id": "g01",
+      "rating": 4,
+      "recommended": true,
+      "review_text": "A pleasant game with thoughtful dusk harbor walk.",
+      "helpful_votes": 22,
+      "synthetic": true,
+      "data_label": "sample data"
+    },
+    {
+      "id": "g01_r08",
+      "game_id": "g01",
+      "rating": 3,
+      "recommended": true,
+      "review_text": "I found workshop materials difficult to follow.",
+      "helpful_votes": 25,
+      "synthetic": true,
+      "data_label": "sample data"
+    },
+    {
+      "id": "g01_r09",
+      "game_id": "g01",
+      "rating": 5,
+      "recommended": true,
+      "review_text": "The game makes short sessions feel rewarding.",
+      "helpful_votes": 28,
+      "synthetic": true,
+      "data_label": "sample data"
+    },
+    {
+      "id": "g01_r10",
+      "game_id": "g01",
+      "rating": 4,
+      "recommended": true,
+      "review_text": "A strong setting and enjoyable town map.",
+      "helpful_votes": 31,
+      "synthetic": true,
+      "data_label": "sample data"
+    },
+    {
+      "id": "g01_r11",
+      "game_id": "g01",
+      "rating": 1,
+      "recommended": false,
+      "review_text": "I would not recommend it because blue skiff repair confused me.",
+      "helpful_votes": 34,
+      "synthetic": true,
+      "data_label": "sample data"
+    },
+    {
+      "id": "g01_r12",
+      "game_id": "g01",
+      "rating": 4,
+      "recommended": true,
+      "review_text": "The tidepool path is a highlight for me.",
+      "helpful_votes": 37,
+      "synthetic": true,
+      "data_label": "sample data"
+    },
+    {
+      "id": "g01_r13",
+      "game_id": "g01",
+      "rating": 5,
+      "recommended": true,
+      "review_text": "There is room to improve resident favors, but I enjoyed it.",
+      "helpful_votes": 40,
+      "synthetic": true,
+      "data_label": "sample data"
+    },
+    {
+      "id": "g01_r14",
+      "game_id": "g01",
+      "rating": 3,
+      "recommended": true,
+      "review_text": "I liked the pace and the shoreline plants.",
+      "helpful_votes": 43,
+      "synthetic": true,
+      "data_label": "sample data"
+    },
+    {
+      "id": "g01_r15",
+      "game_id": "g01",
+      "rating": 4,
+      "recommended": true,
+      "review_text": "A good fit if you enjoy old dock.",
+      "helpful_votes": 46,
+      "synthetic": true,
+      "data_label": "sample data"
+    }
+  ],
+  "trends": [
+    {
+      "id": "g01_t01",
+      "game_id": "g01",
+      "video_title": "Restoring the Mosslight Harbor Workshop",
+      "views": 6751,
+      "platform": "youtube",
+      "posted_days_ago": 2
+    },
+    {
+      "id": "g01_t02",
+      "game_id": "g01",
+      "video_title": "A Quiet Tidepool Walk at Dusk",
+      "views": 8688,
+      "platform": "tiktok",
+      "posted_days_ago": 4
+    },
+    {
+      "id": "g01_t03",
+      "game_id": "g01",
+      "video_title": "Three Small Harbor Details I Love",
+      "views": 10625,
+      "platform": "youtube",
+      "posted_days_ago": 6
+    },
+    {
+      "id": "g01_t04",
+      "game_id": "g01",
+      "video_title": "My Skiff Color Palette",
+      "views": 12562,
+      "platform": "youtube",
+      "posted_days_ago": 8
+    },
+    {
+      "id": "g01_t05",
+      "game_id": "g01",
+      "video_title": "Mosslight Harbor: First Evening",
+      "views": 14499,
+      "platform": "tiktok",
+      "posted_days_ago": 10
+    },
+    {
+      "id": "g01_t06",
+      "game_id": "g01",
+      "video_title": "Finding Shoreline Plants Together",
+      "views": 16436,
+      "platform": "youtube",
+      "posted_days_ago": 12
+    },
+    {
+      "id": "g01_t07",
+      "game_id": "g01",
+      "video_title": "A Resident Favor, Start to Finish",
+      "views": 18373,
+      "platform": "youtube",
+      "posted_days_ago": 14
+    },
+    {
+      "id": "g01_t08",
+      "game_id": "g01",
+      "video_title": "Before and After: The Old Pier",
+      "views": 20310,
+      "platform": "tiktok",
+      "posted_days_ago": 16
+    },
+    {
+      "id": "g01_t09",
+      "game_id": "g01",
+      "video_title": "A Slow Harbor Session",
+      "views": 22247,
+      "platform": "youtube",
+      "posted_days_ago": 18
+    },
+    {
+      "id": "g01_t10",
+      "game_id": "g01",
+      "video_title": "One More Walk Around the Coast",
+      "views": 24184,
+      "platform": "youtube",
+      "posted_days_ago": 20
+    }
+  ],
+  "competitor_channels": [
+    {
+      "id": "g01_c01",
+      "game_id": "g01",
+      "channel_name": "Lantern Buoy Plays",
+      "platform": "youtube",
+      "summary": "Fictional channel; shares cozy simulation discussions and practical gameplay examples.",
+      "sample_data": true
+    },
+    {
+      "id": "g01_c02",
+      "game_id": "g01",
+      "channel_name": "Small Dock Stories",
+      "platform": "tiktok",
+      "summary": "Fictional channel; shares cozy simulation discussions and practical gameplay examples.",
+      "sample_data": true
+    },
+    {
+      "id": "g01_c03",
+      "game_id": "g01",
+      "channel_name": "The Tidepool Table",
+      "platform": "youtube",
+      "summary": "Fictional channel; shares cozy simulation discussions and practical gameplay examples.",
+      "sample_data": true
+    },
+    {
+      "id": "g01_c04",
+      "game_id": "g01",
+      "channel_name": "Coastline Notebook",
+      "platform": "reddit",
+      "summary": "Fictional channel; shares cozy simulation discussions and practical gameplay examples.",
+      "sample_data": true
+    },
+    {
+      "id": "g01_c05",
+      "game_id": "g01",
+      "channel_name": "Mossy Window Club",
+      "platform": "discord",
+      "summary": "Fictional channel; shares cozy simulation discussions and practical gameplay examples.",
+      "sample_data": true
+    }
+  ],
+  "keywords": [
+    "cozy simulation",
+    "gameplay guide",
+    "blue skiff repair",
+    "resident favors",
+    "old dock",
+    "dusk harbor walk",
+    "short sessions",
+    "community discussion"
+  ]
+}

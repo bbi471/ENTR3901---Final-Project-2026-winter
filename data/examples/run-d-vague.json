@@ -1,0 +1,23 @@
+{
+  "id": "ex05",
+  "data_label": "sample data",
+  "request_text": "Make it better on all platforms.",
+  "agents": {
+    "intake": {
+      "intent": "strategy",
+      "goal": "",
+      "platform": "multi",
+      "priority": "medium",
+      "action": "review",
+      "confidence": 0.24,
+      "needs_clarification": true,
+      "clarification_question": "Which game or niche and what outcome should this strategy focus on?"
+    },
+    "research": {"status":"not_started"},
+    "persona": {"status":"not_started"},
+    "strategy": {"status":"not_started"},
+    "writer": {"status":"not_started"},
+    "critic": {"status":"not_started"}
+  },
+  "expected_behavior": "Ask one clarifying question before research. Do not infer a game or goal. Export and scheduling remain unavailable."
+}

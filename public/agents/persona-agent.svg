@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-labelledby="t d">
+  <title id="t">Persona Agent</title><desc id="d">Three abstract audience profiles grouped together.</desc>
+  <rect x="4" y="4" width="120" height="120" rx="32" fill="#102A43"/>
+  <circle cx="64" cy="42" r="16" fill="#F6C453"/><circle cx="35" cy="55" r="12" fill="#006D77"/><circle cx="93" cy="55" r="12" fill="#A33B20"/>
+  <path d="M37 99c1-20 11-31 27-31s26 11 27 31" fill="#fff"/>
+  <path d="M17 96c1-15 7-24 18-24 8 0 13 5 16 13-6 7-9 13-9 20H19zm94 0c-1-15-7-24-18-24-8 0-13 5-16 13 6 7 9 13 9 20h23z" fill="#AEBCC8"/>
+</svg>

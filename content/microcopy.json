@@ -1,0 +1,135 @@
+{
+  "brand": {
+    "name": "GameWiseMatch",
+    "tagline": "Find the right story for your game.",
+    "mission": "Help game teams turn real community signals into thoughtful strategies and ready-to-share content."
+  },
+  "headlines": {
+    "landing": {"title":"Find the right story for your game.","description":"Turn public community signals into a strategy your team can review and approve."},
+    "sign_in": {"title":"Welcome back to GameWiseMatch.","description":"Sign in to pick up where your team left off."},
+    "sign_up": {"title":"Make your next content plan with purpose.","description":"Create an account to save strategies and review content with your team."},
+    "dashboard": {"title":"Your next strategy starts here.","description":"Choose a game, goal and platform to get a grounded plan."},
+    "new_strategy": {"title":"What do you want your content to do?","description":"Start with the game, the outcome and the platform that matters most."},
+    "progress": {"title":"Building your strategy, one step at a time.","description":"Follow the research, planning, writing and review as they happen."},
+    "result": {"title":"A plan grounded in your game and audience.","description":"Review the evidence, content ideas and calendar before you approve anything."},
+    "personas": {"title":"Meet the audiences behind the play styles.","description":"Explore what different players value and which formats may suit them."},
+    "calendar": {"title":"Make the plan easy to act on.","description":"Review the next four weeks of content in one place."},
+    "saved": {"title":"Keep useful plans close.","description":"Reopen a strategy, refine it or prepare it for review."},
+    "approval": {"title":"Your review comes before anything goes out.","description":"Approve, request edits or reject each item before export or scheduling."},
+    "pricing": {"title":"Choose a plan that fits your workflow.","description":"Start small, then add capacity when your team needs it."},
+    "help": {"title":"Clear answers for a clearer strategy.","description":"Learn how research, AI-generated content and approval work."},
+    "settings": {"title":"Set up your workspace your way.","description":"Manage your profile, accessibility and notifications."},
+    "not_found": {"title":"We can’t find that page.","description":"The link may have changed. Head back to your dashboard or start again."}
+  },
+  "buttons": {
+    "create_strategy":"Create a strategy",
+    "explore_sample":"Explore a sample strategy",
+    "review_request":"Review my request",
+    "answer_continue":"Answer and continue",
+    "view_step":"View current step",
+    "save_strategy":"Save strategy",
+    "edit_plan":"Edit plan",
+    "send_approval":"Send for approval",
+    "approve":"Approve this content",
+    "request_edits":"Request edits",
+    "reject":"Reject",
+    "export":"Export approved content",
+    "view_calendar":"View four-week calendar",
+    "explore_personas":"Explore personas",
+    "sign_in":"Sign in",
+    "create_account":"Create account",
+    "reset_password":"Reset password",
+    "save_changes":"Save changes",
+    "try_again":"Try again",
+    "back_dashboard":"Back to dashboard",
+    "clear_filters":"Clear filters",
+    "delete_account":"Delete account",
+    "keep_account":"Keep my account"
+  },
+  "tooltips": {
+    "confidence":"How clearly the request identifies a game, goal and platform.",
+    "low_data":"Research returned too little usable information. This plan uses clearly labeled genre guidance instead of community findings.",
+    "evidence_ok":"This idea is supported by available sample evidence.",
+    "evidence_low":"This idea relies partly on broad genre guidance. Review it carefully.",
+    "critic_revision":"The Critic found issues. The Writer can revise up to two times.",
+    "human_approval":"Nothing is exported or scheduled until you approve it.",
+    "sample_data":"This example uses fictional sample records, not live community data.",
+    "public_data":"Research is limited to public sources that permit access."
+  },
+  "form_examples": {
+    "game_or_niche":"Mosslight Harbor",
+    "goal":"Introduce the game through short boat-restoration videos",
+    "platform":"Choose YouTube, TikTok, Twitch, Reddit, Discord or multiple platforms",
+    "audience":"Cozy-game players who enjoy relaxed exploration",
+    "notes":"Focus on the harbor workshop; avoid story spoilers",
+    "persona_search":"Search motivations, platforms or favorite formats",
+    "calendar_search":"Search titles, formats or persona names",
+    "email":"name@studio.example",
+    "password":"Enter your password"
+  },
+  "empty_states": {
+    "dashboard":"No strategies yet. Start with a game, a goal and a platform.",
+    "saved":"Your saved strategies will appear here.",
+    "approval":"Nothing is waiting for your review. New content stays here until you approve it.",
+    "calendar":"No content is planned for this strategy yet.",
+    "personas":"No personas match those filters.",
+    "help":"No answers match that search."
+  },
+  "errors": {
+    "request":"Add a game or niche, a goal and a platform before continuing.",
+    "clarification":"We couldn’t save your answer. Your response is still here; try again.",
+    "research":"We couldn’t access this source. We haven’t filled the gap with invented findings.",
+    "rate_limit":"This source asked us to wait. We’ll respect that and won’t retry before it allows access.",
+    "save":"Your changes weren’t saved. Try again; your current edits are still on this page.",
+    "export":"Approve this content before exporting it.",
+    "sign_in":"We couldn’t sign you in with those details. Check them and try again.",
+    "general":"That didn’t work. Try again, or return to your dashboard."
+  },
+  "success": {
+    "strategy_saved":"Strategy saved. You can return to it from Saved strategies.",
+    "approval":"Your review is recorded. Approved content is now eligible for export.",
+    "settings":"Your settings are up to date.",
+    "account":"Your account is ready. Check your email if confirmation is required."
+  },
+  "onboarding": [
+    {"title":"Start with the request","body":"Choose a game or niche, a clear goal and the platform you want to focus on."},
+    {"title":"Follow the evidence","body":"See what research found, which personas fit and where data is limited."},
+    {"title":"Review before sharing","body":"Check the strategy, request revisions or approve content. Nothing goes out without your approval."}
+  ],
+  "faqs": [
+    {"question":"What does GameWiseMatch research?","answer":"Public pages and discussions that permit access. It respects robots.txt and source rules and does not bypass login barriers or rate limits."},
+    {"question":"What if there is not enough research?","answer":"The result labels the limitation and switches to a clearly marked low-data fallback using genre guidance. It does not present that guidance as community findings."},
+    {"question":"Are the personas real people?","answer":"No. Personas are audience patterns, not identities or profiles of specific people."},
+    {"question":"Are the example games and posts real?","answer":"No. Product examples use fictional games, studios, creators and synthetic sample records, labeled in their data fields."},
+    {"question":"Is the generated content written by AI?","answer":"Yes. AI-generated content is identified, and your team should review it before use."},
+    {"question":"Can content be exported without approval?","answer":"No. Export and scheduling remain unavailable until a person approves the content."},
+    {"question":"What does the Critic Agent check?","answer":"Clarity, persona fit, data grounding and originality. If it finds issues, it sends revision notes back to the Writer."},
+    {"question":"How many times can content be revised?","answer":"The Critic loop allows up to two revisions. After that, the result shows the final review and notes for a person to assess."},
+    {"question":"Does a content plan guarantee views or sales?","answer":"No. The plan offers evidence-informed ideas, not a promise of performance."},
+    {"question":"What personal data does the research use?","answer":"The research does not collect or analyze personal data from public community posts. Account details for sign-in are handled separately by the authentication service."}
+  ],
+  "pricing": [
+    {"id":"starter","price_usd_monthly":0,"runs_per_month":3,"accounts":1,"features":["All six workflow stages","Synthetic sample catalog","Critic review","Approval required before export"]},
+    {"id":"solo","price_usd_monthly":19,"runs_per_month":20,"accounts":1,"features":["Saved strategies","Four-week calendars","Approved-content export","Access to available research fixtures"]},
+    {"id":"studio","price_usd_monthly":59,"runs_per_month":60,"accounts":5,"features":["Shared saved strategies","Approval queue","Team review","Approved-content export"]}
+  ],
+  "ethics_note":"GameWiseMatch uses public sources only when access is permitted, respects robots.txt and source rules, and does not bypass login barriers or rate limits. It does not collect or analyze personal data from public community posts. Account details used for sign-in are handled separately by the authentication service. Research limitations are shown clearly; low-data fallback is labeled. AI-generated content is identified. Nothing is exported or scheduled until a person approves it.",
+  "footer_links":["About GameWiseMatch","Pricing","FAQ and Help","Data and AI principles","Privacy","Accessibility","Sign in"],
+  "seo": {
+    "landing":{"title":"GameWiseMatch — Game Content Strategy","description":"Turn public game-community signals into a content strategy your team can review and approve."},
+    "sign_in":{"title":"Sign in — GameWiseMatch","description":"Sign in to review saved game-content strategies and approvals."},
+    "sign_up":{"title":"Create an account — GameWiseMatch","description":"Create a GameWiseMatch account to plan, review and approve game content."},
+    "dashboard":{"title":"Dashboard — GameWiseMatch","description":"Start a new strategy, revisit saved plans and review content awaiting approval."},
+    "new_strategy":{"title":"Create a strategy — GameWiseMatch","description":"Choose a game, goal and platform to build a data-aware content strategy."},
+    "progress":{"title":"Strategy progress — GameWiseMatch","description":"Follow intake, research, personas, planning, writing and Critic review."},
+    "result":{"title":"Strategy results — GameWiseMatch","description":"Review research, personas, a four-week calendar and content before approval."},
+    "personas":{"title":"Gamer personas — GameWiseMatch","description":"Explore fictional audience patterns, motivations and preferred content formats."},
+    "calendar":{"title":"Content calendar — GameWiseMatch","description":"Review a four-week game-content plan and its approval status."},
+    "saved":{"title":"Saved strategies — GameWiseMatch","description":"Search and reopen your saved game-content strategies."},
+    "approval":{"title":"Content approval — GameWiseMatch","description":"Review AI-generated content and approve it before export or scheduling."},
+    "pricing":{"title":"Plans and pricing — GameWiseMatch","description":"Compare GameWiseMatch plans for individual game marketers and studios."},
+    "help":{"title":"Help and FAQs — GameWiseMatch","description":"Find answers about research, personas, AI-generated content and approval."},
+    "settings":{"title":"Account settings — GameWiseMatch","description":"Manage your GameWiseMatch profile, accessibility and notifications."},
+    "not_found":{"title":"Page not found — GameWiseMatch","description":"This page is unavailable. Return to your dashboard or start a new strategy."}
+  }
+}

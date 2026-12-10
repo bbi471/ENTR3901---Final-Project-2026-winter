@@ -1,0 +1,173 @@
+{
+  "delivery_note": "Prompt-based artwork is supplied in the linked source files; no empty image files are included.",
+  "assets": [
+    {
+      "path": "public/illustrations/spots/landing-hero.webp",
+      "alt": "Community conversation signals arranged into a four-week content plan.",
+      "delivery": "image prompt",
+      "source": "data/illustration-prompts.json#landing-hero"
+    },
+    {
+      "path": "public/illustrations/spots/research-signals.webp",
+      "alt": "A lens connecting public discussion cards to an evidence summary.",
+      "delivery": "image prompt",
+      "source": "data/illustration-prompts.json#research-signals"
+    },
+    {
+      "path": "public/illustrations/spots/persona-motivations.webp",
+      "alt": "Three fictional player archetypes shown through distinct play-style symbols.",
+      "delivery": "image prompt",
+      "source": "data/illustration-prompts.json#persona-motivations"
+    },
+    {
+      "path": "public/illustrations/spots/four-week-calendar.webp",
+      "alt": "A four-week content calendar with varied formats and a review marker.",
+      "delivery": "image prompt",
+      "source": "data/illustration-prompts.json#four-week-calendar"
+    },
+    {
+      "path": "public/illustrations/spots/low-data-fallback.webp",
+      "alt": "A few evidence cards beside a separate genre-reference compass.",
+      "delivery": "image prompt",
+      "source": "data/illustration-prompts.json#low-data-fallback"
+    },
+    {
+      "path": "public/illustrations/spots/human-approval.webp",
+      "alt": "A content card waiting for a human approval check before export.",
+      "delivery": "image prompt",
+      "source": "data/illustration-prompts.json#human-approval"
+    },
+    {
+      "path": "public/illustrations/spots/empty-dashboard.webp",
+      "alt": "An open strategy notebook ready for a game team's first plan.",
+      "delivery": "image prompt",
+      "source": "data/illustration-prompts.json#empty-dashboard"
+    },
+    {
+      "path": "public/illustrations/spots/workflow-help.webp",
+      "alt": "Six connected shapes represent intake, research, personas, strategy, writing and critique.",
+      "delivery": "image prompt",
+      "source": "data/illustration-prompts.json#workflow-help"
+    },
+    {
+      "path": "public/illustrations/covers/g01-mosslight-harbor.webp",
+      "alt": "A lantern-lit coastal harbor with a small boat and moss-green workshop",
+      "delivery": "image prompt",
+      "source": "data/games.json#g01.cover_art_prompt"
+    },
+    {
+      "path": "public/illustrations/covers/g02-iron-orchard.webp",
+      "alt": "A green orchard and small crew set among giant rusted machines",
+      "delivery": "image prompt",
+      "source": "data/games.json#g02.cover_art_prompt"
+    },
+    {
+      "path": "public/illustrations/covers/g03-starling-drift.webp",
+      "alt": "A teal hovercraft banking around a floating race track",
+      "delivery": "image prompt",
+      "source": "data/games.json#g03.cover_art_prompt"
+    },
+    {
+      "path": "public/illustrations/covers/g04-velvet-circuit.webp",
+      "alt": "Sound rings linking small music venues in a city at dusk",
+      "delivery": "image prompt",
+      "source": "data/games.json#g04.cover_art_prompt"
+    },
+    {
+      "path": "public/illustrations/covers/g05-hollow-relay.webp",
+      "alt": "A lit mountain relay station surrounded by fog",
+      "delivery": "image prompt",
+      "source": "data/games.json#g05.cover_art_prompt"
+    },
+    {
+      "path": "public/illustrations/covers/g06-sproutbound.webp",
+      "alt": "A glass greenhouse wagon crossing a green hillside",
+      "delivery": "image prompt",
+      "source": "data/games.json#g06.cover_art_prompt"
+    },
+    {
+      "path": "public/illustrations/covers/g07-tern-tallow.webp",
+      "alt": "A small island galley meal with a tern at the porthole",
+      "delivery": "image prompt",
+      "source": "data/games.json#g07.cover_art_prompt"
+    },
+    {
+      "path": "public/illustrations/covers/g08-rookery-9.webp",
+      "alt": "A cliffside settlement connected by bridges and workshops",
+      "delivery": "image prompt",
+      "source": "data/games.json#g08.cover_art_prompt"
+    },
+    {
+      "path": "public/illustrations/covers/g09-cloudwhistle.webp",
+      "alt": "A small courier gliding between cloud islands",
+      "delivery": "image prompt",
+      "source": "data/games.json#g09.cover_art_prompt"
+    },
+    {
+      "path": "public/illustrations/covers/g10-glass-meridian.webp",
+      "alt": "Light passing through glass lenses inside an orbital observatory",
+      "delivery": "image prompt",
+      "source": "data/games.json#g10.cover_art_prompt"
+    },
+    {
+      "path": "public/illustrations/covers/g11-lantern-league.webp",
+      "alt": "A glowing lanternball above a neighborhood court at twilight",
+      "delivery": "image prompt",
+      "source": "data/games.json#g11.cover_art_prompt"
+    },
+    {
+      "path": "public/illustrations/covers/g12-pebblewake.webp",
+      "alt": "Tiny imaginary fish swimming above patterned stones in a calm aquarium",
+      "delivery": "image prompt",
+      "source": "data/games.json#g12.cover_art_prompt"
+    },
+    {
+      "path": "public/illustrations/personas/p01-mira-vale.webp",
+      "alt": "Teal moth token beside a small sprout",
+      "delivery": "image prompt",
+      "source": "data/personas.json#p01.avatar_prompt"
+    },
+    {
+      "path": "public/illustrations/personas/p02-devon-pike.webp",
+      "alt": "Navy tactics token on a route with two decision nodes",
+      "delivery": "image prompt",
+      "source": "data/personas.json#p02.avatar_prompt"
+    },
+    {
+      "path": "public/illustrations/personas/p03-jo-kestrel.webp",
+      "alt": "Open storybook with a teal feather and amber star",
+      "delivery": "image prompt",
+      "source": "data/personas.json#p03.avatar_prompt"
+    },
+    {
+      "path": "public/illustrations/personas/p04-linh-orin.webp",
+      "alt": "Interface tiles showing a toggle, captions and focus indicator",
+      "delivery": "image prompt",
+      "source": "data/personas.json#p04.avatar_prompt"
+    },
+    {
+      "path": "public/illustrations/personas/p05-rafi-calder.webp",
+      "alt": "Coral comet circling a teal checkpoint ring",
+      "delivery": "image prompt",
+      "source": "data/personas.json#p05.avatar_prompt"
+    },
+    {
+      "path": "public/illustrations/personas/p06-nessa-quill.webp",
+      "alt": "Community lantern with conversation dots and a welcome ribbon",
+      "delivery": "image prompt",
+      "source": "data/personas.json#p06.avatar_prompt"
+    },
+    {
+      "path": "public/illustrations/personas/p07-owen-sable.webp",
+      "alt": "A game token beside a simple clock and bookmark",
+      "delivery": "image prompt",
+      "source": "data/personas.json#p07.avatar_prompt"
+    },
+    {
+      "path": "public/illustrations/personas/p08-tavi-rowan.webp",
+      "alt": "A play window, audience bubble and branching path",
+      "delivery": "image prompt",
+      "source": "data/personas.json#p08.avatar_prompt"
+    }
+  ]
+}

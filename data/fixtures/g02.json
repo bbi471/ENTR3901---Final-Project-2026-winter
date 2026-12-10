@@ -1,0 +1,622 @@
+{
+  "game_id": "g02",
+  "data_label": "sample data",
+  "community_posts": [
+    {
+      "id": "g02_cp01",
+      "game_id": "g02",
+      "source": "forum",
+      "text": "Seeing progress on gear redirect keeps me playing.",
+      "likes": 13,
+      "timestamp": "2026-11-18T18:00:00Z",
+      "sentiment": "positive",
+      "synthetic": true,
+      "data_label": "sample data"
+    },
+    {
+      "id": "g02_cp02",
+      "game_id": "g02",
+      "source": "reddit_style",
+      "text": "Can someone explain how gear redirect works?",
+      "likes": 20,
+      "timestamp": "2026-11-18T11:00:00Z",
+      "sentiment": "neutral",
+      "synthetic": true,
+      "data_label": "sample data"
+    },
+    {
+      "id": "g02_cp03",
+      "game_id": "g02",
+      "source": "video_comment",
+      "text": "I would like clearer guidance for gear redirect.",
+      "likes": 27,
+      "timestamp": "2026-11-18T04:00:00Z",
+      "sentiment": "negative",
+      "synthetic": true,
+      "data_label": "sample data"
+    },
+    {
+      "id": "g02_cp04",
+      "game_id": "g02",
+      "source": "forum",
+      "text": "changing terrain makes the game world feel more alive.",
+      "likes": 34,
+      "timestamp": "2026-11-17T21:00:00Z",
+      "sentiment": "positive",
+      "synthetic": true,
+      "data_label": "sample data"
+    },
+    {
+      "id": "g02_cp05",
+      "game_id": "g02",
+      "source": "reddit_style",
+      "text": "Where should I look for more about changing terrain?",
+      "likes": 41,
+      "timestamp": "2026-11-17T14:00:00Z",
+      "sentiment": "neutral",
+      "synthetic": true,
+      "data_label": "sample data"
+    },
+    {
+      "id": "g02_cp06",
+      "game_id": "g02",
+      "source": "video_comment",
+      "text": "It was hard to understand changing terrain at first.",
+      "likes": 6,
+      "timestamp": "2026-11-17T07:00:00Z",
+      "sentiment": "negative",
+      "synthetic": true,
+      "data_label": "sample data"
+    },
+    {
+      "id": "g02_cp07",
+      "game_id": "g02",
+      "source": "forum",
+      "text": "My favorite part was crew roles.",
+      "likes": 13,
+      "timestamp": "2026-11-17T00:00:00Z",
+      "sentiment": "positive",
+      "synthetic": true,
+      "data_label": "sample data"
+    },
+    {
+      "id": "g02_cp08",
+      "game_id": "g02",
+      "source": "reddit_style",
+      "text": "Does crew roles change later in the game?",
+      "likes": 20,
+      "timestamp": "2026-11-16T17:00:00Z",
+      "sentiment": "neutral",
+      "synthetic": true,
+      "data_label": "sample data"
+    },
+    {
+      "id": "g02_cp09",
+      "game_id": "g02",
+      "source": "video_comment",
+      "text": "I missed the cue for crew roles.",
+      "likes": 27,
+      "timestamp": "2026-11-16T10:00:00Z",
+      "sentiment": "negative",
+      "synthetic": true,
+      "data_label": "sample data"
+    },
+    {
+      "id": "g02_cp10",
+      "game_id": "g02",
+      "source": "forum",
+      "text": "That moment with seedling objective felt satisfying.",
+      "likes": 34,
+      "timestamp": "2026-11-16T03:00:00Z",
+      "sentiment": "positive",
+      "synthetic": true,
+      "data_label": "sample data"
+    },
+    {
+      "id": "g02_cp11",
+      "game_id": "g02",
+      "source": "reddit_style",
+      "text": "Which option did you choose for seedling objective?",
+      "likes": 41,
+      "timestamp": "2026-11-15T20:00:00Z",
+      "sentiment": "neutral",
+      "synthetic": true,
+      "data_label": "sample data"
+    },
+    {
+      "id": "g02_cp12",
+      "game_id": "g02",
+      "source": "video_comment",
+      "text": "The game could explain seedling objective earlier.",
+      "likes": 6,
+      "timestamp": "2026-11-15T13:00:00Z",
+      "sentiment": "negative",
+      "synthetic": true,
+      "data_label": "sample data"
+    },
+    {
+      "id": "g02_cp13",
+      "game_id": "g02",
+      "source": "forum",
+      "text": "I like that mission route invites a slower pace.",
+      "likes": 13,
+      "timestamp": "2026-11-15T06:00:00Z",
+      "sentiment": "positive",
+      "synthetic": true,
+      "data_label": "sample data"
+    },
+    {
+      "id": "g02_cp14",
+      "game_id": "g02",
+      "source": "reddit_style",
+      "text": "Is there a guide to mission route?",
+      "likes": 20,
+      "timestamp": "2026-11-14T23:00:00Z",
+      "sentiment": "neutral",
+      "synthetic": true,
+      "data_label": "sample data"
+    },
+    {
+      "id": "g02_cp15",
+      "game_id": "g02",
+      "source": "video_comment",
+      "text": "I found mission route difficult to track.",
+      "likes": 27,
+      "timestamp": "2026-11-14T16:00:00Z",
+      "sentiment": "negative",
+      "synthetic": true,
+      "data_label": "sample data"
+    },
+    {
+      "id": "g02_cp16",
+      "game_id": "g02",
+      "source": "forum",
+      "text": "optional challenge gives me something small to return to.",
+      "likes": 34,
+      "timestamp": "2026-11-14T09:00:00Z",
+      "sentiment": "positive",
+      "synthetic": true,
+      "data_label": "sample data"
+    },
+    {
+      "id": "g02_cp17",
+      "game_id": "g02",
+      "source": "reddit_style",
+      "text": "I am still deciding what to try with optional challenge.",
+      "likes": 41,
+      "timestamp": "2026-11-14T02:00:00Z",
+      "sentiment": "neutral",
+      "synthetic": true,
+      "data_label": "sample data"
+    },
+    {
+      "id": "g02_cp18",
+      "game_id": "g02",
+      "source": "video_comment",
+      "text": "I wanted a clearer reminder about optional challenge.",
+      "likes": 6,
+      "timestamp": "2026-11-13T19:00:00Z",
+      "sentiment": "negative",
+      "synthetic": true,
+      "data_label": "sample data"
+    },
+    {
+      "id": "g02_cp19",
+      "game_id": "g02",
+      "source": "forum",
+      "text": "I noticed new details during map markers.",
+      "likes": 13,
+      "timestamp": "2026-11-13T12:00:00Z",
+      "sentiment": "positive",
+      "synthetic": true,
+      "data_label": "sample data"
+    },
+    {
+      "id": "g02_cp20",
+      "game_id": "g02",
+      "source": "reddit_style",
+      "text": "What did you notice about map markers?",
+      "likes": 20,
+      "timestamp": "2026-11-13T05:00:00Z",
+      "sentiment": "neutral",
+      "synthetic": true,
+      "data_label": "sample data"
+    },
+    {
+      "id": "g02_cp21",
+      "game_id": "g02",
+      "source": "video_comment",
+      "text": "The display made map markers hard to read.",
+      "likes": 27,
+      "timestamp": "2026-11-12T22:00:00Z",
+      "sentiment": "negative",
+      "synthetic": true,
+      "data_label": "sample data"
+    },
+    {
+      "id": "g02_cp22",
+      "game_id": "g02",
+      "source": "forum",
+      "text": "careful retreat was a good surprise.",
+      "likes": 34,
+      "timestamp": "2026-11-12T15:00:00Z",
+      "sentiment": "positive",
+      "synthetic": true,
+      "data_label": "sample data"
+    },
+    {
+      "id": "g02_cp23",
+      "game_id": "g02",
+      "source": "reddit_style",
+      "text": "Can careful retreat be approached another way?",
+      "likes": 41,
+      "timestamp": "2026-11-12T08:00:00Z",
+      "sentiment": "neutral",
+      "synthetic": true,
+      "data_label": "sample data"
+    },
+    {
+      "id": "g02_cp24",
+      "game_id": "g02",
+      "source": "video_comment",
+      "text": "I needed more context for careful retreat.",
+      "likes": 6,
+      "timestamp": "2026-11-12T01:00:00Z",
+      "sentiment": "negative",
+      "synthetic": true,
+      "data_label": "sample data"
+    },
+    {
+      "id": "g02_cp25",
+      "game_id": "g02",
+      "source": "forum",
+      "text": "I would enjoy seeing more of line of sight.",
+      "likes": 13,
+      "timestamp": "2026-11-11T18:00:00Z",
+      "sentiment": "positive",
+      "synthetic": true,
+      "data_label": "sample data"
+    },
+    {
+      "id": "g02_cp26",
+      "game_id": "g02",
+      "source": "reddit_style",
+      "text": "I have a question about line of sight.",
+      "likes": 20,
+      "timestamp": "2026-11-11T11:00:00Z",
+      "sentiment": "neutral",
+      "synthetic": true,
+      "data_label": "sample data"
+    },
+    {
+      "id": "g02_cp27",
+      "game_id": "g02",
+      "source": "video_comment",
+      "text": "I lost track of line of sight during the session.",
+      "likes": 27,
+      "timestamp": "2026-11-11T04:00:00Z",
+      "sentiment": "negative",
+      "synthetic": true,
+      "data_label": "sample data"
+    },
+    {
+      "id": "g02_cp28",
+      "game_id": "g02",
+      "source": "forum",
+      "text": "I came back to explore warden crew again.",
+      "likes": 34,
+      "timestamp": "2026-11-10T21:00:00Z",
+      "sentiment": "positive",
+      "synthetic": true,
+      "data_label": "sample data"
+    },
+    {
+      "id": "g02_cp29",
+      "game_id": "g02",
+      "source": "reddit_style",
+      "text": "What would you explore next after warden crew?",
+      "likes": 41,
+      "timestamp": "2026-11-10T14:00:00Z",
+      "sentiment": "neutral",
+      "synthetic": true,
+      "data_label": "sample data"
+    },
+    {
+      "id": "g02_cp30",
+      "game_id": "g02",
+      "source": "video_comment",
+      "text": "I would change how the game presents warden crew.",
+      "likes": 6,
+      "timestamp": "2026-11-10T07:00:00Z",
+      "sentiment": "negative",
+      "synthetic": true,
+      "data_label": "sample data"
+    }
+  ],
+  "reviews": [
+    {
+      "id": "g02_r01",
+      "game_id": "g02",
+      "rating": 5,
+      "recommended": true,
+      "review_text": "The gear redirect makes the game memorable.",
+      "helpful_votes": 4,
+      "synthetic": true,
+      "data_label": "sample data"
+    },
+    {
+      "id": "g02_r02",
+      "game_id": "g02",
+      "rating": 4,
+      "recommended": true,
+      "review_text": "I enjoy how the game handles changing terrain.",
+      "helpful_votes": 7,
+      "synthetic": true,
+      "data_label": "sample data"
+    },
+    {
+      "id": "g02_r03",
+      "game_id": "g02",
+      "rating": 4,
+      "recommended": true,
+      "review_text": "Good ideas, though crew roles could be clearer.",
+      "helpful_votes": 10,
+      "synthetic": true,
+      "data_label": "sample data"
+    },
+    {
+      "id": "g02_r04",
+      "game_id": "g02",
+      "rating": 3,
+      "recommended": true,
+      "review_text": "A satisfying experience centered on seedling objective.",
+      "helpful_votes": 13,
+      "synthetic": true,
+      "data_label": "sample data"
+    },
+    {
+      "id": "g02_r05",
+      "game_id": "g02",
+      "rating": 2,
+      "recommended": false,
+      "review_text": "I wanted more guidance around mission route.",
+      "helpful_votes": 16,
+      "synthetic": true,
+      "data_label": "sample data"
+    },
+    {
+      "id": "g02_r06",
+      "game_id": "g02",
+      "rating": 5,
+      "recommended": true,
+      "review_text": "The optional challenge gave me a reason to return.",
+      "helpful_votes": 19,
+      "synthetic": true,
+      "data_label": "sample data"
+    },
+    {
+      "id": "g02_r07",
+      "game_id": "g02",
+      "rating": 4,
+      "recommended": true,
+      "review_text": "A pleasant game with thoughtful map markers.",
+      "helpful_votes": 22,
+      "synthetic": true,
+      "data_label": "sample data"
+    },
+    {
+      "id": "g02_r08",
+      "game_id": "g02",
+      "rating": 3,
+      "recommended": true,
+      "review_text": "I found careful retreat difficult to follow.",
+      "helpful_votes": 25,
+      "synthetic": true,
+      "data_label": "sample data"
+    },
+    {
+      "id": "g02_r09",
+      "game_id": "g02",
+      "rating": 5,
+      "recommended": true,
+      "review_text": "The game makes line of sight feel rewarding.",
+      "helpful_votes": 28,
+      "synthetic": true,
+      "data_label": "sample data"
+    },
+    {
+      "id": "g02_r10",
+      "game_id": "g02",
+      "rating": 4,
+      "recommended": true,
+      "review_text": "A strong setting and enjoyable warden crew.",
+      "helpful_votes": 31,
+      "synthetic": true,
+      "data_label": "sample data"
+    },
+    {
+      "id": "g02_r11",
+      "game_id": "g02",
+      "rating": 1,
+      "recommended": false,
+      "review_text": "I would not recommend it because gear redirect confused me.",
+      "helpful_votes": 34,
+      "synthetic": true,
+      "data_label": "sample data"
+    },
+    {
+      "id": "g02_r12",
+      "game_id": "g02",
+      "rating": 4,
+      "recommended": true,
+      "review_text": "The changing terrain is a highlight for me.",
+      "helpful_votes": 37,
+      "synthetic": true,
+      "data_label": "sample data"
+    },
+    {
+      "id": "g02_r13",
+      "game_id": "g02",
+      "rating": 5,
+      "recommended": true,
+      "review_text": "There is room to improve crew roles, but I enjoyed it.",
+      "helpful_votes": 40,
+      "synthetic": true,
+      "data_label": "sample data"
+    },
+    {
+      "id": "g02_r14",
+      "game_id": "g02",
+      "rating": 3,
+      "recommended": true,
+      "review_text": "I liked the pace and the seedling objective.",
+      "helpful_votes": 43,
+      "synthetic": true,
+      "data_label": "sample data"
+    },
+    {
+      "id": "g02_r15",
+      "game_id": "g02",
+      "rating": 4,
+      "recommended": true,
+      "review_text": "A good fit if you enjoy mission route.",
+      "helpful_votes": 46,
+      "synthetic": true,
+      "data_label": "sample data"
+    }
+  ],
+  "trends": [
+    {
+      "id": "g02_t01",
+      "game_id": "g02",
+      "video_title": "One Gear Turn Changed This Mission",
+      "views": 6751,
+      "platform": "youtube",
+      "posted_days_ago": 2
+    },
+    {
+      "id": "g02_t02",
+      "game_id": "g02",
+      "video_title": "Three Crew Roles in One Minute",
+      "views": 8688,
+      "platform": "tiktok",
+      "posted_days_ago": 4
+    },
+    {
+      "id": "g02_t03",
+      "game_id": "g02",
+      "video_title": "Can the Seedling Survive This Route?",
+      "views": 10625,
+      "platform": "youtube",
+      "posted_days_ago": 6
+    },
+    {
+      "id": "g02_t04",
+      "game_id": "g02",
+      "video_title": "A Safer Path Through the Orchard",
+      "views": 12562,
+      "platform": "youtube",
+      "posted_days_ago": 8
+    },
+    {
+      "id": "g02_t05",
+      "game_id": "g02",
+      "video_title": "Iron Orchard: First Tactical Mission",
+      "views": 14499,
+      "platform": "tiktok",
+      "posted_days_ago": 10
+    },
+    {
+      "id": "g02_t06",
+      "game_id": "g02",
+      "video_title": "Two Routes, Same Objective",
+      "views": 16436,
+      "platform": "youtube",
+      "posted_days_ago": 12
+    },
+    {
+      "id": "g02_t07",
+      "game_id": "g02",
+      "video_title": "How I Use the Warden Crew",
+      "views": 18373,
+      "platform": "youtube",
+      "posted_days_ago": 14
+    },
+    {
+      "id": "g02_t08",
+      "game_id": "g02",
+      "video_title": "A Turn-by-Turn Terrain Puzzle",
+      "views": 20310,
+      "platform": "tiktok",
+      "posted_days_ago": 16
+    },
+    {
+      "id": "g02_t09",
+      "game_id": "g02",
+      "video_title": "Optional Challenge: Narrow Ledge",
+      "views": 22247,
+      "platform": "youtube",
+      "posted_days_ago": 18
+    },
+    {
+      "id": "g02_t10",
+      "game_id": "g02",
+      "video_title": "The Retreat That Saved My Crew",
+      "views": 24184,
+      "platform": "youtube",
+      "posted_days_ago": 20
+    }
+  ],
+  "competitor_channels": [
+    {
+      "id": "g02_c01",
+      "game_id": "g02",
+      "channel_name": "Turnmarker Workshop",
+      "platform": "youtube",
+      "summary": "Fictional channel; shares turn-based tactics discussions and practical gameplay examples.",
+      "sample_data": true
+    },
+    {
+      "id": "g02_c02",
+      "game_id": "g02",
+      "channel_name": "Small Map Tactics",
+      "platform": "tiktok",
+      "summary": "Fictional channel; shares turn-based tactics discussions and practical gameplay examples.",
+      "sample_data": true
+    },
+    {
+      "id": "g02_c03",
+      "game_id": "g02",
+      "channel_name": "The Wardens Ledger",
+      "platform": "youtube",
+      "summary": "Fictional channel; shares turn-based tactics discussions and practical gameplay examples.",
+      "sample_data": true
+    },
+    {
+      "id": "g02_c04",
+      "game_id": "g02",
+      "channel_name": "Orchard Grid Notes",
+      "platform": "reddit",
+      "summary": "Fictional channel; shares turn-based tactics discussions and practical gameplay examples.",
+      "sample_data": true
+    },
+    {
+      "id": "g02_c05",
+      "game_id": "g02",
+      "channel_name": "Quiet Turn Club",
+      "platform": "discord",
+      "summary": "Fictional channel; shares turn-based tactics discussions and practical gameplay examples.",
+      "sample_data": true
+    }
+  ],
+  "keywords": [
+    "turn-based tactics",
+    "gameplay guide",
+    "gear redirect",
+    "crew roles",
+    "mission route",
+    "map markers",
+    "line of sight",
+    "community discussion"
+  ]
+}
