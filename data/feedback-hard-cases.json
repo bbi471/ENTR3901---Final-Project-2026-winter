@@ -1,0 +1,106 @@
+{
+  "data_label": "synthetic fixture",
+  "synthetic": true,
+  "items": [
+    {
+      "feedback_id": "fb001",
+      "explanation": "Reports a personal crash and lost save, so complaint is primary; autosave is a secondary suggestion."
+    },
+    {
+      "feedback_id": "fb002",
+      "explanation": "Sarcasm introduces a reasoned balance judgment, not a reported personal failure, so critic."
+    },
+    {
+      "feedback_id": "fb003",
+      "explanation": "Direct request for information with no reported problem, so question."
+    },
+    {
+      "feedback_id": "fb004",
+      "explanation": "A simple reaction with no request or problem, so comment."
+    },
+    {
+      "feedback_id": "fb005",
+      "explanation": "An observation about atmosphere without a request or personal issue, so comment."
+    },
+    {
+      "feedback_id": "fb006",
+      "explanation": "Proposes a concrete interface improvement, so suggestion."
+    },
+    {
+      "feedback_id": "fb007",
+      "explanation": "Reports repeated personal disconnects, so complaint is primary; reconnect is a secondary suggestion."
+    },
+    {
+      "feedback_id": "fb008",
+      "explanation": "Asks for information first and includes a proposed aid, so question with secondary suggestion."
+    },
+    {
+      "feedback_id": "fb009",
+      "explanation": "Reports a specific crash, so complaint is primary; the warning request is secondary suggestion."
+    },
+    {
+      "feedback_id": "fb010",
+      "explanation": "Gives a reasoned positive design judgment, not a request or personal problem, so critic."
+    },
+    {
+      "feedback_id": "fb011",
+      "explanation": "States an observation without judging quality or asking for a change, so comment."
+    },
+    {
+      "feedback_id": "fb012",
+      "explanation": "A terse request for information; absent context, do not infer a bug, so question."
+    },
+    {
+      "feedback_id": "fb013",
+      "explanation": "Proposes an optional teaching feature, so suggestion."
+    },
+    {
+      "feedback_id": "fb014",
+      "explanation": "Reports a concrete personal interface problem, so complaint."
+    },
+    {
+      "feedback_id": "fb015",
+      "explanation": "Evaluates story structure with a reason, not a personal support issue, so critic."
+    },
+    {
+      "feedback_id": "fb016",
+      "explanation": "Sarcastic but reasoned content-pool critique; added variants are a secondary suggestion."
+    },
+    {
+      "feedback_id": "fb017",
+      "explanation": "Very short positive reaction with no request or problem, so comment."
+    },
+    {
+      "feedback_id": "fb018",
+      "explanation": "The text contains an observation plus spam; classify the feedback clause as comment and route the promotion to separate spam moderation."
+    },
+    {
+      "feedback_id": "fb019",
+      "explanation": "Asks where to change a setting; “stuck” signals a possible problem, so question primary and complaint secondary pending review."
+    },
+    {
+      "feedback_id": "fb020",
+      "explanation": "Proposes a specific feature, so suggestion."
+    },
+    {
+      "feedback_id": "fb021",
+      "explanation": "Offers a reasoned design judgment plus a proposed control, so critic primary and suggestion secondary."
+    },
+    {
+      "feedback_id": "fb022",
+      "explanation": "Reports a concrete personal server failure, so complaint."
+    },
+    {
+      "feedback_id": "fb023",
+      "explanation": "A straightforward observation without a request or problem, so comment."
+    },
+    {
+      "feedback_id": "fb024",
+      "explanation": "Reasoned evaluation of story pacing is primary; the epilogue proposal is secondary suggestion."
+    },
+    {
+      "feedback_id": "fb025",
+      "explanation": "Proposes an accessibility option, so suggestion."
+    }
+  ]
+}

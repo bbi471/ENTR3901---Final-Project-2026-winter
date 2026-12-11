@@ -1,12 +1,14 @@
 {
   "id": "ex03",
-  "data_label": "sample data",
+  "data_label": "synthetic fixture",
   "game_id": "g02",
   "persona_id": "p02",
   "revision": 1,
   "agents": {
     "intake": {
       "intent": "strategy",
+      "title": "Iron Orchard tactical breakdown",
+      "summary": "Explain crew and terrain choices for Iron Orchard players.",
       "goal": "Create tactical content that helps players understand crew and terrain choices.",
       "platform": "twitch",
       "priority": "high",
@@ -16,9 +18,9 @@
       "clarification_question": ""
     },
     "research": {
-      "summary": "Sample posts mention a gear redirect, changing terrain and crew-role questions. The evidence supports explaining specific choices, not claiming a universal route.",
+      "summary": "Synthetic fixture posts mention a gear redirect, changing terrain and crew-role questions. The evidence supports explaining specific choices, not claiming a universal route.",
       "evidence_ids": ["g02_cp01", "g02_cp04", "g02_cp07", "g02_t01", "g02_t07"],
-      "limitations": "All research references are synthetic sample data."
+      "limitations": "All research references are synthetic fixtures."
     },
     "persona": {
       "persona_id": "p02",
@@ -36,9 +38,9 @@
     },
     "writer": {
       "video_concepts": [
-        {"title":"One Gear Redirect, One Route Change","format":"Twitch tactical breakdown","platform":"twitch","persona_id":"p02","hook":"What changes when the crew redirects this gear?","outline":["Show mission context","Explain the route before the move","Redirect the gear","Compare the route afterward","Invite another approach"],"scores":{"audience_fit":0.91,"trend_fit":0.86,"originality":0.82},"reasons":["A sample post mentions a gear redirect changing the mission approach (g02_cp01).","A sample trend title focuses on a gear turn changing a mission (g02_t01)."],"evidence":"ok"},
-        {"title":"Two Routes, Same Objective","format":"Twitch mission discussion","platform":"twitch","persona_id":"p02","hook":"Two routes, one objective. What does the terrain change?","outline":["Show the objective","Lay out route options","Discuss terrain trade-offs","Ask chat which approach to test"],"scores":{"audience_fit":0.88,"trend_fit":0.83,"originality":0.8},"reasons":["The sample trend list includes this route-comparison title (g02_t06).","The game catalog describes missions on changing maps (g02)."],"evidence":"ok"},
-        {"title":"A Crew Role in Context","format":"Twitch tactical breakdown","platform":"twitch","persona_id":"p02","hook":"Instead of ranking crew roles, let's look at one mission choice.","outline":["Introduce mission context","Explain one role's purpose","Show the decision it supports","Invite a different role for comparison"],"scores":{"audience_fit":0.9,"trend_fit":0.78,"originality":0.84},"reasons":["A sample post discusses crew roles (g02_cp07).","A sample trend title covers warden crew use (g02_t07)."],"evidence":"ok"}
+        {"title":"One Gear Redirect, One Route Change","format":"Twitch tactical breakdown","platform":"twitch","persona_id":"p02","hook":"What changes when the crew redirects this gear?","outline":["Show mission context","Explain the route before the move","Redirect the gear","Compare the route afterward","Invite another approach"],"scores":{"audience_fit":0.91,"trend_fit":0.86,"originality":0.82},"reasons":["A synthetic fixture post mentions a gear redirect changing the mission approach (g02_cp01).","A synthetic fixture trend title focuses on a gear turn changing a mission (g02_t01)."],"evidence":"ok"},
+        {"title":"Two Routes, Same Objective","format":"Twitch mission discussion","platform":"twitch","persona_id":"p02","hook":"Two routes, one objective. What does the terrain change?","outline":["Show the objective","Lay out route options","Discuss terrain trade-offs","Ask chat which approach to test"],"scores":{"audience_fit":0.88,"trend_fit":0.83,"originality":0.8},"reasons":["The synthetic fixture trend list includes this route-comparison title (g02_t06).","The game catalog describes missions on changing maps (g02)."],"evidence":"ok"},
+        {"title":"A Crew Role in Context","format":"Twitch tactical breakdown","platform":"twitch","persona_id":"p02","hook":"Instead of ranking crew roles, let's look at one mission choice.","outline":["Introduce mission context","Explain one role's purpose","Show the decision it supports","Invite a different role for comparison"],"scores":{"audience_fit":0.9,"trend_fit":0.78,"originality":0.84},"reasons":["A synthetic fixture post discusses crew roles (g02_cp07).","A synthetic fixture trend title covers warden crew use (g02_t07)."],"evidence":"ok"}
       ],
       "short_form_scripts": [
         "Show the route before and after the gear move. Ask: What option would you test?",
@@ -54,7 +56,7 @@
         {"platform":"reddit","text":"Which would help more: clearer terrain explanations or a crew-role walkthrough?"},
         {"platform":"discord","text":"Tonight's stream looks at one gear redirect and the route choices around it. Bring another approach to compare."}
       ],
-      "newsletter": {"subject":"One gear turn, a different route","body":"This week's breakdown follows a gear redirect discussed in our sample research. We'll show the mission context, explain the choice and leave room for alternatives. The fixture is synthetic, not live community data.","cta":"Reply with a terrain or crew-role question."},
+      "newsletter": {"subject":"One gear turn, a different route","body":"This week's breakdown follows a gear redirect in a synthetic fixture. We'll show the mission context, explain the choice and leave room for alternatives. This is not live community data.","cta":"Reply with a terrain or crew-role question."},
       "discord_announcement":"Tactical breakdown: one gear redirect, its route implications and alternatives a player might consider. We will explain the decision in context, not call it the only right answer."
     },
     "critic": {"passed":true,"scores":{"clarity":9,"persona_fit":9,"data_grounding":9,"originality":8},"issues":[],"revision_notes":[]}

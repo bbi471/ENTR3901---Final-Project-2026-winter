@@ -1,0 +1,32 @@
+{
+  "fixture_label": "synthetic fixture",
+  "synthetic": true,
+  "not_live_data": true,
+  "file": "synthetic_reviews.csv",
+  "data_rows": 300,
+  "columns": [
+    "game_id",
+    "reviewer_age",
+    "title",
+    "review_text",
+    "rating",
+    "recommended",
+    "helpful_votes",
+    "genre",
+    "platform",
+    "sentiment_polarity"
+  ],
+  "sentiment_mismatch_count": 15,
+  "sentiment_mismatch_definition": "A 1-2 rating paired with positive polarity, or a 4-5 rating paired with negative polarity. The 15 records are deliberate synthetic sarcasm/review-bombing-style cases.",
+  "weekly_trend_grouping": {
+    "warning": "The CSV has no review timestamp. These row ranges are synthetic reporting-week cohorts for chart tests and are not real dates or observed trends.",
+    "record_numbering": "One-based CSV data-row number, excluding the header.",
+    "weeks": [
+      { "week": 1, "first_record": 1, "last_record": 60 },
+      { "week": 2, "first_record": 61, "last_record": 120 },
+      { "week": 3, "first_record": 121, "last_record": 180 },
+      { "week": 4, "first_record": 181, "last_record": 240 },
+      { "week": 5, "first_record": 241, "last_record": 300 }
+    ]
+  }
+}

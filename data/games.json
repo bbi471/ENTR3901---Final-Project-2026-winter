@@ -1,158 +1,2740 @@
 [
   {
     "id": "g01",
+    "data_label": "synthetic fixture",
+    "synthetic": true,
     "title": "Mosslight Harbor",
     "studio": "Bracken Bell Studio",
-    "genres": ["cozy simulation", "adventure"],
-    "platforms": ["PC", "handheld PC"],
+    "genres": [
+      "cozy simulation",
+      "adventure"
+    ],
+    "platforms": [
+      "PC",
+      "Handheld PC",
+      "Mobile"
+    ],
     "release_date": "2024-05-16",
     "price": 14.99,
+    "user_rating": 8.0,
+    "rating_count": 201,
+    "age_rating": "E",
+    "languages": [
+      "English",
+      "French",
+      "German"
+    ],
+    "playtime_hours": 28.5,
+    "developers": [
+      "Bracken Bell Studio"
+    ],
+    "keywords": [
+      "cozy",
+      "exploration",
+      "restoration",
+      "short sessions"
+    ],
     "short_description": "Restore a weatherworn harbor, meet its residents and help a small coastal community find its rhythm again.",
     "long_description": "After inheriting a neglected dockside workshop, you repair boats, gather shoreline plants and learn the routines of Mosslight Harbor. Each restoration opens a new path through town and invites its residents to share what they hope the harbor can become.",
-    "key_features": ["Repair and customize boats", "Explore a changing tidepool coast", "Build relationships through small favors", "Play at a relaxed, self-directed pace"],
-    "cover_art_prompt": "Aspect ratio 3:2. Original illustrated cover: lantern-lit harbor at blue hour, moss-green boathouse, tide pools and one wooden skiff. Alt text: A lantern-lit coastal harbor with a small boat and moss-green workshop. Negative prompt: text, logos, real game art, recognizable characters, real people, screenshots, watermark."
+    "key_features": [
+      "Repair and customize boats",
+      "Explore a changing tidepool coast",
+      "Build relationships through small favors",
+      "Play at a relaxed, self-directed pace"
+    ],
+    "cover_art_prompt": "Aspect ratio 3:2. Original illustrated cover: lantern-lit harbor at blue hour, moss-green boathouse, tide pools and one wooden skiff. Alt text: A lantern-lit coastal harbor with a small boat and moss-green workshop. Negative prompt: text, logos, real game art, recognizable characters, real people, screenshots, watermark.",
+    "primary_type": "farming/life sim",
+    "secondary_types": [],
+    "modes": [
+      "single-player",
+      "co-op"
+    ],
+    "player_count": "1–4",
+    "art_style": "hand-drawn",
+    "price_tier": "standard",
+    "release_year": 2024,
+    "accessibility_features": [
+      "remappable controls",
+      "screen reader support",
+      "reduce motion"
+    ],
+    "monetization": "premium"
   },
   {
     "id": "g02",
+    "data_label": "synthetic fixture",
+    "synthetic": true,
     "title": "Iron Orchard",
     "studio": "Copper Finch Games",
-    "genres": ["turn-based tactics", "science fantasy"],
-    "platforms": ["PC", "console"],
+    "genres": [
+      "turn-based tactics",
+      "science fantasy"
+    ],
+    "platforms": [
+      "PC",
+      "Console"
+    ],
     "release_date": "2023-11-02",
     "price": 19.99,
+    "user_rating": 7.4,
+    "rating_count": 87,
+    "age_rating": "E10+",
+    "languages": [
+      "English",
+      "French"
+    ],
+    "playtime_hours": 34.0,
+    "developers": [
+      "Copper Finch Games"
+    ],
+    "keywords": [
+      "tactics",
+      "terrain puzzles",
+      "strategy",
+      "planning",
+      "science fantasy"
+    ],
     "short_description": "Lead a small crew of orchard wardens across a mechanical frontier where every turn changes the terrain.",
     "long_description": "The last living groves grow among abandoned machines. Position wardens, redirect machinery and protect seedlings from roaming metal harvesters in missions that reward careful planning.",
-    "key_features": ["Turn-based missions on changing maps", "Four crew roles with distinct abilities", "Redirectable terrain and machinery", "Optional challenge missions"],
-    "cover_art_prompt": "Aspect ratio 3:2. Original science-fantasy cover: green orchard among towering rust-red gears, four tiny wardens seen from behind. Alt text: A green orchard and small crew set among giant rusted machines. Negative prompt: text, logos, existing characters, real people, screenshots, watermark."
+    "key_features": [
+      "Turn-based missions on changing maps",
+      "Four crew roles with distinct abilities",
+      "Redirectable terrain and machinery",
+      "Optional challenge missions"
+    ],
+    "cover_art_prompt": "Aspect ratio 3:2. Original science-fantasy cover: green orchard among towering rust-red gears, four tiny wardens seen from behind. Alt text: A green orchard and small crew set among giant rusted machines. Negative prompt: text, logos, existing characters, real people, screenshots, watermark.",
+    "primary_type": "turn-based tactics",
+    "secondary_types": [],
+    "modes": [
+      "single-player",
+      "PvP"
+    ],
+    "player_count": "2–16",
+    "art_style": "stylized 3D",
+    "price_tier": "standard",
+    "release_year": 2023,
+    "accessibility_features": [
+      "adjustable difficulty",
+      "hold/toggle options",
+      "audio cues"
+    ],
+    "monetization": "premium"
   },
   {
     "id": "g03",
+    "data_label": "synthetic fixture",
+    "synthetic": true,
     "title": "Starling Drift",
     "studio": "Northloop Arcade",
-    "genres": ["arcade racing", "time trial"],
-    "platforms": ["PC", "console", "handheld PC"],
+    "genres": [
+      "arcade racing",
+      "time trial"
+    ],
+    "platforms": [
+      "PC",
+      "Console",
+      "Handheld PC"
+    ],
     "release_date": "2025-03-21",
     "price": 12.99,
+    "user_rating": 7.6,
+    "rating_count": 134,
+    "age_rating": "E10+",
+    "languages": [
+      "English",
+      "Spanish"
+    ],
+    "playtime_hours": 12.5,
+    "developers": [
+      "Northloop Arcade"
+    ],
+    "keywords": [
+      "racing",
+      "time trial",
+      "routes",
+      "short sessions"
+    ],
     "short_description": "Master compact hovercraft tracks built around clean turns, daring shortcuts and personal bests.",
     "long_description": "Precision arcade racing on floating test circuits. Distinct craft handling, multiple routes and ghost runs let players learn each track and improve at their own pace.",
-    "key_features": ["Short replayable time trials", "Distinct craft handling", "Ghost runs against personal bests", "Optional track shortcuts"],
-    "cover_art_prompt": "Aspect ratio 3:2. Original arcade cover: compact teal hovercraft banking around a high-altitude track above floating rocks. Alt text: A teal hovercraft banking around a floating race track. Negative prompt: text, logos, real racing brands, real vehicles, characters, screenshots, watermark."
+    "key_features": [
+      "Short replayable time trials",
+      "Distinct craft handling",
+      "Ghost runs against personal bests",
+      "Optional track shortcuts"
+    ],
+    "cover_art_prompt": "Aspect ratio 3:2. Original arcade cover: compact teal hovercraft banking around a high-altitude track above floating rocks. Alt text: A teal hovercraft banking around a floating race track. Negative prompt: text, logos, real racing brands, real vehicles, characters, screenshots, watermark.",
+    "primary_type": "racing",
+    "secondary_types": [],
+    "modes": [
+      "single-player",
+      "PvP"
+    ],
+    "player_count": "2–16",
+    "art_style": "isometric illustration",
+    "price_tier": "standard",
+    "release_year": 2025,
+    "accessibility_features": [
+      "high contrast UI",
+      "reduce motion",
+      "captions"
+    ],
+    "monetization": "premium"
   },
   {
     "id": "g04",
+    "data_label": "synthetic fixture",
+    "synthetic": true,
     "title": "Velvet Circuit",
     "studio": "Soft Signal Works",
-    "genres": ["rhythm", "music puzzle"],
-    "platforms": ["PC", "mobile"],
+    "genres": [
+      "rhythm",
+      "music puzzle"
+    ],
+    "platforms": [
+      "PC",
+      "Mobile"
+    ],
     "release_date": "2024-09-12",
     "price": 9.99,
+    "user_rating": 6.6,
+    "rating_count": 42,
+    "age_rating": "E",
+    "languages": [
+      "English"
+    ],
+    "playtime_hours": 7.5,
+    "developers": [
+      "Soft Signal Works"
+    ],
+    "keywords": [
+      "rhythm",
+      "music puzzle",
+      "visual cues",
+      "short sessions"
+    ],
     "short_description": "Build layered soundscapes by matching patterns and connecting a city's quiet music rooms.",
     "long_description": "Each neighborhood has a different rhythm. Listen for patterns, arrange sound tiles and help local musicians reconnect a chain of small venues. Adjustable tempo and visual beat cues support different play styles.",
-    "key_features": ["Pattern-based rhythm puzzles", "Adjustable tempo", "Optional visual beat cues", "Original ambient soundtrack"],
-    "cover_art_prompt": "Aspect ratio 3:2. Original abstract music-puzzle cover: glowing sound rings connect small neighborhood venues at dusk, purple and teal palette. Alt text: Sound rings linking small music venues in a city at dusk. Negative prompt: text, logos, real performers, album art, characters, screenshots, watermark."
+    "key_features": [
+      "Pattern-based rhythm puzzles",
+      "Adjustable tempo",
+      "Optional visual beat cues",
+      "Original ambient soundtrack"
+    ],
+    "cover_art_prompt": "Aspect ratio 3:2. Original abstract music-puzzle cover: glowing sound rings connect small neighborhood venues at dusk, purple and teal palette. Alt text: Sound rings linking small music venues in a city at dusk. Negative prompt: text, logos, real performers, album art, characters, screenshots, watermark.",
+    "primary_type": "rhythm",
+    "secondary_types": [],
+    "modes": [
+      "single-player"
+    ],
+    "player_count": "1",
+    "art_style": "voxel art",
+    "price_tier": "budget",
+    "release_year": 2024,
+    "accessibility_features": [
+      "assist mode",
+      "audio cues",
+      "colorblind modes"
+    ],
+    "monetization": "premium"
   },
   {
     "id": "g05",
+    "data_label": "synthetic fixture",
+    "synthetic": true,
     "title": "Hollow Relay",
     "studio": "Latchkey Lantern",
-    "genres": ["cooperative survival", "mystery"],
-    "platforms": ["PC", "console"],
+    "genres": [
+      "cooperative survival",
+      "mystery"
+    ],
+    "platforms": [
+      "PC",
+      "Console"
+    ],
     "release_date": "2025-10-07",
     "price": 17.99,
+    "user_rating": 6.0,
+    "rating_count": 29,
+    "age_rating": "E10+",
+    "languages": [
+      "English",
+      "French"
+    ],
+    "playtime_hours": 16.0,
+    "developers": [
+      "Latchkey Lantern"
+    ],
+    "keywords": [
+      "cooperative survival",
+      "mystery",
+      "radio clues",
+      "teamwork"
+    ],
     "short_description": "Work together to restore a mountain relay station while something moves through the fog outside.",
     "long_description": "A cooperative survival mystery for small teams. Split repair tasks, share limited supplies and use the station radio network to piece together what happened on the mountain. Communication and planning matter more than combat.",
-    "key_features": ["Cooperative repair and supply tasks", "Radio-based environmental clues", "Adjustable threat intensity", "Multiple ways to coordinate"],
-    "cover_art_prompt": "Aspect ratio 3:2. Original atmospheric cover: isolated mountain radio station with warm windows surrounded by blue-gray fog, suspenseful but not graphic. Alt text: A lit mountain relay station surrounded by fog. Negative prompt: gore, weapons, text, logos, real people, horror characters, screenshots, watermark."
+    "key_features": [
+      "Cooperative repair and supply tasks",
+      "Radio-based environmental clues",
+      "Adjustable threat intensity",
+      "Multiple ways to coordinate"
+    ],
+    "cover_art_prompt": "Aspect ratio 3:2. Original atmospheric cover: isolated mountain radio station with warm windows surrounded by blue-gray fog, suspenseful but not graphic. Alt text: A lit mountain relay station surrounded by fog. Negative prompt: gore, weapons, text, logos, real people, horror characters, screenshots, watermark.",
+    "primary_type": "survival-crafting",
+    "secondary_types": [],
+    "modes": [
+      "single-player",
+      "co-op"
+    ],
+    "player_count": "1–4",
+    "art_style": "low-poly 3D",
+    "price_tier": "standard",
+    "release_year": 2025,
+    "accessibility_features": [
+      "text scaling",
+      "captions",
+      "screen reader support"
+    ],
+    "monetization": "premium"
   },
   {
     "id": "g06",
+    "data_label": "synthetic fixture",
+    "synthetic": true,
     "title": "Sproutbound",
     "studio": "Pocket Fern Collective",
-    "genres": ["deckbuilding", "farming adventure"],
-    "platforms": ["PC", "handheld PC"],
+    "genres": [
+      "deckbuilding",
+      "farming adventure"
+    ],
+    "platforms": [
+      "PC",
+      "Handheld PC"
+    ],
     "release_date": "2024-02-29",
     "price": 15.99,
+    "user_rating": 7.7,
+    "rating_count": 116,
+    "age_rating": "E10+",
+    "languages": [
+      "English",
+      "German",
+      "Japanese"
+    ],
+    "playtime_hours": 23.0,
+    "developers": [
+      "Pocket Fern Collective"
+    ],
+    "keywords": [
+      "deckbuilding",
+      "farming",
+      "cozy",
+      "planning",
+      "routes"
+    ],
     "short_description": "Grow a traveling garden by combining seed cards, adapting to weather and sharing harvests along the road.",
     "long_description": "Tend a wandering greenhouse, build a deck of seeds, tools and weather charms, then plan each day's planting and travel. New card combinations open routes through distinct landscapes.",
-    "key_features": ["Deckbuilding with seed and tool cards", "Weather changes planting choices", "A traveling garden to customize", "Routes shaped by player decisions"],
-    "cover_art_prompt": "Aspect ratio 3:2. Original cozy fantasy cover: glass greenhouse wagon crossing a bright green hillside, seed packets and oversized leaves in foreground. Alt text: A glass greenhouse wagon crossing a green hillside. Negative prompt: text, logos, game characters, real people, screenshots, watermark."
+    "key_features": [
+      "Deckbuilding with seed and tool cards",
+      "Weather changes planting choices",
+      "A traveling garden to customize",
+      "Routes shaped by player decisions"
+    ],
+    "cover_art_prompt": "Aspect ratio 3:2. Original cozy fantasy cover: glass greenhouse wagon crossing a bright green hillside, seed packets and oversized leaves in foreground. Alt text: A glass greenhouse wagon crossing a green hillside. Negative prompt: text, logos, game characters, real people, screenshots, watermark.",
+    "primary_type": "deckbuilder",
+    "secondary_types": [],
+    "modes": [
+      "single-player",
+      "PvP"
+    ],
+    "player_count": "2–16",
+    "art_style": "abstract geometric",
+    "price_tier": "standard",
+    "release_year": 2024,
+    "accessibility_features": [
+      "subtitles",
+      "colorblind modes",
+      "hold/toggle options"
+    ],
+    "monetization": "premium"
   },
   {
     "id": "g07",
+    "data_label": "synthetic fixture",
+    "synthetic": true,
     "title": "Tern & Tallow",
     "studio": "Saltpan Stories",
-    "genres": ["narrative adventure", "cooking"],
-    "platforms": ["PC", "console"],
+    "genres": [
+      "narrative adventure",
+      "cooking"
+    ],
+    "platforms": [
+      "PC",
+      "Console",
+      "Handheld PC"
+    ],
     "release_date": "2023-07-18",
     "price": 11.99,
+    "user_rating": 7.8,
+    "rating_count": 64,
+    "age_rating": "E10+",
+    "languages": [
+      "English",
+      "Spanish"
+    ],
+    "playtime_hours": 9.5,
+    "developers": [
+      "Saltpan Stories"
+    ],
+    "keywords": [
+      "narrative adventure",
+      "cooking",
+      "islands",
+      "short sessions"
+    ],
     "short_description": "Cook for a traveling crew, collect their stories and decide which recipes become part of the shared book.",
     "long_description": "A cook and a curious seabird travel between small island kitchens. Gather ingredients, prepare relaxed timed recipes and listen to crew stories. Choices shape the shared recipe book.",
-    "key_features": ["Narrative choices with callbacks", "Ingredient gathering across islands", "Relaxed cooking challenges", "A recipe book shaped by play"],
-    "cover_art_prompt": "Aspect ratio 3:2. Original illustrated cover: small island galley, colorful meal and a tern perched by an open porthole, warm sea light. Alt text: A small island galley meal with a tern at the porthole. Negative prompt: text, logos, real people, recognizable characters, screenshots, watermark."
+    "key_features": [
+      "Narrative choices with callbacks",
+      "Ingredient gathering across islands",
+      "Relaxed cooking challenges",
+      "A recipe book shaped by play"
+    ],
+    "cover_art_prompt": "Aspect ratio 3:2. Original illustrated cover: small island galley, colorful meal and a tern perched by an open porthole, warm sea light. Alt text: A small island galley meal with a tern at the porthole. Negative prompt: text, logos, real people, recognizable characters, screenshots, watermark.",
+    "primary_type": "adventure",
+    "secondary_types": [],
+    "modes": [
+      "single-player",
+      "co-op"
+    ],
+    "player_count": "1–4",
+    "art_style": "pixel art",
+    "price_tier": "standard",
+    "release_year": 2023,
+    "accessibility_features": [
+      "remappable controls",
+      "screen reader support",
+      "reduce motion"
+    ],
+    "monetization": "premium"
   },
   {
     "id": "g08",
+    "data_label": "synthetic fixture",
+    "synthetic": true,
     "title": "Rookery 9",
     "studio": "Blue Anvil Atelier",
-    "genres": ["colony management", "survival strategy"],
-    "platforms": ["PC"],
+    "genres": [
+      "colony management",
+      "survival strategy"
+    ],
+    "platforms": [
+      "PC",
+      "Mobile"
+    ],
     "release_date": "2025-01-30",
     "price": 24.99,
+    "user_rating": 7.9,
+    "rating_count": 73,
+    "age_rating": "E10+",
+    "languages": [
+      "English",
+      "French"
+    ],
+    "playtime_hours": 41.0,
+    "developers": [
+      "Blue Anvil Atelier"
+    ],
+    "keywords": [
+      "colony management",
+      "strategy",
+      "planning",
+      "survival"
+    ],
     "short_description": "Plan a resilient cliffside settlement for a crew of birdlike inventors in a changing mountain climate.",
     "long_description": "Build carefully on limited ledges, assign the crew to gather, craft and maintain the settlement, and prepare for shifting weather. Each inventor has preferences that affect daily routines.",
-    "key_features": ["Cliffside building on limited space", "Crew schedules and preferences", "Seasonal weather planning", "Readable production and supply chains"],
-    "cover_art_prompt": "Aspect ratio 3:2. Original strategy cover: layered cliff settlement of small workshops and bridges under a bright sky. Alt text: A cliffside settlement connected by bridges and workshops. Negative prompt: text, logos, real people, existing characters, screenshots, watermark."
+    "key_features": [
+      "Cliffside building on limited space",
+      "Crew schedules and preferences",
+      "Seasonal weather planning",
+      "Readable production and supply chains"
+    ],
+    "cover_art_prompt": "Aspect ratio 3:2. Original strategy cover: layered cliff settlement of small workshops and bridges under a bright sky. Alt text: A cliffside settlement connected by bridges and workshops. Negative prompt: text, logos, real people, existing characters, screenshots, watermark.",
+    "primary_type": "city builder",
+    "secondary_types": [],
+    "modes": [
+      "single-player"
+    ],
+    "player_count": "1",
+    "art_style": "cel-shaded",
+    "price_tier": "premium",
+    "release_year": 2025,
+    "accessibility_features": [
+      "adjustable difficulty",
+      "hold/toggle options",
+      "audio cues"
+    ],
+    "monetization": "premium"
   },
   {
     "id": "g09",
+    "data_label": "synthetic fixture",
+    "synthetic": true,
     "title": "Cloudwhistle",
     "studio": "Merry Current",
-    "genres": ["platform adventure", "exploration"],
-    "platforms": ["PC", "console", "handheld PC"],
+    "genres": [
+      "platform adventure",
+      "exploration"
+    ],
+    "platforms": [
+      "PC",
+      "Console",
+      "Handheld PC"
+    ],
     "release_date": "2024-11-14",
     "price": 13.99,
+    "user_rating": 7.5,
+    "rating_count": 58,
+    "age_rating": "E10+",
+    "languages": [
+      "English",
+      "German"
+    ],
+    "playtime_hours": 14.0,
+    "developers": [
+      "Merry Current"
+    ],
+    "keywords": [
+      "exploration",
+      "routes",
+      "platform adventure",
+      "short sessions"
+    ],
     "short_description": "Glide between cloud islands, learn wind patterns and help a traveling post crew reconnect its routes.",
     "long_description": "Use a wind instrument to read air currents, glide between islands and deliver letters that reveal how floating communities depend on one another.",
-    "key_features": ["Wind-based gliding and navigation", "Optional routes and collectibles", "A connected island community", "Assist options for timing challenges"],
-    "cover_art_prompt": "Aspect ratio 3:2. Original bright cover: tiny courier gliding between rounded cloud islands, turquoise sky and whimsical fictional architecture. Alt text: A small courier gliding between cloud islands. Negative prompt: text, logos, existing characters, real people, screenshots, watermark."
+    "key_features": [
+      "Wind-based gliding and navigation",
+      "Optional routes and collectibles",
+      "A connected island community",
+      "Assist options for timing challenges"
+    ],
+    "cover_art_prompt": "Aspect ratio 3:2. Original bright cover: tiny courier gliding between rounded cloud islands, turquoise sky and whimsical fictional architecture. Alt text: A small courier gliding between cloud islands. Negative prompt: text, logos, existing characters, real people, screenshots, watermark.",
+    "primary_type": "platformer",
+    "secondary_types": [],
+    "modes": [
+      "single-player",
+      "co-op"
+    ],
+    "player_count": "1–4",
+    "art_style": "realistic 3D",
+    "price_tier": "standard",
+    "release_year": 2024,
+    "accessibility_features": [
+      "high contrast UI",
+      "reduce motion",
+      "captions"
+    ],
+    "monetization": "premium"
   },
   {
     "id": "g10",
+    "data_label": "synthetic fixture",
+    "synthetic": true,
     "title": "Glass Meridian",
     "studio": "Amberline Lab",
-    "genres": ["sci-fi puzzle", "first-person exploration"],
-    "platforms": ["PC", "console"],
+    "genres": [
+      "sci-fi puzzle",
+      "first-person exploration"
+    ],
+    "platforms": [
+      "PC",
+      "Mobile",
+      "Handheld PC"
+    ],
     "release_date": "2026-04-09",
     "price": 18.99,
+    "user_rating": 7.7,
+    "rating_count": 39,
+    "age_rating": "E",
+    "languages": [
+      "English",
+      "Japanese"
+    ],
+    "playtime_hours": 10.5,
+    "developers": [
+      "Amberline Lab"
+    ],
+    "keywords": [
+      "sci-fi puzzle",
+      "exploration",
+      "optical puzzles",
+      "story"
+    ],
     "short_description": "Redirect beams through a silent observatory and uncover why its star maps no longer agree.",
     "long_description": "Align lenses, trace light paths and compare conflicting star charts inside a remote orbital observatory. Optional hints explain puzzle mechanics without revealing the full answer.",
-    "key_features": ["Optical path puzzles", "Optional layered hints", "Explorable observatory spaces", "Story revealed through conflicting records"],
-    "cover_art_prompt": "Aspect ratio 3:2. Original science-fiction cover: geometric glass lenses refract a teal beam across a quiet orbital observatory and star field. Alt text: Light passing through glass lenses inside an orbital observatory. Negative prompt: text, logos, real space-agency marks, real people, characters, screenshots, watermark."
+    "key_features": [
+      "Optical path puzzles",
+      "Optional layered hints",
+      "Explorable observatory spaces",
+      "Story revealed through conflicting records"
+    ],
+    "cover_art_prompt": "Aspect ratio 3:2. Original science-fiction cover: geometric glass lenses refract a teal beam across a quiet orbital observatory and star field. Alt text: Light passing through glass lenses inside an orbital observatory. Negative prompt: text, logos, real space-agency marks, real people, characters, screenshots, watermark.",
+    "primary_type": "puzzle",
+    "secondary_types": [],
+    "modes": [
+      "single-player",
+      "co-op"
+    ],
+    "player_count": "1–4",
+    "art_style": "hand-drawn",
+    "price_tier": "standard",
+    "release_year": 2026,
+    "accessibility_features": [
+      "assist mode",
+      "audio cues",
+      "colorblind modes"
+    ],
+    "monetization": "premium"
   },
   {
     "id": "g11",
+    "data_label": "synthetic fixture",
+    "synthetic": true,
     "title": "Lantern League",
     "studio": "Sidecourt Studio",
-    "genres": ["sports management", "team strategy"],
-    "platforms": ["PC", "mobile"],
+    "genres": [
+      "sports management",
+      "team strategy"
+    ],
+    "platforms": [
+      "PC",
+      "Console",
+      "Mobile"
+    ],
     "release_date": "2023-04-20",
     "price": 7.99,
+    "user_rating": 7.2,
+    "rating_count": 31,
+    "age_rating": "E10+",
+    "languages": [
+      "English"
+    ],
+    "playtime_hours": 18.0,
+    "developers": [
+      "Sidecourt Studio"
+    ],
+    "keywords": [
+      "sports management",
+      "team strategy",
+      "fictional sport",
+      "planning"
+    ],
     "short_description": "Build a neighborhood lanternball club through smart training, steady roster choices and local rivalries.",
     "long_description": "Manage a fictional lanternball club. Recruit a local roster, set training plans and choose tactics for matches. The focus is long-term club decisions rather than real-world teams or athletes.",
-    "key_features": ["Fictional sport and teams", "Roster and training management", "Match tactics with clear outcomes", "Neighborhood club progression"],
-    "cover_art_prompt": "Aspect ratio 3:2. Original sports strategy cover: glowing spherical lanternball above a compact outdoor court at twilight, fictional team silhouettes. Alt text: A glowing lanternball above a neighborhood court at twilight. Negative prompt: real teams, real uniforms, real athletes, league marks, text, logos, screenshots, watermark."
+    "key_features": [
+      "Fictional sport and teams",
+      "Roster and training management",
+      "Match tactics with clear outcomes",
+      "Neighborhood club progression"
+    ],
+    "cover_art_prompt": "Aspect ratio 3:2. Original sports strategy cover: glowing spherical lanternball above a compact outdoor court at twilight, fictional team silhouettes. Alt text: A glowing lanternball above a neighborhood court at twilight. Negative prompt: real teams, real uniforms, real athletes, league marks, text, logos, screenshots, watermark.",
+    "primary_type": "sports",
+    "secondary_types": [],
+    "modes": [
+      "single-player",
+      "PvP"
+    ],
+    "player_count": "2–16",
+    "art_style": "stylized 3D",
+    "price_tier": "budget",
+    "release_year": 2023,
+    "accessibility_features": [
+      "text scaling",
+      "captions",
+      "screen reader support"
+    ],
+    "monetization": "premium"
   },
   {
     "id": "g12",
+    "data_label": "synthetic fixture",
+    "synthetic": true,
     "title": "Pebblewake",
     "studio": "Puddlelight Mobile",
-    "genres": ["relaxing aquarium", "idle collection"],
-    "platforms": ["mobile"],
+    "genres": [
+      "relaxing aquarium",
+      "idle collection"
+    ],
+    "platforms": [
+      "Mobile",
+      "PC"
+    ],
     "release_date": "2025-06-05",
     "price": 0.0,
+    "user_rating": 8.1,
+    "rating_count": 95,
+    "age_rating": "E",
+    "languages": [
+      "English",
+      "French",
+      "Japanese"
+    ],
+    "playtime_hours": 5.0,
+    "developers": [
+      "Puddlelight Mobile"
+    ],
+    "keywords": [
+      "relaxing aquarium",
+      "idle collection",
+      "cozy",
+      "short sessions"
+    ],
     "short_description": "Create a calm miniature aquarium, collect pebble patterns and watch tiny fictional fish explore.",
     "long_description": "Arrange stones, plants and gentle water currents in a relaxing mobile aquarium. Collect decorative patterns through short optional daily visits. There are no competitive timers or required social sharing.",
-    "key_features": ["Decorative aquarium layouts", "Short optional daily visits", "Collectible pebble patterns", "No required competitive or social tasks"],
-    "cover_art_prompt": "Aspect ratio 3:2. Original serene cover: miniature aquarium with smooth stones, delicate plants and tiny imaginary fish in clear daylight. Alt text: Tiny imaginary fish swimming above patterned stones in a calm aquarium. Negative prompt: text, logos, real fish photography, real people, game art, screenshots, watermark."
+    "key_features": [
+      "Decorative aquarium layouts",
+      "Short optional daily visits",
+      "Collectible pebble patterns",
+      "No required competitive or social tasks"
+    ],
+    "cover_art_prompt": "Aspect ratio 3:2. Original serene cover: miniature aquarium with smooth stones, delicate plants and tiny imaginary fish in clear daylight. Alt text: Tiny imaginary fish swimming above patterned stones in a calm aquarium. Negative prompt: text, logos, real fish photography, real people, game art, screenshots, watermark.",
+    "primary_type": "idle/incremental",
+    "secondary_types": [],
+    "modes": [
+      "single-player"
+    ],
+    "player_count": "1",
+    "art_style": "isometric illustration",
+    "price_tier": "free",
+    "release_year": 2025,
+    "accessibility_features": [
+      "subtitles",
+      "colorblind modes",
+      "hold/toggle options"
+    ],
+    "monetization": "free-to-play"
+  },
+  {
+    "id": "g13",
+    "data_label": "synthetic fixture",
+    "synthetic": true,
+    "title": "Ashen Relay",
+    "studio": "Ashen Studio",
+    "developers": [
+      "Ashen Studio"
+    ],
+    "primary_type": "action",
+    "secondary_types": [],
+    "genres": [
+      "action"
+    ],
+    "platforms": [
+      "PC",
+      "Console"
+    ],
+    "modes": [
+      "single-player",
+      "co-op",
+      "PvP"
+    ],
+    "player_count": "1–16",
+    "art_style": "cel-shaded",
+    "price_tier": "free",
+    "age_rating": "E10+",
+    "release_year": 2022,
+    "release_date": "2022-06-15",
+    "languages": [
+      "English",
+      "Korean"
+    ],
+    "accessibility_features": [
+      "remappable controls",
+      "screen reader support",
+      "reduce motion"
+    ],
+    "monetization": "free-to-play",
+    "user_rating": 8.3,
+    "rating_count": 26,
+    "playtime_hours": 29.9,
+    "price": 0.0,
+    "keywords": [
+      "action",
+      "planning"
+    ],
+    "short_description": "A compact action adventure built around readable encounters and distinct movement choices.",
+    "long_description": "A compact action adventure built around readable encounters and distinct movement choices. Every character, setting, and example in this catalog is fictional.",
+    "key_features": [
+      "Flexible play options",
+      "Clearly labeled accessibility settings",
+      "Optional ways to explore the core loop"
+    ],
+    "cover_art_prompt": "Original fictional game illustration for Ashen Relay, cel-shaded style. No text, logos, real people, or existing game characters."
+  },
+  {
+    "id": "g14",
+    "data_label": "synthetic fixture",
+    "synthetic": true,
+    "title": "Copperwake",
+    "studio": "Copperwake Studio",
+    "developers": [
+      "Copperwake Studio"
+    ],
+    "primary_type": "RPG",
+    "secondary_types": [],
+    "genres": [
+      "RPG"
+    ],
+    "platforms": [
+      "PC",
+      "Console",
+      "Handheld PC"
+    ],
+    "modes": [
+      "single-player",
+      "co-op"
+    ],
+    "player_count": "1–4",
+    "art_style": "realistic 3D",
+    "price_tier": "standard",
+    "age_rating": "E10+",
+    "release_year": 2023,
+    "release_date": "2023-06-15",
+    "languages": [
+      "English",
+      "Portuguese"
+    ],
+    "accessibility_features": [
+      "adjustable difficulty",
+      "hold/toggle options",
+      "audio cues"
+    ],
+    "monetization": "premium",
+    "user_rating": 8.5,
+    "rating_count": 63,
+    "playtime_hours": 37.2,
+    "price": 19.99,
+    "keywords": [
+      "rpg",
+      "short sessions"
+    ],
+    "short_description": "A role-playing journey shaped by character builds, quests, and player choices.",
+    "long_description": "A role-playing journey shaped by character builds, quests, and player choices. Every character, setting, and example in this catalog is fictional.",
+    "key_features": [
+      "Flexible play options",
+      "Clearly labeled accessibility settings",
+      "Optional ways to explore the core loop"
+    ],
+    "cover_art_prompt": "Original fictional game illustration for Copperwake, realistic 3D style. No text, logos, real people, or existing game characters."
+  },
+  {
+    "id": "g15",
+    "data_label": "synthetic fixture",
+    "synthetic": true,
+    "title": "Lumenwild",
+    "studio": "Lumenwild Studio",
+    "developers": [
+      "Lumenwild Studio"
+    ],
+    "primary_type": "JRPG",
+    "secondary_types": [],
+    "genres": [
+      "JRPG"
+    ],
+    "platforms": [
+      "PC",
+      "Console",
+      "Handheld PC"
+    ],
+    "modes": [
+      "single-player"
+    ],
+    "player_count": "1",
+    "art_style": "isometric illustration",
+    "price_tier": "premium",
+    "age_rating": "E10+",
+    "release_year": 2024,
+    "release_date": "2024-06-15",
+    "languages": [
+      "Chinese (Simplified)",
+      "English"
+    ],
+    "accessibility_features": [
+      "high contrast UI",
+      "reduce motion",
+      "captions"
+    ],
+    "monetization": "premium",
+    "user_rating": 8.7,
+    "rating_count": 100,
+    "playtime_hours": 44.5,
+    "price": 24.99,
+    "keywords": [
+      "jrpg",
+      "teamwork"
+    ],
+    "short_description": "A turn-based character adventure with party bonds and a fully fictional setting.",
+    "long_description": "A turn-based character adventure with party bonds and a fully fictional setting. Every character, setting, and example in this catalog is fictional.",
+    "key_features": [
+      "Flexible play options",
+      "Clearly labeled accessibility settings",
+      "Optional ways to explore the core loop"
+    ],
+    "cover_art_prompt": "Original fictional game illustration for Lumenwild, isometric illustration style. No text, logos, real people, or existing game characters."
+  },
+  {
+    "id": "g16",
+    "data_label": "synthetic fixture",
+    "synthetic": true,
+    "title": "Tidemark Letters",
+    "studio": "Tidemark Studio",
+    "developers": [
+      "Tidemark Studio"
+    ],
+    "primary_type": "roguelike",
+    "secondary_types": [],
+    "genres": [
+      "roguelike"
+    ],
+    "platforms": [
+      "PC",
+      "Handheld PC"
+    ],
+    "modes": [
+      "single-player",
+      "co-op"
+    ],
+    "player_count": "1–4",
+    "art_style": "abstract geometric",
+    "price_tier": "budget",
+    "age_rating": "E10+",
+    "release_year": 2025,
+    "release_date": "2025-06-15",
+    "languages": [
+      "English"
+    ],
+    "accessibility_features": [
+      "assist mode",
+      "audio cues",
+      "colorblind modes"
+    ],
+    "monetization": "premium",
+    "user_rating": 8.8,
+    "rating_count": 137,
+    "playtime_hours": 51.8,
+    "price": 0.0,
+    "keywords": [
+      "roguelike",
+      "exploration"
+    ],
+    "short_description": "A run-based challenge with changing rooms, restartable attempts, and unlockable options.",
+    "long_description": "A run-based challenge with changing rooms, restartable attempts, and unlockable options. Every character, setting, and example in this catalog is fictional.",
+    "key_features": [
+      "Flexible play options",
+      "Clearly labeled accessibility settings",
+      "Optional ways to explore the core loop"
+    ],
+    "cover_art_prompt": "Original fictional game illustration for Tidemark Letters, abstract geometric style. No text, logos, real people, or existing game characters."
+  },
+  {
+    "id": "g17",
+    "data_label": "synthetic fixture",
+    "synthetic": true,
+    "title": "Asterfall Chronicle",
+    "studio": "Asterfall Studio",
+    "developers": [
+      "Asterfall Studio"
+    ],
+    "primary_type": "soulslike",
+    "secondary_types": [],
+    "genres": [
+      "soulslike"
+    ],
+    "platforms": [
+      "PC",
+      "Console"
+    ],
+    "modes": [
+      "single-player",
+      "PvP"
+    ],
+    "player_count": "2–16",
+    "art_style": "voxel art",
+    "price_tier": "budget",
+    "age_rating": "T",
+    "release_year": 2026,
+    "release_date": "2026-06-15",
+    "languages": [
+      "English",
+      "French"
+    ],
+    "accessibility_features": [
+      "text scaling",
+      "captions",
+      "screen reader support"
+    ],
+    "monetization": "premium",
+    "user_rating": 9.0,
+    "rating_count": 174,
+    "playtime_hours": 59.1,
+    "price": 7.99,
+    "keywords": [
+      "soulslike",
+      "planning"
+    ],
+    "short_description": "A deliberate combat adventure with learnable enemy patterns and optional difficulty supports.",
+    "long_description": "A deliberate combat adventure with learnable enemy patterns and optional difficulty supports. Every character, setting, and example in this catalog is fictional.",
+    "key_features": [
+      "Flexible play options",
+      "Clearly labeled accessibility settings",
+      "Optional ways to explore the core loop"
+    ],
+    "cover_art_prompt": "Original fictional game illustration for Asterfall Chronicle, voxel art style. No text, logos, real people, or existing game characters."
+  },
+  {
+    "id": "g18",
+    "data_label": "synthetic fixture",
+    "synthetic": true,
+    "title": "Moonwell Cadence",
+    "studio": "Moonwell Studio",
+    "developers": [
+      "Moonwell Studio"
+    ],
+    "primary_type": "metroidvania",
+    "secondary_types": [],
+    "genres": [
+      "metroidvania"
+    ],
+    "platforms": [
+      "PC",
+      "Console",
+      "Handheld PC"
+    ],
+    "modes": [
+      "single-player"
+    ],
+    "player_count": "1",
+    "art_style": "pixel art",
+    "price_tier": "budget",
+    "age_rating": "E10+",
+    "release_year": 2021,
+    "release_date": "2021-06-15",
+    "languages": [
+      "English",
+      "Spanish"
+    ],
+    "accessibility_features": [
+      "subtitles",
+      "colorblind modes",
+      "hold/toggle options"
+    ],
+    "monetization": "premium",
+    "user_rating": 9.2,
+    "rating_count": 211,
+    "playtime_hours": 66.4,
+    "price": 9.99,
+    "keywords": [
+      "metroidvania",
+      "short sessions"
+    ],
+    "short_description": "A connected world where new abilities open routes back through earlier spaces.",
+    "long_description": "A connected world where new abilities open routes back through earlier spaces. Every character, setting, and example in this catalog is fictional.",
+    "key_features": [
+      "Flexible play options",
+      "Clearly labeled accessibility settings",
+      "Optional ways to explore the core loop"
+    ],
+    "cover_art_prompt": "Original fictional game illustration for Moonwell Cadence, pixel art style. No text, logos, real people, or existing game characters."
+  },
+  {
+    "id": "g19",
+    "data_label": "synthetic fixture",
+    "synthetic": true,
+    "title": "Thornvault",
+    "studio": "Thornvault Studio",
+    "developers": [
+      "Thornvault Studio"
+    ],
+    "primary_type": "first-person shooter",
+    "secondary_types": [],
+    "genres": [
+      "first-person shooter"
+    ],
+    "platforms": [
+      "PC",
+      "Console"
+    ],
+    "modes": [
+      "single-player",
+      "co-op",
+      "PvP"
+    ],
+    "player_count": "1–16",
+    "art_style": "hand-drawn",
+    "price_tier": "standard",
+    "age_rating": "T",
+    "release_year": 2022,
+    "release_date": "2022-06-15",
+    "languages": [
+      "English",
+      "German"
+    ],
+    "accessibility_features": [
+      "remappable controls",
+      "screen reader support",
+      "reduce motion"
+    ],
+    "monetization": "premium",
+    "user_rating": 9.3,
+    "rating_count": 248,
+    "playtime_hours": 73.7,
+    "price": 12.99,
+    "keywords": [
+      "first-person shooter",
+      "teamwork"
+    ],
+    "short_description": "A first-person action game with fictional training arenas and configurable controls.",
+    "long_description": "A first-person action game with fictional training arenas and configurable controls. Every character, setting, and example in this catalog is fictional.",
+    "key_features": [
+      "Flexible play options",
+      "Clearly labeled accessibility settings",
+      "Optional ways to explore the core loop"
+    ],
+    "cover_art_prompt": "Original fictional game illustration for Thornvault, hand-drawn style. No text, logos, real people, or existing game characters."
+  },
+  {
+    "id": "g20",
+    "data_label": "synthetic fixture",
+    "synthetic": true,
+    "title": "Cinder Atlas",
+    "studio": "Cinder Studio",
+    "developers": [
+      "Cinder Studio"
+    ],
+    "primary_type": "third-person shooter",
+    "secondary_types": [],
+    "genres": [
+      "third-person shooter"
+    ],
+    "platforms": [
+      "PC",
+      "Console",
+      "Handheld PC"
+    ],
+    "modes": [
+      "single-player",
+      "co-op",
+      "PvP"
+    ],
+    "player_count": "1–16",
+    "art_style": "low-poly 3D",
+    "price_tier": "standard",
+    "age_rating": "T",
+    "release_year": 2023,
+    "release_date": "2023-06-15",
+    "languages": [
+      "English",
+      "Japanese"
+    ],
+    "accessibility_features": [
+      "adjustable difficulty",
+      "hold/toggle options",
+      "audio cues"
+    ],
+    "monetization": "premium",
+    "user_rating": 9.5,
+    "rating_count": 285,
+    "playtime_hours": 11.0,
+    "price": 14.99,
+    "keywords": [
+      "third-person shooter",
+      "exploration"
+    ],
+    "short_description": "A third-person action game with cover choices and cooperative mission options.",
+    "long_description": "A third-person action game with cover choices and cooperative mission options. Every character, setting, and example in this catalog is fictional.",
+    "key_features": [
+      "Flexible play options",
+      "Clearly labeled accessibility settings",
+      "Optional ways to explore the core loop"
+    ],
+    "cover_art_prompt": "Original fictional game illustration for Cinder Atlas, low-poly 3D style. No text, logos, real people, or existing game characters."
+  },
+  {
+    "id": "g21",
+    "data_label": "synthetic fixture",
+    "synthetic": true,
+    "title": "Stoneglass Oath",
+    "studio": "Stoneglass Studio",
+    "developers": [
+      "Stoneglass Studio"
+    ],
+    "primary_type": "battle royale",
+    "secondary_types": [],
+    "genres": [
+      "battle royale"
+    ],
+    "platforms": [
+      "PC",
+      "Console"
+    ],
+    "modes": [
+      "PvP"
+    ],
+    "player_count": "2–16",
+    "art_style": "stylized 3D",
+    "price_tier": "free",
+    "age_rating": "T",
+    "release_year": 2024,
+    "release_date": "2024-06-15",
+    "languages": [
+      "English",
+      "Korean"
+    ],
+    "accessibility_features": [
+      "high contrast UI",
+      "reduce motion",
+      "captions"
+    ],
+    "monetization": "free-to-play",
+    "user_rating": 6.2,
+    "rating_count": 322,
+    "playtime_hours": 18.3,
+    "price": 0.0,
+    "keywords": [
+      "battle royale",
+      "planning"
+    ],
+    "short_description": "A fictional last-team-standing arena with practice options and clear match rules.",
+    "long_description": "A fictional last-team-standing arena with practice options and clear match rules. Every character, setting, and example in this catalog is fictional.",
+    "key_features": [
+      "Flexible play options",
+      "Clearly labeled accessibility settings",
+      "Optional ways to explore the core loop"
+    ],
+    "cover_art_prompt": "Original fictional game illustration for Stoneglass Oath, stylized 3D style. No text, logos, real people, or existing game characters."
+  },
+  {
+    "id": "g22",
+    "data_label": "synthetic fixture",
+    "synthetic": true,
+    "title": "The Quiet Anvil",
+    "studio": "The Studio",
+    "developers": [
+      "The Studio"
+    ],
+    "primary_type": "MOBA",
+    "secondary_types": [],
+    "genres": [
+      "MOBA"
+    ],
+    "platforms": [
+      "PC"
+    ],
+    "modes": [
+      "PvP"
+    ],
+    "player_count": "2–16",
+    "art_style": "cel-shaded",
+    "price_tier": "free",
+    "age_rating": "E10+",
+    "release_year": 2025,
+    "release_date": "2025-06-15",
+    "languages": [
+      "English",
+      "Portuguese"
+    ],
+    "accessibility_features": [
+      "assist mode",
+      "audio cues",
+      "colorblind modes"
+    ],
+    "monetization": "free-to-play",
+    "user_rating": 6.3,
+    "rating_count": 359,
+    "playtime_hours": 25.6,
+    "price": 0.0,
+    "keywords": [
+      "moba",
+      "short sessions"
+    ],
+    "short_description": "A team-lane strategy game with fictional heroes, role choices, and match objectives.",
+    "long_description": "A team-lane strategy game with fictional heroes, role choices, and match objectives. Every character, setting, and example in this catalog is fictional.",
+    "key_features": [
+      "Flexible play options",
+      "Clearly labeled accessibility settings",
+      "Optional ways to explore the core loop"
+    ],
+    "cover_art_prompt": "Original fictional game illustration for The Quiet Anvil, cel-shaded style. No text, logos, real people, or existing game characters."
+  },
+  {
+    "id": "g23",
+    "data_label": "synthetic fixture",
+    "synthetic": true,
+    "title": "Morrow Vale",
+    "studio": "Morrow Studio",
+    "developers": [
+      "Morrow Studio"
+    ],
+    "primary_type": "real-time strategy",
+    "secondary_types": [],
+    "genres": [
+      "real-time strategy"
+    ],
+    "platforms": [
+      "PC"
+    ],
+    "modes": [
+      "single-player",
+      "PvP"
+    ],
+    "player_count": "2–16",
+    "art_style": "realistic 3D",
+    "price_tier": "premium",
+    "age_rating": "E10+",
+    "release_year": 2026,
+    "release_date": "2026-06-15",
+    "languages": [
+      "Chinese (Simplified)",
+      "English"
+    ],
+    "accessibility_features": [
+      "text scaling",
+      "captions",
+      "screen reader support"
+    ],
+    "monetization": "premium",
+    "user_rating": 6.5,
+    "rating_count": 396,
+    "playtime_hours": 32.9,
+    "price": 24.99,
+    "keywords": [
+      "real-time strategy",
+      "teamwork"
+    ],
+    "short_description": "A real-time base and unit strategy game with pause and practice modes.",
+    "long_description": "A real-time base and unit strategy game with pause and practice modes. Every character, setting, and example in this catalog is fictional.",
+    "key_features": [
+      "Flexible play options",
+      "Clearly labeled accessibility settings",
+      "Optional ways to explore the core loop"
+    ],
+    "cover_art_prompt": "Original fictional game illustration for Morrow Vale, realistic 3D style. No text, logos, real people, or existing game characters."
+  },
+  {
+    "id": "g24",
+    "data_label": "synthetic fixture",
+    "synthetic": true,
+    "title": "Gloam Circuit",
+    "studio": "Gloam Studio",
+    "developers": [
+      "Gloam Studio"
+    ],
+    "primary_type": "4X",
+    "secondary_types": [],
+    "genres": [
+      "4X"
+    ],
+    "platforms": [
+      "PC"
+    ],
+    "modes": [
+      "single-player",
+      "PvP"
+    ],
+    "player_count": "2–16",
+    "art_style": "isometric illustration",
+    "price_tier": "free",
+    "age_rating": "E10+",
+    "release_year": 2021,
+    "release_date": "2021-06-15",
+    "languages": [
+      "English"
+    ],
+    "accessibility_features": [
+      "subtitles",
+      "colorblind modes",
+      "hold/toggle options"
+    ],
+    "monetization": "free-to-play",
+    "user_rating": 6.7,
+    "rating_count": 433,
+    "playtime_hours": 40.2,
+    "price": 0.0,
+    "keywords": [
+      "4x",
+      "exploration"
+    ],
+    "short_description": "A turn-based empire strategy game about exploration, expansion, diplomacy, and planning.",
+    "long_description": "A turn-based empire strategy game about exploration, expansion, diplomacy, and planning. Every character, setting, and example in this catalog is fictional.",
+    "key_features": [
+      "Flexible play options",
+      "Clearly labeled accessibility settings",
+      "Optional ways to explore the core loop"
+    ],
+    "cover_art_prompt": "Original fictional game illustration for Gloam Circuit, isometric illustration style. No text, logos, real people, or existing game characters."
+  },
+  {
+    "id": "g25",
+    "data_label": "synthetic fixture",
+    "synthetic": true,
+    "title": "Northstar Breach",
+    "studio": "Northstar Studio",
+    "developers": [
+      "Northstar Studio"
+    ],
+    "primary_type": "open-world sandbox",
+    "secondary_types": [],
+    "genres": [
+      "open-world sandbox"
+    ],
+    "platforms": [
+      "PC",
+      "Console"
+    ],
+    "modes": [
+      "single-player",
+      "co-op"
+    ],
+    "player_count": "1–4",
+    "art_style": "abstract geometric",
+    "price_tier": "budget",
+    "age_rating": "E10+",
+    "release_year": 2022,
+    "release_date": "2022-06-15",
+    "languages": [
+      "English",
+      "French"
+    ],
+    "accessibility_features": [
+      "remappable controls",
+      "screen reader support",
+      "reduce motion"
+    ],
+    "monetization": "premium",
+    "user_rating": 6.8,
+    "rating_count": 470,
+    "playtime_hours": 47.5,
+    "price": 7.99,
+    "keywords": [
+      "open-world sandbox",
+      "planning"
+    ],
+    "short_description": "An open-ended world for exploration, construction, and self-directed play.",
+    "long_description": "An open-ended world for exploration, construction, and self-directed play. Every character, setting, and example in this catalog is fictional.",
+    "key_features": [
+      "Flexible play options",
+      "Clearly labeled accessibility settings",
+      "Optional ways to explore the core loop"
+    ],
+    "cover_art_prompt": "Original fictional game illustration for Northstar Breach, abstract geometric style. No text, logos, real people, or existing game characters."
+  },
+  {
+    "id": "g26",
+    "data_label": "synthetic fixture",
+    "synthetic": true,
+    "title": "Signal Frontier",
+    "studio": "Signal Studio",
+    "developers": [
+      "Signal Studio"
+    ],
+    "primary_type": "fighting",
+    "secondary_types": [],
+    "genres": [
+      "fighting"
+    ],
+    "platforms": [
+      "PC",
+      "Console"
+    ],
+    "modes": [
+      "single-player",
+      "PvP"
+    ],
+    "player_count": "2–16",
+    "art_style": "voxel art",
+    "price_tier": "budget",
+    "age_rating": "T",
+    "release_year": 2023,
+    "release_date": "2023-06-15",
+    "languages": [
+      "English",
+      "Spanish"
+    ],
+    "accessibility_features": [
+      "adjustable difficulty",
+      "hold/toggle options",
+      "audio cues"
+    ],
+    "monetization": "premium",
+    "user_rating": 7.0,
+    "rating_count": 27,
+    "playtime_hours": 54.8,
+    "price": 9.99,
+    "keywords": [
+      "fighting",
+      "short sessions"
+    ],
+    "short_description": "A one-on-one combat game with practice tools, varied move sets, and fictional fighters.",
+    "long_description": "A one-on-one combat game with practice tools, varied move sets, and fictional fighters. Every character, setting, and example in this catalog is fictional.",
+    "key_features": [
+      "Flexible play options",
+      "Clearly labeled accessibility settings",
+      "Optional ways to explore the core loop"
+    ],
+    "cover_art_prompt": "Original fictional game illustration for Signal Frontier, voxel art style. No text, logos, real people, or existing game characters."
+  },
+  {
+    "id": "g27",
+    "data_label": "synthetic fixture",
+    "synthetic": true,
+    "title": "Sable Divide",
+    "studio": "Sable Studio",
+    "developers": [
+      "Sable Studio"
+    ],
+    "primary_type": "horror",
+    "secondary_types": [],
+    "genres": [
+      "horror"
+    ],
+    "platforms": [
+      "PC",
+      "Console"
+    ],
+    "modes": [
+      "single-player",
+      "co-op"
+    ],
+    "player_count": "1–4",
+    "art_style": "pixel art",
+    "price_tier": "standard",
+    "age_rating": "T",
+    "release_year": 2024,
+    "release_date": "2024-06-15",
+    "languages": [
+      "English",
+      "German"
+    ],
+    "accessibility_features": [
+      "high contrast UI",
+      "reduce motion",
+      "captions"
+    ],
+    "monetization": "premium",
+    "user_rating": 7.2,
+    "rating_count": 64,
+    "playtime_hours": 62.1,
+    "price": 12.99,
+    "keywords": [
+      "horror",
+      "teamwork"
+    ],
+    "short_description": "An atmospheric horror story with adjustable intensity and clear content settings.",
+    "long_description": "An atmospheric horror story with adjustable intensity and clear content settings. Every character, setting, and example in this catalog is fictional.",
+    "key_features": [
+      "Flexible play options",
+      "Clearly labeled accessibility settings",
+      "Optional ways to explore the core loop"
+    ],
+    "cover_art_prompt": "Original fictional game illustration for Sable Divide, pixel art style. No text, logos, real people, or existing game characters."
+  },
+  {
+    "id": "g28",
+    "data_label": "synthetic fixture",
+    "synthetic": true,
+    "title": "Echoes of Meridian",
+    "studio": "Echoes Studio",
+    "developers": [
+      "Echoes Studio"
+    ],
+    "primary_type": "visual novel",
+    "secondary_types": [],
+    "genres": [
+      "visual novel"
+    ],
+    "platforms": [
+      "PC",
+      "Mobile"
+    ],
+    "modes": [
+      "single-player"
+    ],
+    "player_count": "1",
+    "art_style": "hand-drawn",
+    "price_tier": "standard",
+    "age_rating": "E10+",
+    "release_year": 2025,
+    "release_date": "2025-06-15",
+    "languages": [
+      "English",
+      "Japanese"
+    ],
+    "accessibility_features": [
+      "assist mode",
+      "audio cues",
+      "colorblind modes"
+    ],
+    "monetization": "premium",
+    "user_rating": 7.4,
+    "rating_count": 101,
+    "playtime_hours": 69.4,
+    "price": 14.99,
+    "keywords": [
+      "visual novel",
+      "exploration"
+    ],
+    "short_description": "A branching visual novel about fictional characters, dialogue, and player choices.",
+    "long_description": "A branching visual novel about fictional characters, dialogue, and player choices. Every character, setting, and example in this catalog is fictional.",
+    "key_features": [
+      "Flexible play options",
+      "Clearly labeled accessibility settings",
+      "Optional ways to explore the core loop"
+    ],
+    "cover_art_prompt": "Original fictional game illustration for Echoes of Meridian, hand-drawn style. No text, logos, real people, or existing game characters."
+  },
+  {
+    "id": "g29",
+    "data_label": "synthetic fixture",
+    "synthetic": true,
+    "title": "Crownfall Arena",
+    "studio": "Crownfall Studio",
+    "developers": [
+      "Crownfall Studio"
+    ],
+    "primary_type": "party/co-op",
+    "secondary_types": [],
+    "genres": [
+      "party/co-op"
+    ],
+    "platforms": [
+      "PC",
+      "Console",
+      "Mobile"
+    ],
+    "modes": [
+      "co-op",
+      "PvP"
+    ],
+    "player_count": "1–16",
+    "art_style": "low-poly 3D",
+    "price_tier": "standard",
+    "age_rating": "E",
+    "release_year": 2026,
+    "release_date": "2026-06-15",
+    "languages": [
+      "English",
+      "Korean"
+    ],
+    "accessibility_features": [
+      "text scaling",
+      "captions",
+      "screen reader support"
+    ],
+    "monetization": "premium",
+    "user_rating": 7.5,
+    "rating_count": 138,
+    "playtime_hours": 6.7,
+    "price": 17.99,
+    "keywords": [
+      "party/co-op",
+      "planning"
+    ],
+    "short_description": "A group game with short rounds, flexible roles, and optional cooperative play.",
+    "long_description": "A group game with short rounds, flexible roles, and optional cooperative play. Every character, setting, and example in this catalog is fictional.",
+    "key_features": [
+      "Flexible play options",
+      "Clearly labeled accessibility settings",
+      "Optional ways to explore the core loop"
+    ],
+    "cover_art_prompt": "Original fictional game illustration for Crownfall Arena, low-poly 3D style. No text, logos, real people, or existing game characters."
+  },
+  {
+    "id": "g30",
+    "data_label": "synthetic fixture",
+    "synthetic": true,
+    "title": "Cloudbreak Rivals",
+    "studio": "Cloudbreak Studio",
+    "developers": [
+      "Cloudbreak Studio"
+    ],
+    "primary_type": "MMO",
+    "secondary_types": [],
+    "genres": [
+      "MMO"
+    ],
+    "platforms": [
+      "PC",
+      "Console"
+    ],
+    "modes": [
+      "MMO",
+      "co-op",
+      "PvP"
+    ],
+    "player_count": "Massive",
+    "art_style": "stylized 3D",
+    "price_tier": "budget",
+    "age_rating": "E10+",
+    "release_year": 2021,
+    "release_date": "2021-06-15",
+    "languages": [
+      "English",
+      "Portuguese"
+    ],
+    "accessibility_features": [
+      "subtitles",
+      "colorblind modes",
+      "hold/toggle options"
+    ],
+    "monetization": "subscription",
+    "user_rating": 7.7,
+    "rating_count": 175,
+    "playtime_hours": 14.0,
+    "price": 9.99,
+    "keywords": [
+      "mmo",
+      "short sessions"
+    ],
+    "short_description": "A persistent fictional online world with group activities and optional competitive modes.",
+    "long_description": "A persistent fictional online world with group activities and optional competitive modes. Every character, setting, and example in this catalog is fictional.",
+    "key_features": [
+      "Flexible play options",
+      "Clearly labeled accessibility settings",
+      "Optional ways to explore the core loop"
+    ],
+    "cover_art_prompt": "Original fictional game illustration for Cloudbreak Rivals, stylized 3D style. No text, logos, real people, or existing game characters."
+  },
+  {
+    "id": "g31",
+    "data_label": "synthetic fixture",
+    "synthetic": true,
+    "title": "Harbor of Banners",
+    "studio": "Harbor Studio",
+    "developers": [
+      "Harbor Studio"
+    ],
+    "primary_type": "VR",
+    "secondary_types": [],
+    "genres": [
+      "VR"
+    ],
+    "platforms": [
+      "VR headset",
+      "PC"
+    ],
+    "modes": [
+      "single-player",
+      "co-op"
+    ],
+    "player_count": "1–4",
+    "art_style": "cel-shaded",
+    "price_tier": "free",
+    "age_rating": "E10+",
+    "release_year": 2022,
+    "release_date": "2022-06-15",
+    "languages": [
+      "Chinese (Simplified)",
+      "English"
+    ],
+    "accessibility_features": [
+      "remappable controls",
+      "screen reader support",
+      "reduce motion"
+    ],
+    "monetization": "free-to-play",
+    "user_rating": 7.9,
+    "rating_count": 212,
+    "playtime_hours": 21.3,
+    "price": 0.0,
+    "keywords": [
+      "vr",
+      "teamwork"
+    ],
+    "short_description": "A virtual-reality experience with comfort settings and seated-play options.",
+    "long_description": "A virtual-reality experience with comfort settings and seated-play options. Every character, setting, and example in this catalog is fictional.",
+    "key_features": [
+      "Flexible play options",
+      "Clearly labeled accessibility settings",
+      "Optional ways to explore the core loop"
+    ],
+    "cover_art_prompt": "Original fictional game illustration for Harbor of Banners, cel-shaded style. No text, logos, real people, or existing game characters."
+  },
+  {
+    "id": "g32",
+    "data_label": "synthetic fixture",
+    "synthetic": true,
+    "title": "Verdant Nexus",
+    "studio": "Verdant Studio",
+    "developers": [
+      "Verdant Studio"
+    ],
+    "primary_type": "narrative exploration",
+    "secondary_types": [],
+    "genres": [
+      "narrative exploration"
+    ],
+    "platforms": [
+      "PC",
+      "Console",
+      "Handheld PC"
+    ],
+    "modes": [
+      "single-player"
+    ],
+    "player_count": "1",
+    "art_style": "realistic 3D",
+    "price_tier": "budget",
+    "age_rating": "E10+",
+    "release_year": 2023,
+    "release_date": "2023-06-15",
+    "languages": [
+      "English"
+    ],
+    "accessibility_features": [
+      "adjustable difficulty",
+      "hold/toggle options",
+      "audio cues"
+    ],
+    "monetization": "premium",
+    "user_rating": 8.0,
+    "rating_count": 249,
+    "playtime_hours": 28.6,
+    "price": 0.0,
+    "keywords": [
+      "narrative exploration",
+      "exploration"
+    ],
+    "short_description": "A quiet exploration story told through places, objects, and optional discoveries.",
+    "long_description": "A quiet exploration story told through places, objects, and optional discoveries. Every character, setting, and example in this catalog is fictional.",
+    "key_features": [
+      "Flexible play options",
+      "Clearly labeled accessibility settings",
+      "Optional ways to explore the core loop"
+    ],
+    "cover_art_prompt": "Original fictional game illustration for Verdant Nexus, realistic 3D style. No text, logos, real people, or existing game characters."
+  },
+  {
+    "id": "g33",
+    "data_label": "synthetic fixture",
+    "synthetic": true,
+    "title": "Clockwork Reach",
+    "studio": "Clockwork Studio",
+    "developers": [
+      "Clockwork Studio"
+    ],
+    "primary_type": "action",
+    "secondary_types": [
+      "farming/life sim"
+    ],
+    "genres": [
+      "action",
+      "farming/life sim"
+    ],
+    "platforms": [
+      "PC",
+      "Console"
+    ],
+    "modes": [
+      "single-player",
+      "co-op",
+      "PvP"
+    ],
+    "player_count": "1–16",
+    "art_style": "isometric illustration",
+    "price_tier": "budget",
+    "age_rating": "E10+",
+    "release_year": 2024,
+    "release_date": "2024-06-15",
+    "languages": [
+      "English",
+      "French"
+    ],
+    "accessibility_features": [
+      "high contrast UI",
+      "reduce motion",
+      "captions"
+    ],
+    "monetization": "premium",
+    "user_rating": 8.2,
+    "rating_count": 286,
+    "playtime_hours": 35.9,
+    "price": 7.99,
+    "keywords": [
+      "action",
+      "planning"
+    ],
+    "short_description": "A compact action adventure built around readable encounters and distinct movement choices.",
+    "long_description": "A compact action adventure built around readable encounters and distinct movement choices. Every character, setting, and example in this catalog is fictional.",
+    "key_features": [
+      "Flexible play options",
+      "Clearly labeled accessibility settings",
+      "Optional ways to explore the core loop"
+    ],
+    "cover_art_prompt": "Original fictional game illustration for Clockwork Reach, isometric illustration style. No text, logos, real people, or existing game characters."
+  },
+  {
+    "id": "g34",
+    "data_label": "synthetic fixture",
+    "synthetic": true,
+    "title": "Ember Assembly",
+    "studio": "Ember Studio",
+    "developers": [
+      "Ember Studio"
+    ],
+    "primary_type": "adventure",
+    "secondary_types": [
+      "racing"
+    ],
+    "genres": [
+      "adventure",
+      "racing"
+    ],
+    "platforms": [
+      "PC",
+      "Console",
+      "Handheld PC"
+    ],
+    "modes": [
+      "single-player",
+      "co-op"
+    ],
+    "player_count": "1–4",
+    "art_style": "abstract geometric",
+    "price_tier": "budget",
+    "age_rating": "E10+",
+    "release_year": 2025,
+    "release_date": "2025-06-15",
+    "languages": [
+      "English",
+      "Spanish"
+    ],
+    "accessibility_features": [
+      "assist mode",
+      "audio cues",
+      "colorblind modes"
+    ],
+    "monetization": "premium",
+    "user_rating": 8.4,
+    "rating_count": 323,
+    "playtime_hours": 43.2,
+    "price": 9.99,
+    "keywords": [
+      "adventure",
+      "short sessions"
+    ],
+    "short_description": "A story-led journey through a fictional place with optional routes and character moments.",
+    "long_description": "A story-led journey through a fictional place with optional routes and character moments. Every character, setting, and example in this catalog is fictional.",
+    "key_features": [
+      "Flexible play options",
+      "Clearly labeled accessibility settings",
+      "Optional ways to explore the core loop"
+    ],
+    "cover_art_prompt": "Original fictional game illustration for Ember Assembly, abstract geometric style. No text, logos, real people, or existing game characters."
+  },
+  {
+    "id": "g35",
+    "data_label": "synthetic fixture",
+    "synthetic": true,
+    "title": "The Long Meridian",
+    "studio": "The Studio",
+    "developers": [
+      "The Studio"
+    ],
+    "primary_type": "RPG",
+    "secondary_types": [
+      "rhythm"
+    ],
+    "genres": [
+      "RPG",
+      "rhythm"
+    ],
+    "platforms": [
+      "PC",
+      "Console",
+      "Handheld PC"
+    ],
+    "modes": [
+      "single-player",
+      "co-op"
+    ],
+    "player_count": "1–4",
+    "art_style": "voxel art",
+    "price_tier": "standard",
+    "age_rating": "E10+",
+    "release_year": 2026,
+    "release_date": "2026-06-15",
+    "languages": [
+      "English",
+      "German"
+    ],
+    "accessibility_features": [
+      "text scaling",
+      "captions",
+      "screen reader support"
+    ],
+    "monetization": "premium",
+    "user_rating": 8.6,
+    "rating_count": 360,
+    "playtime_hours": 50.5,
+    "price": 12.99,
+    "keywords": [
+      "rpg",
+      "teamwork"
+    ],
+    "short_description": "A role-playing journey shaped by character builds, quests, and player choices.",
+    "long_description": "A role-playing journey shaped by character builds, quests, and player choices. Every character, setting, and example in this catalog is fictional.",
+    "key_features": [
+      "Flexible play options",
+      "Clearly labeled accessibility settings",
+      "Optional ways to explore the core loop"
+    ],
+    "cover_art_prompt": "Original fictional game illustration for The Long Meridian, voxel art style. No text, logos, real people, or existing game characters."
+  },
+  {
+    "id": "g36",
+    "data_label": "synthetic fixture",
+    "synthetic": true,
+    "title": "Sundial Empires",
+    "studio": "Sundial Studio",
+    "developers": [
+      "Sundial Studio"
+    ],
+    "primary_type": "JRPG",
+    "secondary_types": [
+      "survival-crafting"
+    ],
+    "genres": [
+      "JRPG",
+      "survival-crafting"
+    ],
+    "platforms": [
+      "PC",
+      "Console",
+      "Handheld PC"
+    ],
+    "modes": [
+      "single-player"
+    ],
+    "player_count": "1",
+    "art_style": "pixel art",
+    "price_tier": "standard",
+    "age_rating": "E10+",
+    "release_year": 2021,
+    "release_date": "2021-06-15",
+    "languages": [
+      "English",
+      "Japanese"
+    ],
+    "accessibility_features": [
+      "subtitles",
+      "colorblind modes",
+      "hold/toggle options"
+    ],
+    "monetization": "premium",
+    "user_rating": 8.7,
+    "rating_count": 397,
+    "playtime_hours": 57.8,
+    "price": 14.99,
+    "keywords": [
+      "jrpg",
+      "exploration"
+    ],
+    "short_description": "A turn-based character adventure with party bonds and a fully fictional setting.",
+    "long_description": "A turn-based character adventure with party bonds and a fully fictional setting. Every character, setting, and example in this catalog is fictional.",
+    "key_features": [
+      "Flexible play options",
+      "Clearly labeled accessibility settings",
+      "Optional ways to explore the core loop"
+    ],
+    "cover_art_prompt": "Original fictional game illustration for Sundial Empires, pixel art style. No text, logos, real people, or existing game characters."
+  },
+  {
+    "id": "g37",
+    "data_label": "synthetic fixture",
+    "synthetic": true,
+    "title": "Wildglass County",
+    "studio": "Wildglass Studio",
+    "developers": [
+      "Wildglass Studio"
+    ],
+    "primary_type": "roguelike",
+    "secondary_types": [
+      "deckbuilder"
+    ],
+    "genres": [
+      "roguelike",
+      "deckbuilder"
+    ],
+    "platforms": [
+      "PC",
+      "Handheld PC"
+    ],
+    "modes": [
+      "single-player",
+      "co-op"
+    ],
+    "player_count": "1–4",
+    "art_style": "hand-drawn",
+    "price_tier": "standard",
+    "age_rating": "E10+",
+    "release_year": 2022,
+    "release_date": "2022-06-15",
+    "languages": [
+      "English",
+      "Korean"
+    ],
+    "accessibility_features": [
+      "remappable controls",
+      "screen reader support",
+      "reduce motion"
+    ],
+    "monetization": "premium",
+    "user_rating": 8.9,
+    "rating_count": 434,
+    "playtime_hours": 65.1,
+    "price": 17.99,
+    "keywords": [
+      "roguelike",
+      "planning"
+    ],
+    "short_description": "A run-based challenge with changing rooms, restartable attempts, and unlockable options.",
+    "long_description": "A run-based challenge with changing rooms, restartable attempts, and unlockable options. Every character, setting, and example in this catalog is fictional.",
+    "key_features": [
+      "Flexible play options",
+      "Clearly labeled accessibility settings",
+      "Optional ways to explore the core loop"
+    ],
+    "cover_art_prompt": "Original fictional game illustration for Wildglass County, hand-drawn style. No text, logos, real people, or existing game characters."
+  },
+  {
+    "id": "g38",
+    "data_label": "synthetic fixture",
+    "synthetic": true,
+    "title": "Far Orchard",
+    "studio": "Far Studio",
+    "developers": [
+      "Far Studio"
+    ],
+    "primary_type": "soulslike",
+    "secondary_types": [
+      "puzzle"
+    ],
+    "genres": [
+      "soulslike",
+      "puzzle"
+    ],
+    "platforms": [
+      "PC",
+      "Console"
+    ],
+    "modes": [
+      "single-player",
+      "PvP"
+    ],
+    "player_count": "2–16",
+    "art_style": "low-poly 3D",
+    "price_tier": "standard",
+    "age_rating": "M",
+    "release_year": 2023,
+    "release_date": "2023-06-15",
+    "languages": [
+      "English",
+      "Portuguese"
+    ],
+    "accessibility_features": [
+      "adjustable difficulty",
+      "hold/toggle options",
+      "audio cues"
+    ],
+    "monetization": "premium",
+    "user_rating": 9.1,
+    "rating_count": 471,
+    "playtime_hours": 72.4,
+    "price": 19.99,
+    "keywords": [
+      "soulslike",
+      "short sessions"
+    ],
+    "short_description": "A deliberate combat adventure with learnable enemy patterns and optional difficulty supports.",
+    "long_description": "A deliberate combat adventure with learnable enemy patterns and optional difficulty supports. Every character, setting, and example in this catalog is fictional.",
+    "key_features": [
+      "Flexible play options",
+      "Clearly labeled accessibility settings",
+      "Optional ways to explore the core loop"
+    ],
+    "cover_art_prompt": "Original fictional game illustration for Far Orchard, low-poly 3D style. No text, logos, real people, or existing game characters."
+  },
+  {
+    "id": "g39",
+    "data_label": "synthetic fixture",
+    "synthetic": true,
+    "title": "Violet Measure",
+    "studio": "Violet Studio",
+    "developers": [
+      "Violet Studio"
+    ],
+    "primary_type": "metroidvania",
+    "secondary_types": [
+      "sports"
+    ],
+    "genres": [
+      "metroidvania",
+      "sports"
+    ],
+    "platforms": [
+      "PC",
+      "Console",
+      "Handheld PC"
+    ],
+    "modes": [
+      "single-player"
+    ],
+    "player_count": "1",
+    "art_style": "stylized 3D",
+    "price_tier": "premium",
+    "age_rating": "E10+",
+    "release_year": 2024,
+    "release_date": "2024-06-15",
+    "languages": [
+      "Chinese (Simplified)",
+      "English"
+    ],
+    "accessibility_features": [
+      "high contrast UI",
+      "reduce motion",
+      "captions"
+    ],
+    "monetization": "premium",
+    "user_rating": 9.2,
+    "rating_count": 28,
+    "playtime_hours": 9.7,
+    "price": 24.99,
+    "keywords": [
+      "metroidvania",
+      "teamwork"
+    ],
+    "short_description": "A connected world where new abilities open routes back through earlier spaces.",
+    "long_description": "A connected world where new abilities open routes back through earlier spaces. Every character, setting, and example in this catalog is fictional.",
+    "key_features": [
+      "Flexible play options",
+      "Clearly labeled accessibility settings",
+      "Optional ways to explore the core loop"
+    ],
+    "cover_art_prompt": "Original fictional game illustration for Violet Measure, stylized 3D style. No text, logos, real people, or existing game characters."
+  },
+  {
+    "id": "g40",
+    "data_label": "synthetic fixture",
+    "synthetic": true,
+    "title": "Brightline Bout",
+    "studio": "Brightline Studio",
+    "developers": [
+      "Brightline Studio"
+    ],
+    "primary_type": "platformer",
+    "secondary_types": [
+      "idle/incremental"
+    ],
+    "genres": [
+      "platformer",
+      "idle/incremental"
+    ],
+    "platforms": [
+      "PC",
+      "Console",
+      "Handheld PC"
+    ],
+    "modes": [
+      "single-player",
+      "co-op"
+    ],
+    "player_count": "1–4",
+    "art_style": "cel-shaded",
+    "price_tier": "budget",
+    "age_rating": "E10+",
+    "release_year": 2025,
+    "release_date": "2025-06-15",
+    "languages": [
+      "English"
+    ],
+    "accessibility_features": [
+      "assist mode",
+      "audio cues",
+      "colorblind modes"
+    ],
+    "monetization": "premium",
+    "user_rating": 9.4,
+    "rating_count": 65,
+    "playtime_hours": 17.0,
+    "price": 0.0,
+    "keywords": [
+      "platformer",
+      "exploration"
+    ],
+    "short_description": "A traversal game built around timing, readable jumps, and optional challenge paths.",
+    "long_description": "A traversal game built around timing, readable jumps, and optional challenge paths. Every character, setting, and example in this catalog is fictional.",
+    "key_features": [
+      "Flexible play options",
+      "Clearly labeled accessibility settings",
+      "Optional ways to explore the core loop"
+    ],
+    "cover_art_prompt": "Original fictional game illustration for Brightline Bout, cel-shaded style. No text, logos, real people, or existing game characters."
+  },
+  {
+    "id": "g41",
+    "data_label": "synthetic fixture",
+    "synthetic": true,
+    "title": "Moss & Meteor",
+    "studio": "Moss Studio",
+    "developers": [
+      "Moss Studio"
+    ],
+    "primary_type": "first-person shooter",
+    "secondary_types": [
+      "open-world sandbox"
+    ],
+    "genres": [
+      "first-person shooter",
+      "open-world sandbox"
+    ],
+    "platforms": [
+      "PC",
+      "Console"
+    ],
+    "modes": [
+      "single-player",
+      "co-op",
+      "PvP"
+    ],
+    "player_count": "1–16",
+    "art_style": "realistic 3D",
+    "price_tier": "budget",
+    "age_rating": "T",
+    "release_year": 2026,
+    "release_date": "2026-06-15",
+    "languages": [
+      "English",
+      "French"
+    ],
+    "accessibility_features": [
+      "text scaling",
+      "captions",
+      "screen reader support"
+    ],
+    "monetization": "premium",
+    "user_rating": 9.6,
+    "rating_count": 102,
+    "playtime_hours": 24.3,
+    "price": 7.99,
+    "keywords": [
+      "first-person shooter",
+      "planning"
+    ],
+    "short_description": "A first-person action game with fictional training arenas and configurable controls.",
+    "long_description": "A first-person action game with fictional training arenas and configurable controls. Every character, setting, and example in this catalog is fictional.",
+    "key_features": [
+      "Flexible play options",
+      "Clearly labeled accessibility settings",
+      "Optional ways to explore the core loop"
+    ],
+    "cover_art_prompt": "Original fictional game illustration for Moss & Meteor, realistic 3D style. No text, logos, real people, or existing game characters."
+  },
+  {
+    "id": "g42",
+    "data_label": "synthetic fixture",
+    "synthetic": true,
+    "title": "Lantern Crew",
+    "studio": "Lantern Studio",
+    "developers": [
+      "Lantern Studio"
+    ],
+    "primary_type": "third-person shooter",
+    "secondary_types": [
+      "fighting"
+    ],
+    "genres": [
+      "third-person shooter",
+      "fighting"
+    ],
+    "platforms": [
+      "PC",
+      "Console"
+    ],
+    "modes": [
+      "single-player",
+      "co-op",
+      "PvP"
+    ],
+    "player_count": "1–16",
+    "art_style": "isometric illustration",
+    "price_tier": "budget",
+    "age_rating": "T",
+    "release_year": 2021,
+    "release_date": "2021-06-15",
+    "languages": [
+      "English",
+      "Spanish"
+    ],
+    "accessibility_features": [
+      "subtitles",
+      "colorblind modes",
+      "hold/toggle options"
+    ],
+    "monetization": "premium",
+    "user_rating": 6.2,
+    "rating_count": 139,
+    "playtime_hours": 31.6,
+    "price": 9.99,
+    "keywords": [
+      "third-person shooter",
+      "short sessions"
+    ],
+    "short_description": "A third-person action game with cover choices and cooperative mission options.",
+    "long_description": "A third-person action game with cover choices and cooperative mission options. Every character, setting, and example in this catalog is fictional.",
+    "key_features": [
+      "Flexible play options",
+      "Clearly labeled accessibility settings",
+      "Optional ways to explore the core loop"
+    ],
+    "cover_art_prompt": "Original fictional game illustration for Lantern Crew, isometric illustration style. No text, logos, real people, or existing game characters."
+  },
+  {
+    "id": "g43",
+    "data_label": "synthetic fixture",
+    "synthetic": true,
+    "title": "Starward Commons",
+    "studio": "Starward Studio",
+    "developers": [
+      "Starward Studio"
+    ],
+    "primary_type": "battle royale",
+    "secondary_types": [
+      "horror"
+    ],
+    "genres": [
+      "battle royale",
+      "horror"
+    ],
+    "platforms": [
+      "PC",
+      "Console"
+    ],
+    "modes": [
+      "PvP"
+    ],
+    "player_count": "2–16",
+    "art_style": "abstract geometric",
+    "price_tier": "free",
+    "age_rating": "T",
+    "release_year": 2022,
+    "release_date": "2022-06-15",
+    "languages": [
+      "English",
+      "German"
+    ],
+    "accessibility_features": [
+      "remappable controls",
+      "screen reader support",
+      "reduce motion"
+    ],
+    "monetization": "free-to-play",
+    "user_rating": 6.4,
+    "rating_count": 176,
+    "playtime_hours": 38.9,
+    "price": 0.0,
+    "keywords": [
+      "battle royale",
+      "teamwork"
+    ],
+    "short_description": "A fictional last-team-standing arena with practice options and clear match rules.",
+    "long_description": "A fictional last-team-standing arena with practice options and clear match rules. Every character, setting, and example in this catalog is fictional.",
+    "key_features": [
+      "Flexible play options",
+      "Clearly labeled accessibility settings",
+      "Optional ways to explore the core loop"
+    ],
+    "cover_art_prompt": "Original fictional game illustration for Starward Commons, abstract geometric style. No text, logos, real people, or existing game characters."
+  },
+  {
+    "id": "g44",
+    "data_label": "synthetic fixture",
+    "synthetic": true,
+    "title": "The Open Orbit",
+    "studio": "The Studio",
+    "developers": [
+      "The Studio"
+    ],
+    "primary_type": "MOBA",
+    "secondary_types": [
+      "visual novel"
+    ],
+    "genres": [
+      "MOBA",
+      "visual novel"
+    ],
+    "platforms": [
+      "PC"
+    ],
+    "modes": [
+      "PvP"
+    ],
+    "player_count": "2–16",
+    "art_style": "voxel art",
+    "price_tier": "free",
+    "age_rating": "E10+",
+    "release_year": 2023,
+    "release_date": "2023-06-15",
+    "languages": [
+      "English",
+      "Japanese"
+    ],
+    "accessibility_features": [
+      "adjustable difficulty",
+      "hold/toggle options",
+      "audio cues"
+    ],
+    "monetization": "free-to-play",
+    "user_rating": 6.6,
+    "rating_count": 213,
+    "playtime_hours": 46.2,
+    "price": 0.0,
+    "keywords": [
+      "moba",
+      "exploration"
+    ],
+    "short_description": "A team-lane strategy game with fictional heroes, role choices, and match objectives.",
+    "long_description": "A team-lane strategy game with fictional heroes, role choices, and match objectives. Every character, setting, and example in this catalog is fictional.",
+    "key_features": [
+      "Flexible play options",
+      "Clearly labeled accessibility settings",
+      "Optional ways to explore the core loop"
+    ],
+    "cover_art_prompt": "Original fictional game illustration for The Open Orbit, voxel art style. No text, logos, real people, or existing game characters."
+  },
+  {
+    "id": "g45",
+    "data_label": "synthetic fixture",
+    "synthetic": true,
+    "title": "Parallax Room",
+    "studio": "Parallax Studio",
+    "developers": [
+      "Parallax Studio"
+    ],
+    "primary_type": "real-time strategy",
+    "secondary_types": [
+      "party/co-op"
+    ],
+    "genres": [
+      "real-time strategy",
+      "party/co-op"
+    ],
+    "platforms": [
+      "PC"
+    ],
+    "modes": [
+      "single-player",
+      "PvP"
+    ],
+    "player_count": "2–16",
+    "art_style": "pixel art",
+    "price_tier": "standard",
+    "age_rating": "E10+",
+    "release_year": 2024,
+    "release_date": "2024-06-15",
+    "languages": [
+      "English",
+      "Korean"
+    ],
+    "accessibility_features": [
+      "high contrast UI",
+      "reduce motion",
+      "captions"
+    ],
+    "monetization": "premium",
+    "user_rating": 6.8,
+    "rating_count": 250,
+    "playtime_hours": 53.5,
+    "price": 17.99,
+    "keywords": [
+      "real-time strategy",
+      "planning"
+    ],
+    "short_description": "A real-time base and unit strategy game with pause and practice modes.",
+    "long_description": "A real-time base and unit strategy game with pause and practice modes. Every character, setting, and example in this catalog is fictional.",
+    "key_features": [
+      "Flexible play options",
+      "Clearly labeled accessibility settings",
+      "Optional ways to explore the core loop"
+    ],
+    "cover_art_prompt": "Original fictional game illustration for Parallax Room, pixel art style. No text, logos, real people, or existing game characters."
+  },
+  {
+    "id": "g46",
+    "data_label": "synthetic fixture",
+    "synthetic": true,
+    "title": "Soft Focus Lab",
+    "studio": "Soft Studio",
+    "developers": [
+      "Soft Studio"
+    ],
+    "primary_type": "4X",
+    "secondary_types": [
+      "MMO"
+    ],
+    "genres": [
+      "4X",
+      "MMO"
+    ],
+    "platforms": [
+      "PC"
+    ],
+    "modes": [
+      "single-player",
+      "PvP"
+    ],
+    "player_count": "2–16",
+    "art_style": "hand-drawn",
+    "price_tier": "budget",
+    "age_rating": "E10+",
+    "release_year": 2025,
+    "release_date": "2025-06-15",
+    "languages": [
+      "English",
+      "Portuguese"
+    ],
+    "accessibility_features": [
+      "assist mode",
+      "audio cues",
+      "colorblind modes"
+    ],
+    "monetization": "subscription",
+    "user_rating": 6.9,
+    "rating_count": 287,
+    "playtime_hours": 60.8,
+    "price": 9.99,
+    "keywords": [
+      "4x",
+      "short sessions"
+    ],
+    "short_description": "A turn-based empire strategy game about exploration, expansion, diplomacy, and planning.",
+    "long_description": "A turn-based empire strategy game about exploration, expansion, diplomacy, and planning. Every character, setting, and example in this catalog is fictional.",
+    "key_features": [
+      "Flexible play options",
+      "Clearly labeled accessibility settings",
+      "Optional ways to explore the core loop"
+    ],
+    "cover_art_prompt": "Original fictional game illustration for Soft Focus Lab, hand-drawn style. No text, logos, real people, or existing game characters."
+  },
+  {
+    "id": "g47",
+    "data_label": "synthetic fixture",
+    "synthetic": true,
+    "title": "Blue Hour Atlas",
+    "studio": "Blue Studio",
+    "developers": [
+      "Blue Studio"
+    ],
+    "primary_type": "turn-based tactics",
+    "secondary_types": [
+      "VR"
+    ],
+    "genres": [
+      "turn-based tactics",
+      "VR"
+    ],
+    "platforms": [
+      "PC",
+      "Console"
+    ],
+    "modes": [
+      "single-player",
+      "PvP"
+    ],
+    "player_count": "2–16",
+    "art_style": "low-poly 3D",
+    "price_tier": "premium",
+    "age_rating": "E10+",
+    "release_year": 2026,
+    "release_date": "2026-06-15",
+    "languages": [
+      "Chinese (Simplified)",
+      "English"
+    ],
+    "accessibility_features": [
+      "text scaling",
+      "captions",
+      "screen reader support"
+    ],
+    "monetization": "premium",
+    "user_rating": 7.1,
+    "rating_count": 324,
+    "playtime_hours": 68.1,
+    "price": 24.99,
+    "keywords": [
+      "turn-based tactics",
+      "teamwork"
+    ],
+    "short_description": "A tactical strategy game where positioning and terrain shape each turn.",
+    "long_description": "A tactical strategy game where positioning and terrain shape each turn. Every character, setting, and example in this catalog is fictional.",
+    "key_features": [
+      "Flexible play options",
+      "Clearly labeled accessibility settings",
+      "Optional ways to explore the core loop"
+    ],
+    "cover_art_prompt": "Original fictional game illustration for Blue Hour Atlas, low-poly 3D style. No text, logos, real people, or existing game characters."
+  },
+  {
+    "id": "g48",
+    "data_label": "synthetic fixture",
+    "synthetic": true,
+    "title": "A Map of Small Suns",
+    "studio": "A Studio",
+    "developers": [
+      "A Studio"
+    ],
+    "primary_type": "city builder",
+    "secondary_types": [
+      "narrative exploration"
+    ],
+    "genres": [
+      "city builder",
+      "narrative exploration"
+    ],
+    "platforms": [
+      "PC",
+      "Mobile"
+    ],
+    "modes": [
+      "single-player"
+    ],
+    "player_count": "1",
+    "art_style": "stylized 3D",
+    "price_tier": "budget",
+    "age_rating": "E10+",
+    "release_year": 2021,
+    "release_date": "2021-06-15",
+    "languages": [
+      "English"
+    ],
+    "accessibility_features": [
+      "subtitles",
+      "colorblind modes",
+      "hold/toggle options"
+    ],
+    "monetization": "premium",
+    "user_rating": 7.3,
+    "rating_count": 361,
+    "playtime_hours": 5.4,
+    "price": 0.0,
+    "keywords": [
+      "city builder",
+      "exploration"
+    ],
+    "short_description": "A city planning game about services, neighborhoods, and balancing shared resources.",
+    "long_description": "A city planning game about services, neighborhoods, and balancing shared resources. Every character, setting, and example in this catalog is fictional.",
+    "key_features": [
+      "Flexible play options",
+      "Clearly labeled accessibility settings",
+      "Optional ways to explore the core loop"
+    ],
+    "cover_art_prompt": "Original fictional game illustration for A Map of Small Suns, stylized 3D style. No text, logos, real people, or existing game characters."
   }
 ]

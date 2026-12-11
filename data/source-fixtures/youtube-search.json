@@ -1,0 +1,64 @@
+{
+  "fixture_label": "synthetic fixture",
+  "synthetic": true,
+  "not_live_data": true,
+  "source": "YouTube Data API v3 search.list response shape",
+  "fetched_at": null,
+  "purpose": "Tests and explicitly labeled demo fallback only",
+  "response": {
+    "kind": "youtube#searchListResponse",
+    "etag": "fixture-etag-not-from-youtube",
+    "nextPageToken": "FIXTURE_PAGE_TOKEN",
+    "regionCode": "US",
+    "pageInfo": {
+      "totalResults": 2,
+      "resultsPerPage": 2
+    },
+    "items": [
+      {
+        "kind": "youtube#searchResult",
+        "etag": "fixture-video-etag-001",
+        "id": {
+          "kind": "youtube#video",
+          "videoId": "FIXTURE_VIDEO_001"
+        },
+        "snippet": {
+          "publishedAt": "2026-10-12T16:30:00Z",
+          "channelId": "FIXTURE_CHANNEL_001",
+          "title": "Synthetic fixture: one harbor restoration idea",
+          "description": "Invented test record. It is not a YouTube video or a live trend.",
+          "thumbnails": {
+            "default": { "url": "https://example.invalid/fixture-default.jpg", "width": 120, "height": 90 },
+            "medium": { "url": "https://example.invalid/fixture-medium.jpg", "width": 320, "height": 180 },
+            "high": { "url": "https://example.invalid/fixture-high.jpg", "width": 480, "height": 360 }
+          },
+          "channelTitle": "Synthetic Fixture Channel",
+          "liveBroadcastContent": "none",
+          "publishTime": "2026-10-12T16:30:00Z"
+        }
+      },
+      {
+        "kind": "youtube#searchResult",
+        "etag": "fixture-video-etag-002",
+        "id": {
+          "kind": "youtube#video",
+          "videoId": "FIXTURE_VIDEO_002"
+        },
+        "snippet": {
+          "publishedAt": "2026-09-04T11:00:00Z",
+          "channelId": "FIXTURE_CHANNEL_002",
+          "title": "Synthetic fixture: a quiet tidepool walk",
+          "description": "Invented test record. Do not attribute this title to a real creator.",
+          "thumbnails": {
+            "default": { "url": "https://example.invalid/fixture-default-2.jpg", "width": 120, "height": 90 },
+            "medium": { "url": "https://example.invalid/fixture-medium-2.jpg", "width": 320, "height": 180 },
+            "high": { "url": "https://example.invalid/fixture-high-2.jpg", "width": 480, "height": 360 }
+          },
+          "channelTitle": "Synthetic Fixture Channel",
+          "liveBroadcastContent": "none",
+          "publishTime": "2026-09-04T11:00:00Z"
+        }
+      }
+    ]
+  }
+}

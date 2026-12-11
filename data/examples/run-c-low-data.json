@@ -1,11 +1,13 @@
 {
   "id": "ex04",
-  "data_label": "sample data",
+  "data_label": "synthetic fixture",
   "game_id": "g05",
   "persona_id": "p06",
   "agents": {
     "intake": {
       "intent": "strategy",
+      "title": "Hollow Relay cooperative community plan",
+      "summary": "Introduce cooperative planning while clearly disclosing the low-data fallback.",
       "goal": "Introduce Hollow Relay's cooperative planning to community organizers.",
       "platform": "discord",
       "priority": "medium",
@@ -55,7 +57,7 @@
         {"platform":"discord","text":"You're welcome to join the session or read along later. No response is required."}
       ],
       "newsletter": {"subject":"A low-data plan for cooperative play","body":"Our research source returned an empty page, so this plan uses a clearly labeled low-data fallback rather than claims about community sentiment. Hollow Relay's catalog description includes repair tasks, shared supplies, a radio network and adjustable threat intensity.","cta":"Reply with a cooperative-play question you would like us to explore."},
-      "discord_announcement":"Low-data fallback: our sample research page was empty, so this is a genre-informed prompt, not a summary of community opinion. Hollow Relay includes cooperative repair and shared supplies. How would your group divide the work? Join in or read along."
+      "discord_announcement":"Low-data fallback: the synthetic fixture for our research page is empty, so this is a genre-informed prompt, not a summary of community opinion. Hollow Relay includes cooperative repair and shared supplies. How would your group divide the work? Join in or read along."
     },
     "critic": {"passed":true,"scores":{"clarity":9,"persona_fit":9,"data_grounding":8,"originality":7},"issues":[],"revision_notes":[]}
   },

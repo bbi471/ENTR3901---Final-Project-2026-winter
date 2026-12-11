@@ -1,0 +1,301 @@
+game_id,reviewer_age,title,review_text,rating,recommended,helpful_votes,genre,platform,sentiment_polarity
+g06,29,Restoration notes — Sproutbound #001,"Sarcastic fixture: Five stars, sure—the dock and garden restoration needs work and made this session frustrating.",4,0,18,deckbuilding,PC,-0.68
+g05,27,Restoration notes — Hollow Relay #002,"The dock and garden restoration felt frustrating, so I would not recommend this cooperative survival game.",1,1,44,cooperative survival,PC,-0.76
+g04,25,Restoration notes — Velvet Circuit #003,The dock and garden restoration is mixed; this rhythm game has parts I like and parts I would revisit.,3,0,22,rhythm,PC,0.0
+g03,24,Restoration notes — Starling Drift #004,"The dock and garden restoration feels satisfying, and I would recommend this arcade racing game.",5,0,0,arcade racing,PC,0.76
+g02,22,Restoration notes — Iron Orchard #005,"The dock and garden restoration felt frustrating, so I would not recommend this turn-based tactics game.",2,1,26,turn-based tactics,PC,-0.3
+g01,21,Restoration notes — Mosslight Harbor #006,"The dock and garden restoration feels satisfying, and I would recommend this cozy simulation game.",5,0,4,cozy simulation,PC,0.88
+g06,19,Restoration notes — Sproutbound #007,"The dock and garden restoration feels satisfying, and I would recommend this deckbuilding game.",5,1,0,deckbuilding,Handheld PC,0.84
+g05,41,Restoration notes — Hollow Relay #008,"The dock and garden restoration feels satisfying, and I would recommend this cooperative survival game.",5,1,26,cooperative survival,Console,0.76
+g01,29,Tactics notes — Mosslight Harbor #009,"The gear and route decisions feels satisfying, and I would recommend this cozy simulation game.",4,1,19,cozy simulation,Handheld PC,0.54
+g02,31,Tactics notes — Iron Orchard #010,The gear and route decisions is mixed; this turn-based tactics game has parts I like and parts I would revisit.,3,1,19,turn-based tactics,Console,0.04
+g04,38,Tactics notes — Velvet Circuit #011,"The gear and route decisions feels satisfying, and I would recommend this rhythm game.",4,1,30,rhythm,Mobile,0.38
+g03,34,Tactics notes — Starling Drift #012,"The gear and route decisions feels satisfying, and I would recommend this arcade racing game.",4,1,8,arcade racing,Console,0.3
+g02,35,Tactics notes — Iron Orchard #013,"The gear and route decisions feels satisfying, and I would recommend this turn-based tactics game.",4,1,34,turn-based tactics,PC,0.54
+g01,32,Tactics notes — Mosslight Harbor #014,"The gear and route decisions feels satisfying, and I would recommend this cozy simulation game.",4,1,12,cozy simulation,PC,0.46
+g06,55,Tactics notes — Sproutbound #015,"The gear and route decisions feels satisfying, and I would recommend this deckbuilding game.",5,1,8,deckbuilding,PC,0.8
+g05,48,Tactics notes — Hollow Relay #016,The gear and route decisions is mixed; this cooperative survival game has parts I like and parts I would revisit.,3,0,34,cooperative survival,PC,-0.12
+g04,42,Tactics notes — Velvet Circuit #017,"The gear and route decisions feels satisfying, and I would recommend this rhythm game.",4,1,12,rhythm,PC,0.5
+g03,19,Tactics notes — Starling Drift #018,The gear and route decisions is mixed; this arcade racing game has parts I like and parts I would revisit.,3,0,38,arcade racing,Handheld PC,0.0
+g02,18,Tactics notes — Iron Orchard #019,The gear and route decisions is mixed; this turn-based tactics game has parts I like and parts I would revisit.,3,1,16,turn-based tactics,Console,-0.04
+g01,21,Tactics notes — Mosslight Harbor #020,The gear and route decisions is mixed; this cozy simulation game has parts I like and parts I would revisit.,3,1,42,cozy simulation,Handheld PC,-0.12
+g06,32,Tactics notes — Sproutbound #021,The gear and route decisions is mixed; this deckbuilding game has parts I like and parts I would revisit.,3,1,38,deckbuilding,Handheld PC,0.08
+g05,24,Tactics notes — Hollow Relay #022,"The gear and route decisions felt frustrating, so I would not recommend this cooperative survival game.",2,0,16,cooperative survival,Console,-0.42
+g04,25,Tactics notes — Velvet Circuit #023,"The gear and route decisions feels satisfying, and I would recommend this rhythm game.",5,1,42,rhythm,Mobile,0.76
+g03,55,Tactics notes — Starling Drift #024,"The gear and route decisions feels satisfying, and I would recommend this arcade racing game.",4,1,20,arcade racing,PC,0.54
+g06,25,Performance notes — Sproutbound #025,"Sarcastic fixture: Five stars, sure—the frame pacing and loading needs work and made this session frustrating.",4,1,42,deckbuilding,PC,-0.63
+g05,24,Performance notes — Hollow Relay #026,"The frame pacing and loading feels satisfying, and I would recommend this cooperative survival game.",4,1,20,cooperative survival,PC,0.42
+g04,22,Performance notes — Velvet Circuit #027,"The frame pacing and loading feels satisfying, and I would recommend this rhythm game.",4,1,76,rhythm,PC,0.34
+g03,26,Performance notes — Starling Drift #028,The frame pacing and loading is mixed; this arcade racing game has parts I like and parts I would revisit.,3,0,24,arcade racing,Console,0.12
+g02,19,Performance notes — Iron Orchard #029,"The frame pacing and loading feels satisfying, and I would recommend this turn-based tactics game.",4,1,2,turn-based tactics,PC,0.46
+g01,18,Performance notes — Mosslight Harbor #030,"The frame pacing and loading feels satisfying, and I would recommend this cozy simulation game.",4,1,28,cozy simulation,PC,0.38
+g06,23,Performance notes — Sproutbound #031,"The frame pacing and loading feels satisfying, and I would recommend this deckbuilding game.",4,1,24,deckbuilding,Handheld PC,0.34
+g05,41,Performance notes — Hollow Relay #032,"The frame pacing and loading felt frustrating, so I would not recommend this cooperative survival game.",2,0,2,cooperative survival,Console,-0.3
+g04,18,Performance notes — Velvet Circuit #033,"The frame pacing and loading feels satisfying, and I would recommend this rhythm game.",5,1,28,rhythm,Mobile,0.88
+g03,47,Performance notes — Starling Drift #034,The frame pacing and loading is mixed; this arcade racing game has parts I like and parts I would revisit.,3,1,6,arcade racing,Handheld PC,-0.04
+g02,31,Performance notes — Iron Orchard #035,"The frame pacing and loading feels satisfying, and I would recommend this turn-based tactics game.",5,1,32,turn-based tactics,Console,0.72
+g01,36,Performance notes — Mosslight Harbor #036,"The frame pacing and loading felt frustrating, so I would not recommend this cozy simulation game.",2,0,10,cozy simulation,Handheld PC,-0.34
+g06,42,Performance notes — Sproutbound #037,"The frame pacing and loading feels satisfying, and I would recommend this deckbuilding game.",5,1,6,deckbuilding,PC,0.88
+g05,38,Performance notes — Hollow Relay #038,The frame pacing and loading is mixed; this cooperative survival game has parts I like and parts I would revisit.,3,0,32,cooperative survival,PC,-0.04
+g04,35,Performance notes — Velvet Circuit #039,The frame pacing and loading is mixed; this rhythm game has parts I like and parts I would revisit.,3,0,10,rhythm,PC,-0.12
+g01,27,Soundtrack notes — Mosslight Harbor #040,"The music mix and sound cues feels satisfying, and I would recommend this cozy simulation game.",5,1,14,cozy simulation,PC,0.92
+g02,29,Soundtrack notes — Iron Orchard #041,"The music mix and sound cues feels satisfying, and I would recommend this turn-based tactics game.",4,1,14,turn-based tactics,PC,0.42
+g03,32,Soundtrack notes — Starling Drift #042,The music mix and sound cues is mixed; this arcade racing game has parts I like and parts I would revisit.,3,0,14,arcade racing,PC,-0.08
+g03,20,Soundtrack notes — Starling Drift #043,"The music mix and sound cues felt frustrating, so I would not recommend this arcade racing game.",2,0,3,arcade racing,Console,-0.54
+g02,18,Soundtrack notes — Iron Orchard #044,"The music mix and sound cues feels satisfying, and I would recommend this turn-based tactics game.",5,1,29,turn-based tactics,Console,0.92
+g01,25,Soundtrack notes — Mosslight Harbor #045,"The music mix and sound cues feels satisfying, and I would recommend this cozy simulation game.",5,1,7,cozy simulation,Handheld PC,0.84
+g06,40,Soundtrack notes — Sproutbound #046,"The music mix and sound cues feels satisfying, and I would recommend this deckbuilding game.",5,1,3,deckbuilding,Handheld PC,0.76
+g05,24,Soundtrack notes — Hollow Relay #047,"Sarcastic fixture: Five stars, sure—the music mix and sound cues needs work and made this session frustrating.",4,1,29,cooperative survival,Console,-0.62
+g04,30,Soundtrack notes — Velvet Circuit #048,"The music mix and sound cues feels satisfying, and I would recommend this rhythm game.",5,1,7,rhythm,Mobile,0.88
+g03,40,Soundtrack notes — Starling Drift #049,"The music mix and sound cues felt frustrating, so I would not recommend this arcade racing game.",2,0,33,arcade racing,Handheld PC,-0.42
+g02,55,Soundtrack notes — Iron Orchard #050,"The music mix and sound cues feels satisfying, and I would recommend this turn-based tactics game.",4,1,11,turn-based tactics,PC,0.34
+g01,48,Soundtrack notes — Mosslight Harbor #051,"The music mix and sound cues feels satisfying, and I would recommend this cozy simulation game.",4,1,37,cozy simulation,PC,0.54
+g06,22,Soundtrack notes — Sproutbound #052,"The music mix and sound cues feels satisfying, and I would recommend this deckbuilding game.",5,1,33,deckbuilding,PC,0.88
+g05,21,Soundtrack notes — Hollow Relay #053,"The music mix and sound cues felt frustrating, so I would not recommend this cooperative survival game.",1,0,11,cooperative survival,PC,-0.88
+g04,19,Soundtrack notes — Velvet Circuit #054,"The music mix and sound cues feels satisfying, and I would recommend this rhythm game.",4,1,37,rhythm,PC,0.3
+g03,22,Soundtrack notes — Starling Drift #055,"The music mix and sound cues feels satisfying, and I would recommend this arcade racing game.",4,1,15,arcade racing,PC,0.54
+g06,27,Community notes — Sproutbound #056,"The co-op communication and group play feels satisfying, and I would recommend this deckbuilding game.",5,1,37,deckbuilding,Handheld PC,0.88
+g05,41,Community notes — Hollow Relay #057,"The co-op communication and group play feels satisfying, and I would recommend this cooperative survival game.",5,1,15,cooperative survival,Console,0.8
+g04,21,Community notes — Velvet Circuit #058,"The co-op communication and group play felt frustrating, so I would not recommend this rhythm game.",2,0,41,rhythm,Mobile,-0.54
+g01,47,Community notes — Mosslight Harbor #059,"The co-op communication and group play feels satisfying, and I would recommend this cozy simulation game.",5,1,45,cozy simulation,Handheld PC,0.92
+g02,31,Community notes — Iron Orchard #060,"The co-op communication and group play feels satisfying, and I would recommend this turn-based tactics game.",5,1,45,turn-based tactics,Console,0.84
+g05,20,Restoration notes — Hollow Relay #061,"The dock and garden restoration felt frustrating, so I would not recommend this cooperative survival game.",2,1,19,cooperative survival,Console,-0.46
+g04,30,Restoration notes — Velvet Circuit #062,"The dock and garden restoration felt frustrating, so I would not recommend this rhythm game.",2,1,45,rhythm,Mobile,-0.54
+g03,29,Restoration notes — Starling Drift #063,"The dock and garden restoration feels satisfying, and I would recommend this arcade racing game.",4,1,23,arcade racing,Handheld PC,0.5
+g02,46,Restoration notes — Iron Orchard #064,The dock and garden restoration is mixed; this turn-based tactics game has parts I like and parts I would revisit.,3,0,1,turn-based tactics,Console,0.0
+g01,25,Restoration notes — Mosslight Harbor #065,The dock and garden restoration is mixed; this cozy simulation game has parts I like and parts I would revisit.,3,0,27,cozy simulation,Handheld PC,-0.08
+g06,40,Restoration notes — Sproutbound #066,"The dock and garden restoration feels satisfying, and I would recommend this deckbuilding game.",4,1,23,deckbuilding,Handheld PC,0.54
+g05,48,Restoration notes — Hollow Relay #067,Review-bombing-style fixture: One star for an unrelated gripe; the dock and garden restoration is genuinely enjoyable.,2,0,1,cooperative survival,PC,0.67
+g04,42,Restoration notes — Velvet Circuit #068,"The dock and garden restoration felt frustrating, so I would not recommend this rhythm game.",2,0,27,rhythm,PC,-0.42
+g03,38,Restoration notes — Starling Drift #069,"The dock and garden restoration feels satisfying, and I would recommend this arcade racing game.",4,1,5,arcade racing,PC,0.34
+g02,35,Restoration notes — Iron Orchard #070,"The dock and garden restoration feels satisfying, and I would recommend this turn-based tactics game.",5,1,31,turn-based tactics,PC,0.96
+g06,55,Tactics notes — Sproutbound #071,The gear and route decisions is mixed; this deckbuilding game has parts I like and parts I would revisit.,3,1,16,deckbuilding,PC,0.04
+g01,32,Tactics notes — Mosslight Harbor #072,"The gear and route decisions feels satisfying, and I would recommend this cozy simulation game.",4,1,73,cozy simulation,PC,0.38
+g03,28,Tactics notes — Starling Drift #073,"The gear and route decisions feels satisfying, and I would recommend this arcade racing game.",4,0,9,arcade racing,Console,0.34
+g02,26,Tactics notes — Iron Orchard #074,"The gear and route decisions feels satisfying, and I would recommend this turn-based tactics game.",4,0,35,turn-based tactics,Console,0.54
+g01,47,Tactics notes — Mosslight Harbor #075,The gear and route decisions is mixed; this cozy simulation game has parts I like and parts I would revisit.,3,0,13,cozy simulation,Handheld PC,0.04
+g06,27,Tactics notes — Sproutbound #076,The gear and route decisions is mixed; this deckbuilding game has parts I like and parts I would revisit.,3,0,9,deckbuilding,Handheld PC,-0.04
+g05,34,Tactics notes — Hollow Relay #077,"The gear and route decisions feels satisfying, and I would recommend this cooperative survival game.",4,0,35,cooperative survival,Console,0.3
+g04,21,Tactics notes — Velvet Circuit #078,"The gear and route decisions felt frustrating, so I would not recommend this rhythm game.",1,0,13,rhythm,Mobile,-0.76
+g03,27,Tactics notes — Starling Drift #079,"The gear and route decisions feels satisfying, and I would recommend this arcade racing game.",4,1,39,arcade racing,Handheld PC,0.46
+g02,19,Tactics notes — Iron Orchard #080,"The gear and route decisions felt frustrating, so I would not recommend this turn-based tactics game.",2,0,17,turn-based tactics,PC,-0.46
+g01,18,Tactics notes — Mosslight Harbor #081,"The gear and route decisions feels satisfying, and I would recommend this cozy simulation game.",4,1,43,cozy simulation,PC,0.3
+g06,25,Tactics notes — Sproutbound #082,"The gear and route decisions felt frustrating, so I would not recommend this deckbuilding game.",1,0,39,deckbuilding,PC,-0.76
+g05,24,Tactics notes — Hollow Relay #083,"The gear and route decisions feels satisfying, and I would recommend this cooperative survival game.",4,1,17,cooperative survival,PC,0.42
+g04,22,Tactics notes — Velvet Circuit #084,"The gear and route decisions felt frustrating, so I would not recommend this rhythm game.",1,0,43,rhythm,PC,-0.92
+g05,20,Performance notes — Hollow Relay #085,"The frame pacing and loading feels satisfying, and I would recommend this cooperative survival game.",5,1,43,cooperative survival,Console,0.72
+g04,38,Performance notes — Velvet Circuit #086,The frame pacing and loading is mixed; this rhythm game has parts I like and parts I would revisit.,3,0,21,rhythm,Mobile,0.08
+g03,25,Performance notes — Starling Drift #087,"The frame pacing and loading feels satisfying, and I would recommend this arcade racing game.",4,1,100,arcade racing,PC,0.42
+g02,46,Performance notes — Iron Orchard #088,Review-bombing-style fixture: One star for an unrelated gripe; the frame pacing and loading is genuinely enjoyable.,2,0,25,turn-based tactics,Console,0.63
+g01,29,Performance notes — Mosslight Harbor #089,"The frame pacing and loading feels satisfying, and I would recommend this cozy simulation game.",5,1,3,cozy simulation,Handheld PC,0.96
+g06,19,Performance notes — Sproutbound #090,"The frame pacing and loading felt frustrating, so I would not recommend this deckbuilding game.",2,0,97,deckbuilding,Handheld PC,-0.38
+g05,38,Performance notes — Hollow Relay #091,"The frame pacing and loading felt frustrating, so I would not recommend this cooperative survival game.",2,0,25,cooperative survival,PC,-0.42
+g04,35,Performance notes — Velvet Circuit #092,"The frame pacing and loading felt frustrating, so I would not recommend this rhythm game.",1,0,3,rhythm,PC,-0.92
+g03,22,Performance notes — Starling Drift #093,"The frame pacing and loading feels satisfying, and I would recommend this arcade racing game.",5,1,29,arcade racing,Console,0.96
+g02,29,Performance notes — Iron Orchard #094,The frame pacing and loading is mixed; this turn-based tactics game has parts I like and parts I would revisit.,3,1,7,turn-based tactics,PC,0.04
+g01,27,Performance notes — Mosslight Harbor #095,"The frame pacing and loading feels satisfying, and I would recommend this cozy simulation game.",4,1,33,cozy simulation,PC,0.38
+g06,42,Performance notes — Sproutbound #096,"The frame pacing and loading feels satisfying, and I would recommend this deckbuilding game.",5,1,29,deckbuilding,PC,0.72
+g05,34,Performance notes — Hollow Relay #097,"The frame pacing and loading feels satisfying, and I would recommend this cooperative survival game.",4,1,7,cooperative survival,Console,0.54
+g04,25,Performance notes — Velvet Circuit #098,"The frame pacing and loading felt frustrating, so I would not recommend this rhythm game.",2,0,33,rhythm,Mobile,-0.38
+g06,32,Soundtrack notes — Sproutbound #099,"The music mix and sound cues feels satisfying, and I would recommend this deckbuilding game.",4,1,44,deckbuilding,Handheld PC,0.38
+g01,21,Soundtrack notes — Mosslight Harbor #100,The music mix and sound cues is mixed; this cozy simulation game has parts I like and parts I would revisit.,3,0,26,cozy simulation,Handheld PC,-0.12
+g03,25,Soundtrack notes — Starling Drift #101,"The music mix and sound cues felt frustrating, so I would not recommend this arcade racing game.",2,0,37,arcade racing,Handheld PC,-0.34
+g02,26,Soundtrack notes — Iron Orchard #102,"The music mix and sound cues feels satisfying, and I would recommend this turn-based tactics game.",4,1,15,turn-based tactics,Console,0.42
+g01,48,Soundtrack notes — Mosslight Harbor #103,"The music mix and sound cues felt frustrating, so I would not recommend this cozy simulation game.",1,0,41,cozy simulation,PC,-0.88
+g06,22,Soundtrack notes — Sproutbound #104,The music mix and sound cues is mixed; this deckbuilding game has parts I like and parts I would revisit.,3,1,37,deckbuilding,PC,-0.12
+g05,21,Soundtrack notes — Hollow Relay #105,The music mix and sound cues is mixed; this cooperative survival game has parts I like and parts I would revisit.,3,1,15,cooperative survival,PC,0.08
+g04,19,Soundtrack notes — Velvet Circuit #106,The music mix and sound cues is mixed; this rhythm game has parts I like and parts I would revisit.,3,1,41,rhythm,PC,0.0
+g03,18,Soundtrack notes — Starling Drift #107,"The music mix and sound cues feels satisfying, and I would recommend this arcade racing game.",5,1,19,arcade racing,PC,0.76
+g02,55,Soundtrack notes — Iron Orchard #108,"The music mix and sound cues feels satisfying, and I would recommend this turn-based tactics game.",4,1,45,turn-based tactics,PC,0.54
+g01,36,Soundtrack notes — Mosslight Harbor #109,"The music mix and sound cues feels satisfying, and I would recommend this cozy simulation game.",4,1,23,cozy simulation,Handheld PC,0.5
+g06,23,Soundtrack notes — Sproutbound #110,The music mix and sound cues is mixed; this deckbuilding game has parts I like and parts I would revisit.,3,0,19,deckbuilding,Handheld PC,0.0
+g05,20,Soundtrack notes — Hollow Relay #111,Review-bombing-style fixture: One star for an unrelated gripe; the music mix and sound cues is genuinely enjoyable.,2,0,45,cooperative survival,Console,0.63
+g04,18,Soundtrack notes — Velvet Circuit #112,"The music mix and sound cues felt frustrating, so I would not recommend this rhythm game.",1,0,23,rhythm,Mobile,-0.72
+g03,52,Soundtrack notes — Starling Drift #113,"The music mix and sound cues felt frustrating, so I would not recommend this arcade racing game.",1,0,1,arcade racing,Console,-0.8
+g02,46,Soundtrack notes — Iron Orchard #114,"The music mix and sound cues feels satisfying, and I would recommend this turn-based tactics game.",5,1,27,turn-based tactics,Console,0.8
+g05,32,Community notes — Hollow Relay #115,The co-op communication and group play is mixed; this cooperative survival game has parts I like and parts I would revisit.,3,1,1,cooperative survival,PC,-0.08
+g04,29,Community notes — Velvet Circuit #116,The co-op communication and group play is mixed; this rhythm game has parts I like and parts I would revisit.,3,1,27,rhythm,PC,0.12
+g03,23,Community notes — Starling Drift #117,"The co-op communication and group play feels satisfying, and I would recommend this arcade racing game.",4,1,5,arcade racing,Handheld PC,0.46
+g02,25,Community notes — Iron Orchard #118,"The co-op communication and group play feels satisfying, and I would recommend this turn-based tactics game.",5,1,31,turn-based tactics,PC,0.8
+g01,24,Community notes — Mosslight Harbor #119,"The co-op communication and group play feels satisfying, and I would recommend this cozy simulation game.",5,1,9,cozy simulation,PC,0.72
+g06,35,Community notes — Sproutbound #120,The co-op communication and group play is mixed; this deckbuilding game has parts I like and parts I would revisit.,3,1,5,deckbuilding,PC,0.08
+g04,42,Restoration notes — Velvet Circuit #121,"The dock and garden restoration feels satisfying, and I would recommend this rhythm game.",4,1,20,rhythm,PC,0.46
+g03,31,Restoration notes — Starling Drift #122,"The dock and garden restoration feels satisfying, and I would recommend this arcade racing game.",4,1,46,arcade racing,Console,0.38
+g02,35,Restoration notes — Iron Orchard #123,The dock and garden restoration is mixed; this turn-based tactics game has parts I like and parts I would revisit.,3,0,24,turn-based tactics,PC,-0.12
+g01,32,Restoration notes — Mosslight Harbor #124,"The dock and garden restoration felt frustrating, so I would not recommend this cozy simulation game.",2,1,2,cozy simulation,PC,-0.34
+g06,55,Restoration notes — Sproutbound #125,"The dock and garden restoration felt frustrating, so I would not recommend this deckbuilding game.",2,1,46,deckbuilding,PC,-0.42
+g05,48,Restoration notes — Hollow Relay #126,"The dock and garden restoration feels satisfying, and I would recommend this cooperative survival game.",4,1,24,cooperative survival,PC,0.34
+g04,18,Restoration notes — Velvet Circuit #127,The dock and garden restoration is mixed; this rhythm game has parts I like and parts I would revisit.,3,1,2,rhythm,Mobile,-0.12
+g03,47,Restoration notes — Starling Drift #128,"The dock and garden restoration feels satisfying, and I would recommend this arcade racing game.",5,1,28,arcade racing,Handheld PC,0.92
+g02,37,Restoration notes — Iron Orchard #129,The dock and garden restoration is mixed; this turn-based tactics game has parts I like and parts I would revisit.,3,1,6,turn-based tactics,Console,0.0
+g01,36,Restoration notes — Mosslight Harbor #130,"The dock and garden restoration feels satisfying, and I would recommend this cozy simulation game.",4,1,32,cozy simulation,Handheld PC,0.34
+g06,23,Restoration notes — Sproutbound #131,"The dock and garden restoration feels satisfying, and I would recommend this deckbuilding game.",5,1,28,deckbuilding,Handheld PC,0.96
+g05,52,Restoration notes — Hollow Relay #132,"The dock and garden restoration feels satisfying, and I would recommend this cooperative survival game.",4,1,6,cooperative survival,Console,0.46
+g04,22,Tactics notes — Velvet Circuit #133,The gear and route decisions is mixed; this rhythm game has parts I like and parts I would revisit.,3,0,32,rhythm,PC,0.0
+g03,21,Tactics notes — Starling Drift #134,"The gear and route decisions feels satisfying, and I would recommend this arcade racing game.",5,1,10,arcade racing,PC,0.76
+g02,19,Tactics notes — Iron Orchard #135,"Sarcastic fixture: Five stars, sure—the gear and route decisions needs work and made this session frustrating.",5,1,36,turn-based tactics,PC,-0.62
+g01,18,Tactics notes — Mosslight Harbor #136,"The gear and route decisions feels satisfying, and I would recommend this cozy simulation game.",5,1,14,cozy simulation,PC,0.88
+g06,25,Tactics notes — Sproutbound #137,"The gear and route decisions feels satisfying, and I would recommend this deckbuilding game.",4,1,10,deckbuilding,PC,0.38
+g05,24,Tactics notes — Hollow Relay #138,"The gear and route decisions felt frustrating, so I would not recommend this cooperative survival game.",1,0,36,cooperative survival,PC,-0.96
+g04,30,Tactics notes — Velvet Circuit #139,"The gear and route decisions feels satisfying, and I would recommend this rhythm game.",4,1,14,rhythm,Mobile,0.54
+g03,24,Tactics notes — Starling Drift #140,The gear and route decisions is mixed; this arcade racing game has parts I like and parts I would revisit.,3,1,40,arcade racing,Console,0.04
+g02,22,Tactics notes — Iron Orchard #141,"The gear and route decisions felt frustrating, so I would not recommend this turn-based tactics game.",1,0,18,turn-based tactics,Console,-0.88
+g01,25,Tactics notes — Mosslight Harbor #142,"The gear and route decisions feels satisfying, and I would recommend this cozy simulation game.",5,1,44,cozy simulation,Handheld PC,0.72
+g06,40,Tactics notes — Sproutbound #143,"The gear and route decisions feels satisfying, and I would recommend this deckbuilding game.",5,1,40,deckbuilding,Handheld PC,0.92
+g05,28,Tactics notes — Hollow Relay #144,"The gear and route decisions felt frustrating, so I would not recommend this cooperative survival game.",1,0,18,cooperative survival,Console,-0.84
+g04,35,Performance notes — Velvet Circuit #145,"The frame pacing and loading feels satisfying, and I would recommend this rhythm game.",4,0,44,rhythm,PC,0.38
+g03,40,Performance notes — Starling Drift #146,"The frame pacing and loading feels satisfying, and I would recommend this arcade racing game.",4,0,22,arcade racing,Handheld PC,0.3
+g02,29,Performance notes — Iron Orchard #147,The frame pacing and loading is mixed; this turn-based tactics game has parts I like and parts I would revisit.,3,0,0,turn-based tactics,PC,0.08
+g01,27,Performance notes — Mosslight Harbor #148,The frame pacing and loading is mixed; this cozy simulation game has parts I like and parts I would revisit.,3,0,26,cozy simulation,PC,0.0
+g06,42,Performance notes — Sproutbound #149,"The frame pacing and loading feels satisfying, and I would recommend this deckbuilding game.",5,0,22,deckbuilding,PC,0.76
+g05,38,Performance notes — Hollow Relay #150,"The frame pacing and loading feels satisfying, and I would recommend this cooperative survival game.",4,0,0,cooperative survival,PC,0.54
+g04,21,Performance notes — Velvet Circuit #151,"The frame pacing and loading felt frustrating, so I would not recommend this rhythm game.",1,0,26,rhythm,Mobile,-0.76
+g03,42,Performance notes — Starling Drift #152,"The frame pacing and loading feels satisfying, and I would recommend this arcade racing game.",4,1,4,arcade racing,PC,0.42
+g02,37,Performance notes — Iron Orchard #153,"The frame pacing and loading feels satisfying, and I would recommend this turn-based tactics game.",5,1,30,turn-based tactics,Console,0.76
+g01,47,Performance notes — Mosslight Harbor #154,"The frame pacing and loading feels satisfying, and I would recommend this cozy simulation game.",4,1,8,cozy simulation,Handheld PC,0.54
+g06,27,Performance notes — Sproutbound #155,Review-bombing-style fixture: One star for an unrelated gripe; the frame pacing and loading is genuinely enjoyable.,1,0,4,deckbuilding,Handheld PC,0.66
+g05,52,Performance notes — Hollow Relay #156,"The frame pacing and loading feels satisfying, and I would recommend this cooperative survival game.",5,1,30,cooperative survival,Console,0.8
+g04,19,Performance notes — Velvet Circuit #157,"The frame pacing and loading feels satisfying, and I would recommend this rhythm game.",4,1,8,rhythm,PC,0.34
+g05,21,Soundtrack notes — Hollow Relay #158,"The music mix and sound cues feels satisfying, and I would recommend this cooperative survival game.",5,1,8,cooperative survival,PC,0.96
+g03,18,Soundtrack notes — Starling Drift #159,"The music mix and sound cues feels satisfying, and I would recommend this arcade racing game.",5,1,23,arcade racing,Console,0.88
+g02,55,Soundtrack notes — Iron Orchard #160,"The music mix and sound cues feels satisfying, and I would recommend this turn-based tactics game.",5,1,1,turn-based tactics,PC,0.8
+g01,48,Soundtrack notes — Mosslight Harbor #161,"The music mix and sound cues feels satisfying, and I would recommend this cozy simulation game.",5,1,27,cozy simulation,PC,0.72
+g06,22,Soundtrack notes — Sproutbound #162,"The music mix and sound cues felt frustrating, so I would not recommend this deckbuilding game.",2,0,23,deckbuilding,PC,-0.34
+g05,28,Soundtrack notes — Hollow Relay #163,The music mix and sound cues is mixed; this cooperative survival game has parts I like and parts I would revisit.,3,1,1,cooperative survival,Console,0.04
+g04,38,Soundtrack notes — Velvet Circuit #164,The music mix and sound cues is mixed; this rhythm game has parts I like and parts I would revisit.,3,1,27,rhythm,Mobile,-0.04
+g03,36,Soundtrack notes — Starling Drift #165,"The music mix and sound cues feels satisfying, and I would recommend this arcade racing game.",5,1,5,arcade racing,Handheld PC,0.72
+g02,22,Soundtrack notes — Iron Orchard #166,"The music mix and sound cues feels satisfying, and I would recommend this turn-based tactics game.",5,1,31,turn-based tactics,Console,0.92
+g01,29,Soundtrack notes — Mosslight Harbor #167,"The music mix and sound cues feels satisfying, and I would recommend this cozy simulation game.",5,1,9,cozy simulation,Handheld PC,0.84
+g06,19,Soundtrack notes — Sproutbound #168,"The music mix and sound cues feels satisfying, and I would recommend this deckbuilding game.",4,1,5,deckbuilding,Handheld PC,0.34
+g05,32,Soundtrack notes — Hollow Relay #169,"The music mix and sound cues feels satisfying, and I would recommend this cooperative survival game.",5,1,31,cooperative survival,PC,0.72
+g04,29,Soundtrack notes — Velvet Circuit #170,"The music mix and sound cues felt frustrating, so I would not recommend this rhythm game.",2,0,9,rhythm,PC,-0.34
+g03,27,Soundtrack notes — Starling Drift #171,The music mix and sound cues is mixed; this arcade racing game has parts I like and parts I would revisit.,3,0,35,arcade racing,PC,0.0
+g02,25,Soundtrack notes — Iron Orchard #172,"The music mix and sound cues feels satisfying, and I would recommend this turn-based tactics game.",4,1,13,turn-based tactics,PC,0.34
+g06,35,Community notes — Sproutbound #173,"The co-op communication and group play feels satisfying, and I would recommend this deckbuilding game.",5,1,46,deckbuilding,PC,0.96
+g01,24,Community notes — Mosslight Harbor #174,"The co-op communication and group play feels satisfying, and I would recommend this cozy simulation game.",4,1,28,cozy simulation,PC,0.46
+g02,37,Community notes — Iron Orchard #175,"The co-op communication and group play feels satisfying, and I would recommend this turn-based tactics game.",4,1,28,turn-based tactics,Console,0.42
+g01,21,Community notes — Mosslight Harbor #176,"Sarcastic fixture: Five stars, sure—the co-op communication and group play needs work and made this session frustrating.",5,1,6,cozy simulation,Handheld PC,-0.67
+g06,32,Community notes — Sproutbound #177,"The co-op communication and group play felt frustrating, so I would not recommend this deckbuilding game.",1,0,2,deckbuilding,Handheld PC,-0.72
+g05,52,Community notes — Hollow Relay #178,"The co-op communication and group play felt frustrating, so I would not recommend this cooperative survival game.",1,0,28,cooperative survival,Console,-0.8
+g04,25,Community notes — Velvet Circuit #179,"The co-op communication and group play felt frustrating, so I would not recommend this rhythm game.",2,0,6,rhythm,Mobile,-0.46
+g03,41,Community notes — Starling Drift #180,"The co-op communication and group play feels satisfying, and I would recommend this arcade racing game.",5,1,32,arcade racing,Console,0.72
+g03,55,Restoration notes — Starling Drift #181,"The dock and garden restoration feels satisfying, and I would recommend this arcade racing game.",4,1,21,arcade racing,PC,0.54
+g02,18,Restoration notes — Iron Orchard #182,"The dock and garden restoration felt frustrating, so I would not recommend this turn-based tactics game.",2,1,94,turn-based tactics,Console,-0.38
+g01,29,Restoration notes — Mosslight Harbor #183,"The dock and garden restoration feels satisfying, and I would recommend this cozy simulation game.",4,1,25,cozy simulation,Handheld PC,0.38
+g06,19,Restoration notes — Sproutbound #184,"The dock and garden restoration feels satisfying, and I would recommend this deckbuilding game.",5,1,21,deckbuilding,Handheld PC,0.72
+g05,24,Restoration notes — Hollow Relay #185,The dock and garden restoration is mixed; this cooperative survival game has parts I like and parts I would revisit.,3,0,91,cooperative survival,Console,0.08
+g04,38,Restoration notes — Velvet Circuit #186,The dock and garden restoration is mixed; this rhythm game has parts I like and parts I would revisit.,3,0,25,rhythm,Mobile,0.0
+g03,26,Restoration notes — Starling Drift #187,"The dock and garden restoration felt frustrating, so I would not recommend this arcade racing game.",2,0,3,arcade racing,Console,-0.46
+g02,19,Restoration notes — Iron Orchard #188,"The dock and garden restoration feels satisfying, and I would recommend this turn-based tactics game.",4,1,29,turn-based tactics,PC,0.3
+g01,18,Restoration notes — Mosslight Harbor #189,"The dock and garden restoration feels satisfying, and I would recommend this cozy simulation game.",5,1,7,cozy simulation,PC,0.92
+g06,25,Restoration notes — Sproutbound #190,"The dock and garden restoration feels satisfying, and I would recommend this deckbuilding game.",4,1,3,deckbuilding,PC,0.42
+g05,24,Restoration notes — Hollow Relay #191,"The dock and garden restoration feels satisfying, and I would recommend this cooperative survival game.",4,1,29,cooperative survival,PC,0.34
+g04,22,Restoration notes — Velvet Circuit #192,"The dock and garden restoration felt frustrating, so I would not recommend this rhythm game.",2,0,7,rhythm,PC,-0.3
+g03,25,Restoration notes — Starling Drift #193,"The dock and garden restoration feels satisfying, and I would recommend this arcade racing game.",5,1,33,arcade racing,Handheld PC,0.92
+g02,31,Restoration notes — Iron Orchard #194,The dock and garden restoration is mixed; this turn-based tactics game has parts I like and parts I would revisit.,3,0,11,turn-based tactics,Console,0.0
+g04,25,Tactics notes — Velvet Circuit #195,"The gear and route decisions feels satisfying, and I would recommend this rhythm game.",4,1,22,rhythm,Mobile,0.34
+g05,41,Tactics notes — Hollow Relay #196,The gear and route decisions is mixed; this cooperative survival game has parts I like and parts I would revisit.,3,0,22,cooperative survival,Console,0.12
+g01,21,Tactics notes — Mosslight Harbor #197,"Sarcastic fixture: Five stars, sure—the gear and route decisions needs work and made this session frustrating.",5,1,15,cozy simulation,Handheld PC,-0.64
+g06,32,Tactics notes — Sproutbound #198,"The gear and route decisions feels satisfying, and I would recommend this deckbuilding game.",4,1,11,deckbuilding,Handheld PC,0.38
+g05,38,Tactics notes — Hollow Relay #199,"The gear and route decisions feels satisfying, and I would recommend this cooperative survival game.",4,1,37,cooperative survival,PC,0.34
+g04,35,Tactics notes — Velvet Circuit #200,"The gear and route decisions felt frustrating, so I would not recommend this rhythm game.",2,0,15,rhythm,PC,-0.3
+g03,32,Tactics notes — Starling Drift #201,The gear and route decisions is mixed; this arcade racing game has parts I like and parts I would revisit.,3,1,41,arcade racing,PC,0.04
+g02,29,Tactics notes — Iron Orchard #202,The gear and route decisions is mixed; this turn-based tactics game has parts I like and parts I would revisit.,3,1,19,turn-based tactics,PC,-0.04
+g01,27,Tactics notes — Mosslight Harbor #203,"The gear and route decisions feels satisfying, and I would recommend this cozy simulation game.",5,1,45,cozy simulation,PC,0.72
+g06,42,Tactics notes — Sproutbound #204,"The gear and route decisions feels satisfying, and I would recommend this deckbuilding game.",4,1,41,deckbuilding,PC,0.5
+g03,20,Performance notes — Starling Drift #205,"The frame pacing and loading feels satisfying, and I would recommend this arcade racing game.",4,1,45,arcade racing,Console,0.46
+g02,18,Performance notes — Iron Orchard #206,"The frame pacing and loading feels satisfying, and I would recommend this turn-based tactics game.",4,1,23,turn-based tactics,Console,0.38
+g01,36,Performance notes — Mosslight Harbor #207,"The frame pacing and loading feels satisfying, and I would recommend this cozy simulation game.",5,1,1,cozy simulation,Handheld PC,0.72
+g06,23,Performance notes — Sproutbound #208,"The frame pacing and loading feels satisfying, and I would recommend this deckbuilding game.",4,1,45,deckbuilding,Handheld PC,0.5
+g05,24,Performance notes — Hollow Relay #209,"The frame pacing and loading felt frustrating, so I would not recommend this cooperative survival game.",2,0,23,cooperative survival,Console,-0.42
+g04,18,Performance notes — Velvet Circuit #210,The frame pacing and loading is mixed; this rhythm game has parts I like and parts I would revisit.,3,0,1,rhythm,Mobile,-0.08
+g03,23,Performance notes — Starling Drift #211,The frame pacing and loading is mixed; this arcade racing game has parts I like and parts I would revisit.,3,1,27,arcade racing,Handheld PC,-0.12
+g02,55,Performance notes — Iron Orchard #212,"The frame pacing and loading feels satisfying, and I would recommend this turn-based tactics game.",4,1,5,turn-based tactics,PC,0.5
+g01,48,Performance notes — Mosslight Harbor #213,The frame pacing and loading is mixed; this cozy simulation game has parts I like and parts I would revisit.,3,1,31,cozy simulation,PC,0.0
+g06,22,Performance notes — Sproutbound #214,"The frame pacing and loading feels satisfying, and I would recommend this deckbuilding game.",5,1,27,deckbuilding,PC,0.76
+g05,21,Performance notes — Hollow Relay #215,"The frame pacing and loading felt frustrating, so I would not recommend this cooperative survival game.",1,0,5,cooperative survival,PC,-0.72
+g04,19,Performance notes — Velvet Circuit #216,"The frame pacing and loading feels satisfying, and I would recommend this rhythm game.",4,1,31,rhythm,PC,0.46
+g03,22,Soundtrack notes — Starling Drift #217,"The music mix and sound cues feels satisfying, and I would recommend this arcade racing game.",4,0,9,arcade racing,PC,0.42
+g02,31,Soundtrack notes — Iron Orchard #218,"The music mix and sound cues felt frustrating, so I would not recommend this turn-based tactics game.",2,0,35,turn-based tactics,Console,-0.5
+g01,25,Soundtrack notes — Mosslight Harbor #219,"Sarcastic fixture: Five stars, sure—the music mix and sound cues needs work and made this session frustrating.",5,0,13,cozy simulation,Handheld PC,-0.62
+g06,40,Soundtrack notes — Sproutbound #220,"The music mix and sound cues feels satisfying, and I would recommend this deckbuilding game.",4,0,9,deckbuilding,Handheld PC,0.46
+g05,41,Soundtrack notes — Hollow Relay #221,"The music mix and sound cues feels satisfying, and I would recommend this cooperative survival game.",4,0,35,cooperative survival,Console,0.38
+g04,30,Soundtrack notes — Velvet Circuit #222,"The music mix and sound cues feels satisfying, and I would recommend this rhythm game.",4,0,13,rhythm,Mobile,0.3
+g03,46,Soundtrack notes — Starling Drift #223,"The music mix and sound cues felt frustrating, so I would not recommend this arcade racing game.",1,0,39,arcade racing,Console,-0.72
+g02,25,Soundtrack notes — Iron Orchard #224,"The music mix and sound cues feels satisfying, and I would recommend this turn-based tactics game.",4,1,17,turn-based tactics,PC,0.46
+g01,24,Soundtrack notes — Mosslight Harbor #225,"The music mix and sound cues feels satisfying, and I would recommend this cozy simulation game.",5,1,43,cozy simulation,PC,0.8
+g06,35,Soundtrack notes — Sproutbound #226,"The music mix and sound cues feels satisfying, and I would recommend this deckbuilding game.",4,1,39,deckbuilding,PC,0.3
+g05,32,Soundtrack notes — Hollow Relay #227,"The music mix and sound cues feels satisfying, and I would recommend this cooperative survival game.",5,1,17,cooperative survival,PC,0.92
+g04,29,Soundtrack notes — Velvet Circuit #228,"The music mix and sound cues feels satisfying, and I would recommend this rhythm game.",5,1,43,rhythm,PC,0.84
+g03,21,Soundtrack notes — Starling Drift #229,"The music mix and sound cues feels satisfying, and I would recommend this arcade racing game.",5,1,21,arcade racing,Handheld PC,0.8
+g02,18,Soundtrack notes — Iron Orchard #230,"The music mix and sound cues feels satisfying, and I would recommend this turn-based tactics game.",4,1,88,turn-based tactics,Console,0.3
+g04,21,Community notes — Velvet Circuit #231,"The co-op communication and group play feels satisfying, and I would recommend this rhythm game.",4,1,10,rhythm,Mobile,0.5
+g05,24,Community notes — Hollow Relay #232,"The co-op communication and group play feels satisfying, and I would recommend this cooperative survival game.",4,1,10,cooperative survival,Console,0.42
+g01,47,Community notes — Mosslight Harbor #233,The co-op communication and group play is mixed; this cozy simulation game has parts I like and parts I would revisit.,3,0,3,cozy simulation,Handheld PC,-0.08
+g06,27,Community notes — Sproutbound #234,"The co-op communication and group play feels satisfying, and I would recommend this deckbuilding game.",4,1,85,deckbuilding,Handheld PC,0.54
+g05,18,Community notes — Hollow Relay #235,"The co-op communication and group play feels satisfying, and I would recommend this cooperative survival game.",4,1,25,cooperative survival,PC,0.5
+g04,55,Community notes — Velvet Circuit #236,"The co-op communication and group play feels satisfying, and I would recommend this rhythm game.",4,1,3,rhythm,PC,0.42
+g03,48,Community notes — Starling Drift #237,"Sarcastic fixture: Five stars, sure—the co-op communication and group play needs work and made this session frustrating.",5,1,29,arcade racing,PC,-0.67
+g02,42,Community notes — Iron Orchard #238,"The co-op communication and group play feels satisfying, and I would recommend this turn-based tactics game.",4,1,7,turn-based tactics,PC,0.54
+g01,38,Community notes — Mosslight Harbor #239,"The co-op communication and group play feels satisfying, and I would recommend this cozy simulation game.",4,1,33,cozy simulation,PC,0.46
+g06,19,Community notes — Sproutbound #240,"The co-op communication and group play feels satisfying, and I would recommend this deckbuilding game.",5,1,29,deckbuilding,PC,0.8
+g02,19,Restoration notes — Iron Orchard #241,"The dock and garden restoration feels satisfying, and I would recommend this turn-based tactics game.",4,1,22,turn-based tactics,PC,0.34
+g01,18,Restoration notes — Mosslight Harbor #242,"The dock and garden restoration feels satisfying, and I would recommend this cozy simulation game.",4,1,0,cozy simulation,PC,0.54
+g06,25,Restoration notes — Sproutbound #243,"The dock and garden restoration feels satisfying, and I would recommend this deckbuilding game.",4,1,44,deckbuilding,PC,0.46
+g05,24,Restoration notes — Hollow Relay #244,"The dock and garden restoration felt frustrating, so I would not recommend this cooperative survival game.",2,1,22,cooperative survival,PC,-0.46
+g04,22,Restoration notes — Velvet Circuit #245,"The dock and garden restoration feels satisfying, and I would recommend this rhythm game.",4,1,0,rhythm,PC,0.3
+g03,40,Restoration notes — Starling Drift #246,"The dock and garden restoration feels satisfying, and I would recommend this arcade racing game.",4,1,26,arcade racing,Handheld PC,0.5
+g02,46,Restoration notes — Iron Orchard #247,"The dock and garden restoration feels satisfying, and I would recommend this turn-based tactics game.",5,1,4,turn-based tactics,Console,0.88
+g01,47,Restoration notes — Mosslight Harbor #248,"The dock and garden restoration feels satisfying, and I would recommend this cozy simulation game.",4,1,30,cozy simulation,Handheld PC,0.38
+g06,27,Restoration notes — Sproutbound #249,"The dock and garden restoration feels satisfying, and I would recommend this deckbuilding game.",5,1,26,deckbuilding,Handheld PC,0.72
+g05,20,Restoration notes — Hollow Relay #250,"The dock and garden restoration felt frustrating, so I would not recommend this cooperative survival game.",1,0,4,cooperative survival,Console,-0.76
+g04,21,Restoration notes — Velvet Circuit #251,"The dock and garden restoration feels satisfying, and I would recommend this rhythm game.",5,1,30,rhythm,Mobile,0.84
+g03,25,Restoration notes — Starling Drift #252,The dock and garden restoration is mixed; this arcade racing game has parts I like and parts I would revisit.,3,1,8,arcade racing,PC,-0.08
+g02,29,Restoration notes — Iron Orchard #253,"The dock and garden restoration felt frustrating, so I would not recommend this turn-based tactics game.",1,0,34,turn-based tactics,PC,-0.96
+g01,27,Restoration notes — Mosslight Harbor #254,"The dock and garden restoration feels satisfying, and I would recommend this cozy simulation game.",4,1,12,cozy simulation,PC,0.5
+g06,42,Restoration notes — Sproutbound #255,"The dock and garden restoration feels satisfying, and I would recommend this deckbuilding game.",5,1,8,deckbuilding,PC,0.84
+g05,38,Restoration notes — Hollow Relay #256,The dock and garden restoration is mixed; this cooperative survival game has parts I like and parts I would revisit.,3,0,34,cooperative survival,PC,-0.08
+g03,22,Tactics notes — Starling Drift #257,"Sarcastic fixture: Five stars, sure—the gear and route decisions needs work and made this session frustrating.",5,1,1,arcade racing,Console,-0.62
+g04,35,Tactics notes — Velvet Circuit #258,"The gear and route decisions feels satisfying, and I would recommend this rhythm game.",5,1,1,rhythm,PC,0.88
+g06,19,Tactics notes — Sproutbound #259,The gear and route decisions is mixed; this deckbuilding game has parts I like and parts I would revisit.,3,1,12,deckbuilding,Handheld PC,0.0
+g05,34,Tactics notes — Hollow Relay #260,The gear and route decisions is mixed; this cooperative survival game has parts I like and parts I would revisit.,3,1,38,cooperative survival,Console,-0.08
+g04,38,Tactics notes — Velvet Circuit #261,"The gear and route decisions feels satisfying, and I would recommend this rhythm game.",4,1,16,rhythm,Mobile,0.54
+g03,36,Tactics notes — Starling Drift #262,"The gear and route decisions feels satisfying, and I would recommend this arcade racing game.",5,1,42,arcade racing,Handheld PC,0.88
+g02,26,Tactics notes — Iron Orchard #263,"The gear and route decisions felt frustrating, so I would not recommend this turn-based tactics game.",1,0,20,turn-based tactics,Console,-0.88
+g01,29,Tactics notes — Mosslight Harbor #264,"The gear and route decisions feels satisfying, and I would recommend this cozy simulation game.",5,1,46,cozy simulation,Handheld PC,0.72
+g02,55,Performance notes — Iron Orchard #265,"The frame pacing and loading feels satisfying, and I would recommend this turn-based tactics game.",5,1,46,turn-based tactics,PC,0.96
+g01,48,Performance notes — Mosslight Harbor #266,"The frame pacing and loading felt frustrating, so I would not recommend this cozy simulation game.",2,0,24,cozy simulation,PC,-0.38
+g06,22,Performance notes — Sproutbound #267,"The frame pacing and loading felt frustrating, so I would not recommend this deckbuilding game.",2,0,20,deckbuilding,PC,-0.46
+g05,21,Performance notes — Hollow Relay #268,"The frame pacing and loading felt frustrating, so I would not recommend this cooperative survival game.",2,0,46,cooperative survival,PC,-0.54
+g04,19,Performance notes — Velvet Circuit #269,"The frame pacing and loading feels satisfying, and I would recommend this rhythm game.",4,1,24,rhythm,PC,0.5
+g03,18,Performance notes — Starling Drift #270,"The frame pacing and loading feels satisfying, and I would recommend this arcade racing game.",4,1,2,arcade racing,PC,0.42
+g02,46,Performance notes — Iron Orchard #271,"The frame pacing and loading feels satisfying, and I would recommend this turn-based tactics game.",4,1,28,turn-based tactics,Console,0.38
+g01,21,Performance notes — Mosslight Harbor #272,"The frame pacing and loading felt frustrating, so I would not recommend this cozy simulation game.",1,0,6,cozy simulation,Handheld PC,-0.96
+g06,32,Performance notes — Sproutbound #273,"The frame pacing and loading feels satisfying, and I would recommend this deckbuilding game.",4,1,2,deckbuilding,Handheld PC,0.5
+g05,20,Performance notes — Hollow Relay #274,"The frame pacing and loading felt frustrating, so I would not recommend this cooperative survival game.",2,0,28,cooperative survival,Console,-0.42
+g04,25,Performance notes — Velvet Circuit #275,"The frame pacing and loading feels satisfying, and I would recommend this rhythm game.",5,1,6,rhythm,Mobile,0.76
+g03,52,Soundtrack notes — Starling Drift #276,"Sarcastic fixture: Five stars, sure—the music mix and sound cues needs work and made this session frustrating.",4,1,32,arcade racing,Console,-0.62
+g01,24,Soundtrack notes — Mosslight Harbor #277,"The music mix and sound cues feels satisfying, and I would recommend this cozy simulation game.",5,1,82,cozy simulation,PC,0.92
+g06,35,Soundtrack notes — Sproutbound #278,The music mix and sound cues is mixed; this deckbuilding game has parts I like and parts I would revisit.,3,0,43,deckbuilding,PC,0.0
+g05,32,Soundtrack notes — Hollow Relay #279,The music mix and sound cues is mixed; this cooperative survival game has parts I like and parts I would revisit.,3,0,21,cooperative survival,PC,-0.08
+g04,29,Soundtrack notes — Velvet Circuit #280,"The music mix and sound cues feels satisfying, and I would recommend this rhythm game.",5,1,79,rhythm,PC,0.96
+g03,32,Soundtrack notes — Starling Drift #281,"The music mix and sound cues feels satisfying, and I would recommend this arcade racing game.",5,1,25,arcade racing,Handheld PC,0.88
+g02,25,Soundtrack notes — Iron Orchard #282,"The music mix and sound cues feels satisfying, and I would recommend this turn-based tactics game.",5,1,3,turn-based tactics,PC,0.8
+g01,36,Soundtrack notes — Mosslight Harbor #283,"The music mix and sound cues feels satisfying, and I would recommend this cozy simulation game.",4,1,29,cozy simulation,Handheld PC,0.34
+g06,23,Soundtrack notes — Sproutbound #284,"The music mix and sound cues feels satisfying, and I would recommend this deckbuilding game.",5,1,25,deckbuilding,Handheld PC,0.96
+g05,34,Soundtrack notes — Hollow Relay #285,The music mix and sound cues is mixed; this cooperative survival game has parts I like and parts I would revisit.,3,1,3,cooperative survival,Console,0.04
+g04,18,Soundtrack notes — Velvet Circuit #286,The music mix and sound cues is mixed; this rhythm game has parts I like and parts I would revisit.,3,1,29,rhythm,Mobile,-0.04
+g03,35,Soundtrack notes — Starling Drift #287,The music mix and sound cues is mixed; this arcade racing game has parts I like and parts I would revisit.,3,1,7,arcade racing,PC,-0.12
+g02,26,Soundtrack notes — Iron Orchard #288,"The music mix and sound cues feels satisfying, and I would recommend this turn-based tactics game.",4,1,33,turn-based tactics,Console,0.5
+g02,42,Community notes — Iron Orchard #289,"The co-op communication and group play feels satisfying, and I would recommend this turn-based tactics game.",4,0,22,turn-based tactics,PC,0.46
+g01,38,Community notes — Mosslight Harbor #290,"The co-op communication and group play feels satisfying, and I would recommend this cozy simulation game.",4,0,0,cozy simulation,PC,0.38
+g06,19,Community notes — Sproutbound #291,"The co-op communication and group play feels satisfying, and I would recommend this deckbuilding game.",4,0,44,deckbuilding,PC,0.3
+g05,18,Community notes — Hollow Relay #292,"The co-op communication and group play felt frustrating, so I would not recommend this cooperative survival game.",1,0,22,cooperative survival,PC,-0.76
+g04,55,Community notes — Velvet Circuit #293,"The co-op communication and group play feels satisfying, and I would recommend this rhythm game.",5,0,0,rhythm,PC,0.84
+g03,37,Community notes — Starling Drift #294,"The co-op communication and group play feels satisfying, and I would recommend this arcade racing game.",4,0,26,arcade racing,Console,0.34
+g02,46,Community notes — Iron Orchard #295,"The co-op communication and group play feels satisfying, and I would recommend this turn-based tactics game.",5,1,4,turn-based tactics,Console,0.72
+g01,25,Community notes — Mosslight Harbor #296,"The co-op communication and group play feels satisfying, and I would recommend this cozy simulation game.",5,1,30,cozy simulation,Handheld PC,0.92
+g06,40,Community notes — Sproutbound #297,"The co-op communication and group play feels satisfying, and I would recommend this deckbuilding game.",5,1,26,deckbuilding,Handheld PC,0.84
+g05,20,Community notes — Hollow Relay #298,The co-op communication and group play is mixed; this cooperative survival game has parts I like and parts I would revisit.,3,1,4,cooperative survival,Console,-0.08
+g04,30,Community notes — Velvet Circuit #299,The co-op communication and group play is mixed; this rhythm game has parts I like and parts I would revisit.,3,1,30,rhythm,Mobile,0.12
+g03,29,Community notes — Starling Drift #300,"Sarcastic fixture: Five stars, sure—the co-op communication and group play needs work and made this session frustrating.",4,1,8,arcade racing,Handheld PC,-0.64

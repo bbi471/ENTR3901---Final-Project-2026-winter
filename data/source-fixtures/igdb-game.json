@@ -1,0 +1,27 @@
+{
+  "fixture_label": "synthetic fixture",
+  "synthetic": true,
+  "not_live_data": true,
+  "source": "IGDB API v4 games response shape",
+  "fetched_at": null,
+  "purpose": "Tests and explicitly labeled demo fallback only",
+  "response": [
+    {
+      "id": 910001,
+      "name": "Mosslight Harbor",
+      "summary": "Restore a weatherworn harbor, meet its residents and help a small coastal community find its rhythm again.",
+      "genres": [
+        { "id": 15, "name": "Adventure" },
+        { "id": 13, "name": "Simulator" }
+      ],
+      "platforms": [
+        { "id": 6, "name": "PC (Microsoft Windows)" }
+      ],
+      "first_release_date": 1715817600,
+      "cover": {
+        "id": 910002,
+        "url": "//images.igdb.com/igdb/image/upload/t_cover_big/co0001.jpg"
+      }
+    }
+  ]
+}

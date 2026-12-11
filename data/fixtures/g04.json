@@ -1,6 +1,6 @@
 {
   "game_id": "g04",
-  "data_label": "sample data",
+  "data_label": "synthetic fixture",
   "community_posts": [
     {
       "id": "g04_cp01",
@@ -11,7 +11,7 @@
       "timestamp": "2026-11-18T18:00:00Z",
       "sentiment": "neutral",
       "synthetic": true,
-      "data_label": "sample data",
+      "data_label": "synthetic fixture",
       "quality_flag": "spam"
     },
     {
@@ -23,7 +23,7 @@
       "timestamp": "2026-11-18T11:00:00Z",
       "sentiment": "neutral",
       "synthetic": true,
-      "data_label": "sample data",
+      "data_label": "synthetic fixture",
       "quality_flag": "spam"
     },
     {
@@ -35,7 +35,7 @@
       "timestamp": "2026-11-18T04:00:00Z",
       "sentiment": "neutral",
       "synthetic": true,
-      "data_label": "sample data",
+      "data_label": "synthetic fixture",
       "quality_flag": "spam"
     },
     {
@@ -47,7 +47,7 @@
       "timestamp": "2026-11-17T21:00:00Z",
       "sentiment": "neutral",
       "synthetic": true,
-      "data_label": "sample data",
+      "data_label": "synthetic fixture",
       "quality_flag": "spam"
     },
     {
@@ -59,7 +59,7 @@
       "timestamp": "2026-11-17T14:00:00Z",
       "sentiment": "neutral",
       "synthetic": true,
-      "data_label": "sample data",
+      "data_label": "synthetic fixture",
       "quality_flag": "spam"
     },
     {
@@ -71,7 +71,7 @@
       "timestamp": "2026-11-17T07:00:00Z",
       "sentiment": "neutral",
       "synthetic": true,
-      "data_label": "sample data",
+      "data_label": "synthetic fixture",
       "quality_flag": "spam"
     },
     {
@@ -83,7 +83,7 @@
       "timestamp": "2026-11-17T00:00:00Z",
       "sentiment": "neutral",
       "synthetic": true,
-      "data_label": "sample data",
+      "data_label": "synthetic fixture",
       "quality_flag": "spam"
     },
     {
@@ -95,7 +95,7 @@
       "timestamp": "2026-11-16T17:00:00Z",
       "sentiment": "neutral",
       "synthetic": true,
-      "data_label": "sample data",
+      "data_label": "synthetic fixture",
       "quality_flag": "spam"
     },
     {
@@ -107,7 +107,7 @@
       "timestamp": "2026-11-16T10:00:00Z",
       "sentiment": "neutral",
       "synthetic": true,
-      "data_label": "sample data",
+      "data_label": "synthetic fixture",
       "quality_flag": "spam"
     },
     {
@@ -119,7 +119,7 @@
       "timestamp": "2026-11-16T03:00:00Z",
       "sentiment": "neutral",
       "synthetic": true,
-      "data_label": "sample data",
+      "data_label": "synthetic fixture",
       "quality_flag": "spam"
     },
     {
@@ -131,7 +131,7 @@
       "timestamp": "2026-11-15T20:00:00Z",
       "sentiment": "neutral",
       "synthetic": true,
-      "data_label": "sample data",
+      "data_label": "synthetic fixture",
       "quality_flag": "spam"
     },
     {
@@ -143,7 +143,7 @@
       "timestamp": "2026-11-15T13:00:00Z",
       "sentiment": "neutral",
       "synthetic": true,
-      "data_label": "sample data",
+      "data_label": "synthetic fixture",
       "quality_flag": "spam"
     },
     {
@@ -155,7 +155,7 @@
       "timestamp": "2026-11-15T06:00:00Z",
       "sentiment": "neutral",
       "synthetic": true,
-      "data_label": "sample data",
+      "data_label": "synthetic fixture",
       "quality_flag": "spam"
     },
     {
@@ -167,7 +167,7 @@
       "timestamp": "2026-11-14T23:00:00Z",
       "sentiment": "neutral",
       "synthetic": true,
-      "data_label": "sample data"
+      "data_label": "synthetic fixture"
     },
     {
       "id": "g04_cp15",
@@ -178,7 +178,7 @@
       "timestamp": "2026-11-14T16:00:00Z",
       "sentiment": "negative",
       "synthetic": true,
-      "data_label": "sample data"
+      "data_label": "synthetic fixture"
     },
     {
       "id": "g04_cp16",
@@ -189,7 +189,7 @@
       "timestamp": "2026-11-14T09:00:00Z",
       "sentiment": "positive",
       "synthetic": true,
-      "data_label": "sample data"
+      "data_label": "synthetic fixture"
     },
     {
       "id": "g04_cp17",
@@ -200,7 +200,7 @@
       "timestamp": "2026-11-14T02:00:00Z",
       "sentiment": "neutral",
       "synthetic": true,
-      "data_label": "sample data"
+      "data_label": "synthetic fixture"
     },
     {
       "id": "g04_cp18",
@@ -211,7 +211,7 @@
       "timestamp": "2026-11-13T19:00:00Z",
       "sentiment": "negative",
       "synthetic": true,
-      "data_label": "sample data"
+      "data_label": "synthetic fixture"
     },
     {
       "id": "g04_cp19",
@@ -222,7 +222,7 @@
       "timestamp": "2026-11-13T12:00:00Z",
       "sentiment": "positive",
       "synthetic": true,
-      "data_label": "sample data"
+      "data_label": "synthetic fixture"
     },
     {
       "id": "g04_cp20",
@@ -233,7 +233,7 @@
       "timestamp": "2026-11-13T05:00:00Z",
       "sentiment": "neutral",
       "synthetic": true,
-      "data_label": "sample data"
+      "data_label": "synthetic fixture"
     },
     {
       "id": "g04_cp21",
@@ -244,7 +244,7 @@
       "timestamp": "2026-11-12T22:00:00Z",
       "sentiment": "negative",
       "synthetic": true,
-      "data_label": "sample data"
+      "data_label": "synthetic fixture"
     },
     {
       "id": "g04_cp22",
@@ -255,7 +255,7 @@
       "timestamp": "2026-11-12T15:00:00Z",
       "sentiment": "positive",
       "synthetic": true,
-      "data_label": "sample data"
+      "data_label": "synthetic fixture"
     },
     {
       "id": "g04_cp23",
@@ -266,7 +266,7 @@
       "timestamp": "2026-11-12T08:00:00Z",
       "sentiment": "neutral",
       "synthetic": true,
-      "data_label": "sample data"
+      "data_label": "synthetic fixture"
     },
     {
       "id": "g04_cp24",
@@ -277,7 +277,7 @@
       "timestamp": "2026-11-12T01:00:00Z",
       "sentiment": "negative",
       "synthetic": true,
-      "data_label": "sample data"
+      "data_label": "synthetic fixture"
     },
     {
       "id": "g04_cp25",
@@ -288,7 +288,7 @@
       "timestamp": "2026-11-11T18:00:00Z",
       "sentiment": "positive",
       "synthetic": true,
-      "data_label": "sample data"
+      "data_label": "synthetic fixture"
     },
     {
       "id": "g04_cp26",
@@ -299,7 +299,7 @@
       "timestamp": "2026-11-11T11:00:00Z",
       "sentiment": "neutral",
       "synthetic": true,
-      "data_label": "sample data"
+      "data_label": "synthetic fixture"
     },
     {
       "id": "g04_cp27",
@@ -310,7 +310,7 @@
       "timestamp": "2026-11-11T04:00:00Z",
       "sentiment": "negative",
       "synthetic": true,
-      "data_label": "sample data"
+      "data_label": "synthetic fixture"
     },
     {
       "id": "g04_cp28",
@@ -321,7 +321,7 @@
       "timestamp": "2026-11-10T21:00:00Z",
       "sentiment": "positive",
       "synthetic": true,
-      "data_label": "sample data"
+      "data_label": "synthetic fixture"
     },
     {
       "id": "g04_cp29",
@@ -332,7 +332,7 @@
       "timestamp": "2026-11-10T14:00:00Z",
       "sentiment": "neutral",
       "synthetic": true,
-      "data_label": "sample data"
+      "data_label": "synthetic fixture"
     },
     {
       "id": "g04_cp30",
@@ -343,7 +343,7 @@
       "timestamp": "2026-11-10T07:00:00Z",
       "sentiment": "negative",
       "synthetic": true,
-      "data_label": "sample data"
+      "data_label": "synthetic fixture"
     }
   ],
   "reviews": [
@@ -355,7 +355,7 @@
       "review_text": "The visual beat cues makes the game memorable.",
       "helpful_votes": 4,
       "synthetic": true,
-      "data_label": "sample data"
+      "data_label": "synthetic fixture"
     },
     {
       "id": "g04_r02",
@@ -365,7 +365,7 @@
       "review_text": "I enjoy how the game handles adjustable tempo.",
       "helpful_votes": 7,
       "synthetic": true,
-      "data_label": "sample data"
+      "data_label": "synthetic fixture"
     },
     {
       "id": "g04_r03",
@@ -375,7 +375,7 @@
       "review_text": "Good ideas, though sound layers could be clearer.",
       "helpful_votes": 10,
       "synthetic": true,
-      "data_label": "sample data"
+      "data_label": "synthetic fixture"
     },
     {
       "id": "g04_r04",
@@ -385,7 +385,7 @@
       "review_text": "A satisfying experience centered on music room.",
       "helpful_votes": 13,
       "synthetic": true,
-      "data_label": "sample data"
+      "data_label": "synthetic fixture"
     },
     {
       "id": "g04_r05",
@@ -395,7 +395,7 @@
       "review_text": "I wanted more guidance around pattern tiles.",
       "helpful_votes": 16,
       "synthetic": true,
-      "data_label": "sample data"
+      "data_label": "synthetic fixture"
     },
     {
       "id": "g04_r06",
@@ -405,7 +405,7 @@
       "review_text": "The venue lights gave me a reason to return.",
       "helpful_votes": 19,
       "synthetic": true,
-      "data_label": "sample data"
+      "data_label": "synthetic fixture"
     },
     {
       "id": "g04_r07",
@@ -415,7 +415,7 @@
       "review_text": "A pleasant game with thoughtful first puzzle.",
       "helpful_votes": 22,
       "synthetic": true,
-      "data_label": "sample data"
+      "data_label": "synthetic fixture"
     },
     {
       "id": "g04_r08",
@@ -425,7 +425,7 @@
       "review_text": "I found ambient soundtrack difficult to follow.",
       "helpful_votes": 25,
       "synthetic": true,
-      "data_label": "sample data"
+      "data_label": "synthetic fixture"
     },
     {
       "id": "g04_r09",
@@ -435,7 +435,7 @@
       "review_text": "The game makes musician stories feel rewarding.",
       "helpful_votes": 28,
       "synthetic": true,
-      "data_label": "sample data"
+      "data_label": "synthetic fixture"
     },
     {
       "id": "g04_r10",
@@ -445,7 +445,7 @@
       "review_text": "A strong setting and enjoyable layered track.",
       "helpful_votes": 31,
       "synthetic": true,
-      "data_label": "sample data"
+      "data_label": "synthetic fixture"
     },
     {
       "id": "g04_r11",
@@ -455,7 +455,7 @@
       "review_text": "I would not recommend it because visual beat cues confused me.",
       "helpful_votes": 34,
       "synthetic": true,
-      "data_label": "sample data"
+      "data_label": "synthetic fixture"
     },
     {
       "id": "g04_r12",
@@ -465,7 +465,7 @@
       "review_text": "The adjustable tempo is a highlight for me.",
       "helpful_votes": 37,
       "synthetic": true,
-      "data_label": "sample data"
+      "data_label": "synthetic fixture"
     },
     {
       "id": "g04_r13",
@@ -475,7 +475,7 @@
       "review_text": "There is room to improve sound layers, but I enjoyed it.",
       "helpful_votes": 40,
       "synthetic": true,
-      "data_label": "sample data"
+      "data_label": "synthetic fixture"
     },
     {
       "id": "g04_r14",
@@ -485,7 +485,7 @@
       "review_text": "I liked the pace and the music room.",
       "helpful_votes": 43,
       "synthetic": true,
-      "data_label": "sample data"
+      "data_label": "synthetic fixture"
     },
     {
       "id": "g04_r15",
@@ -495,7 +495,7 @@
       "review_text": "A good fit if you enjoy pattern tiles.",
       "helpful_votes": 46,
       "synthetic": true,
-      "data_label": "sample data"
+      "data_label": "synthetic fixture"
     }
   ],
   "trends": [

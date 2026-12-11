@@ -1,11 +1,13 @@
 {
   "id": "ex01",
-  "data_label": "sample data",
+  "data_label": "synthetic fixture",
   "game_id": "g01",
   "persona_id": "p01",
   "agents": {
     "intake": {
       "intent": "strategy",
+      "title": "Mosslight Harbor restoration strategy",
+      "summary": "Introduce Mosslight Harbor to cozy-game players through restoration and exploration content.",
       "goal": "Introduce Mosslight Harbor to cozy-game players through restoration and exploration content.",
       "platform": "youtube",
       "priority": "medium",
@@ -15,9 +17,9 @@
       "clarification_question": ""
     },
     "research": {
-      "summary": "Sample posts value visible progress on a skiff and old dock, while another asks for clearer guidance about resident favors. One sample post describes short-session progress. The trend fixture includes a harbor-workshop restoration title and a before-and-after pier title.",
+      "summary": "Synthetic fixture posts value visible progress on a skiff and old dock, while another asks for clearer guidance about resident favors. One synthetic fixture post describes short-session progress. The trend fixture includes a harbor-workshop restoration title and a before-and-after pier title.",
       "evidence_ids": ["g01_cp01", "g01_cp12", "g01_cp25", "g01_t01", "g01_t08"],
-      "limitations": "All records are synthetic sample data, not live public research."
+      "limitations": "Synthetic fixture only; not live public research."
     },
     "persona": {
       "persona_id": "p01",
@@ -35,9 +37,9 @@
     },
     "writer": {
       "video_concepts": [
-        {"title":"One Skiff, One Small Harbor Makeover","format":"YouTube video","platform":"youtube","persona_id":"p01","hook":"A weatherworn boat is one small project. Here is what changes when we restore it.","outline":["Show the skiff before repairs","Walk through the repair","Compare the finished boat and dock","Ask viewers what they would restore"],"scores":{"audience_fit":0.91,"trend_fit":0.86,"originality":0.78},"reasons":["A sample post mentions progress on a blue skiff repair (g01_cp01).","The trend fixture includes a harbor-workshop restoration title (g01_t01)."],"evidence":"ok"},
+        {"title":"One Skiff, One Small Harbor Makeover","format":"YouTube video","platform":"youtube","persona_id":"p01","hook":"A weatherworn boat is one small project. Here is what changes when we restore it.","outline":["Show the skiff before repairs","Walk through the repair","Compare the finished boat and dock","Ask viewers what they would restore"],"scores":{"audience_fit":0.91,"trend_fit":0.86,"originality":0.78},"reasons":["A synthetic fixture post mentions progress on a blue skiff repair (g01_cp01).","The trend fixture includes a harbor-workshop restoration title (g01_t01)."],"evidence":"ok"},
         {"title":"A Quiet Walk Around the Tide Pools","format":"YouTube exploration video","platform":"youtube","persona_id":"p01","hook":"No checklist today; just a slow look along Mosslight Harbor's tidepool coast.","outline":["Set the shoreline scene","Explore at an unhurried pace","Pause on a small environmental detail","Invite viewers to name a favorite place to wander"],"scores":{"audience_fit":0.89,"trend_fit":0.82,"originality":0.76},"reasons":["The game catalog describes a changing tidepool coast (g01).","The trend fixture includes a quiet tidepool walk title (g01_t02)."],"evidence":"ok"},
-        {"title":"A Resident Favor, Start to Finish","format":"YouTube video","platform":"youtube","persona_id":"p01","hook":"Follow one harbor favor from the first request to its finished result.","outline":["Introduce the favor without spoilers","Show the steps","Share the result","Ask which resident viewers would help next"],"scores":{"audience_fit":0.84,"trend_fit":0.80,"originality":0.81},"reasons":["The game catalog describes relationships through small favors (g01).","A sample trend item covers a resident favor from start to finish (g01_t07)."],"evidence":"ok"}
+        {"title":"A Resident Favor, Start to Finish","format":"YouTube video","platform":"youtube","persona_id":"p01","hook":"Follow one harbor favor from the first request to its finished result.","outline":["Introduce the favor without spoilers","Show the steps","Share the result","Ask which resident viewers would help next"],"scores":{"audience_fit":0.84,"trend_fit":0.80,"originality":0.81},"reasons":["The game catalog describes relationships through small favors (g01).","A synthetic fixture trend item covers a resident favor from start to finish (g01_t07)."],"evidence":"ok"}
       ],
       "short_form_scripts": [
         "Before and after: show the old dock, the repair in progress and the finished view. Ask which detail viewers noticed first.",

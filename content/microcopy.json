@@ -23,7 +23,7 @@
   },
   "buttons": {
     "create_strategy":"Create a strategy",
-    "explore_sample":"Explore a sample strategy",
+    "explore_sample":"Explore a synthetic fixture",
     "review_request":"Review my request",
     "answer_continue":"Answer and continue",
     "view_step":"View current step",
@@ -53,7 +53,7 @@
     "evidence_low":"This idea relies partly on broad genre guidance. Review it carefully.",
     "critic_revision":"The Critic found issues. The Writer can revise up to two times.",
     "human_approval":"Nothing is exported or scheduled until you approve it.",
-    "sample_data":"This example uses fictional sample records, not live community data.",
+    "sample_data":"Synthetic fixture — fictional test records, not live community data.",
     "public_data":"Research is limited to public sources that permit access."
   },
   "form_examples": {
@@ -100,7 +100,7 @@
     {"question":"What does GameWiseMatch research?","answer":"Public pages and discussions that permit access. It respects robots.txt and source rules and does not bypass login barriers or rate limits."},
     {"question":"What if there is not enough research?","answer":"The result labels the limitation and switches to a clearly marked low-data fallback using genre guidance. It does not present that guidance as community findings."},
     {"question":"Are the personas real people?","answer":"No. Personas are audience patterns, not identities or profiles of specific people."},
-    {"question":"Are the example games and posts real?","answer":"No. Product examples use fictional games, studios, creators and synthetic sample records, labeled in their data fields."},
+    {"question":"Are the example games and posts real?","answer":"No. Product examples use fictional games, studios, creators and synthetic fixtures. They are for tests and clearly labeled demos, never live research."},
     {"question":"Is the generated content written by AI?","answer":"Yes. AI-generated content is identified, and your team should review it before use."},
     {"question":"Can content be exported without approval?","answer":"No. Export and scheduling remain unavailable until a person approves the content."},
     {"question":"What does the Critic Agent check?","answer":"Clarity, persona fit, data grounding and originality. If it finds issues, it sends revision notes back to the Writer."},
@@ -109,8 +109,8 @@
     {"question":"What personal data does the research use?","answer":"The research does not collect or analyze personal data from public community posts. Account details for sign-in are handled separately by the authentication service."}
   ],
   "pricing": [
-    {"id":"starter","price_usd_monthly":0,"runs_per_month":3,"accounts":1,"features":["All six workflow stages","Synthetic sample catalog","Critic review","Approval required before export"]},
-    {"id":"solo","price_usd_monthly":19,"runs_per_month":20,"accounts":1,"features":["Saved strategies","Four-week calendars","Approved-content export","Access to available research fixtures"]},
+    {"id":"starter","price_usd_monthly":0,"runs_per_month":3,"accounts":1,"features":["All six workflow stages","Synthetic fixture catalog","Critic review","Approval required before export"]},
+    {"id":"solo","price_usd_monthly":19,"runs_per_month":20,"accounts":1,"features":["Saved strategies","Four-week calendars","Approved-content export","Source-aware research when authorized and available"]},
     {"id":"studio","price_usd_monthly":59,"runs_per_month":60,"accounts":5,"features":["Shared saved strategies","Approval queue","Team review","Approved-content export"]}
   ],
   "ethics_note":"GameWiseMatch uses public sources only when access is permitted, respects robots.txt and source rules, and does not bypass login barriers or rate limits. It does not collect or analyze personal data from public community posts. Account details used for sign-in are handled separately by the authentication service. Research limitations are shown clearly; low-data fallback is labeled. AI-generated content is identified. Nothing is exported or scheduled until a person approves it.",

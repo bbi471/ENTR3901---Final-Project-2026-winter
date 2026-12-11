@@ -1,10 +1,12 @@
 {
   "id": "ex05",
-  "data_label": "sample data",
+  "data_label": "synthetic fixture",
   "request_text": "Make it better on all platforms.",
   "agents": {
     "intake": {
       "intent": "strategy",
+      "title": "Clarify game-content request",
+      "summary": "The request does not identify a game or outcome; ask one question before research.",
       "goal": "",
       "platform": "multi",
       "priority": "medium",

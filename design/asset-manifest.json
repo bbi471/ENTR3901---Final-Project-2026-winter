@@ -406,7 +406,7 @@
     },
     {
       "path": "design/mockup-prompts.json#landing",
-      "alt": "GameWiseMatch landing page showing the hero, six-agent workflow and sample strategy.",
+      "alt": "GameWiseMatch landing page showing the hero, six-agent workflow and a synthetic fixture strategy.",
       "delivery": "mockup prompt",
       "source": "design/mockup-prompts.json"
     },
@@ -424,7 +424,7 @@
     },
     {
       "path": "design/mockup-prompts.json#dashboard",
-      "alt": "GameWiseMatch dashboard with a new-strategy action and sample strategy.",
+      "alt": "GameWiseMatch dashboard with a new-strategy action and synthetic fixture strategy.",
       "delivery": "mockup prompt",
       "source": "design/mockup-prompts.json"
     },

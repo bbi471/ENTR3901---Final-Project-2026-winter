@@ -1,12 +1,14 @@
 {
   "id": "ex02",
-  "data_label": "sample data",
+  "data_label": "synthetic fixture",
   "game_id": "g02",
   "persona_id": "p02",
   "revision": 0,
   "agents": {
     "intake": {
       "intent": "strategy",
+      "title": "Iron Orchard tactical breakdown",
+      "summary": "Explain crew and terrain choices for Iron Orchard players.",
       "goal": "Create tactical content that helps players understand crew and terrain choices.",
       "platform": "twitch",
       "priority": "high",
@@ -16,9 +18,9 @@
       "clarification_question": ""
     },
     "research": {
-      "summary": "Sample posts mention a gear redirect and ask for clearer terrain and crew-role explanations. A trend title focuses on a gear turn changing a mission.",
+      "summary": "Synthetic fixture posts mention a gear redirect and ask for clearer terrain and crew-role explanations. A trend title focuses on a gear turn changing a mission.",
       "evidence_ids": ["g02_cp01", "g02_cp06", "g02_cp07", "g02_t01"],
-      "limitations": "Synthetic sample records do not establish a universal best build or guaranteed result."
+      "limitations": "Synthetic fixture records do not establish a universal best build or guaranteed result."
     },
     "persona": {
       "persona_id": "p02",
@@ -36,9 +38,9 @@
     },
     "writer": {
       "video_concepts": [
-        {"title":"The Perfect Warden Build","format":"Twitch stream","platform":"twitch","persona_id":"p02","hook":"Use this one build to dominate every mission.","outline":["Show a crew setup","Play a mission","Call the setup unbeatable"],"scores":{"audience_fit":0.42,"trend_fit":0.75,"originality":0.31},"reasons":["A sample trend item focuses on a gear turn changing a mission (g02_t01)."],"evidence":"low"},
+        {"title":"The Perfect Warden Build","format":"Twitch stream","platform":"twitch","persona_id":"p02","hook":"Use this one build to dominate every mission.","outline":["Show a crew setup","Play a mission","Call the setup unbeatable"],"scores":{"audience_fit":0.42,"trend_fit":0.75,"originality":0.31},"reasons":["A synthetic fixture trend item focuses on a gear turn changing a mission (g02_t01)."],"evidence":"low"},
         {"title":"The Only Route You Need","format":"Twitch stream","platform":"twitch","persona_id":"p02","hook":"This route works for every map.","outline":["Show one route","Skip terrain explanation","Invite viewers to copy it"],"scores":{"audience_fit":0.34,"trend_fit":0.4,"originality":0.26},"reasons":["The game catalog describes missions on changing maps (g02)."],"evidence":"low"},
-        {"title":"We Win Every Mission","format":"Twitch stream","platform":"twitch","persona_id":"p02","hook":"Join a guaranteed win with no complicated planning.","outline":["Promise a win","Play without explaining choices","End with a victory call"],"scores":{"audience_fit":0.29,"trend_fit":0.32,"originality":0.22},"reasons":["A sample trend item covers a turn-by-turn terrain puzzle (g02_t08)."],"evidence":"low"}
+        {"title":"We Win Every Mission","format":"Twitch stream","platform":"twitch","persona_id":"p02","hook":"Join a guaranteed win with no complicated planning.","outline":["Promise a win","Play without explaining choices","End with a victory call"],"scores":{"audience_fit":0.29,"trend_fit":0.32,"originality":0.22},"reasons":["A synthetic fixture trend item covers a turn-by-turn terrain puzzle (g02_t08)."],"evidence":"low"}
       ],
       "short_form_scripts": [
         "Want to win every mission? Copy this setup. No need to think about the map.",
@@ -61,7 +63,7 @@
       "passed": false,
       "scores": {"clarity":4,"persona_fit":2,"data_grounding":1,"originality":3},
       "issues": ["Perfect, guaranteed and universal claims lack evidence.","The content dismisses terrain planning even though the game is built around changing maps.","The draft does not explain the reasoning Devon values."],
-      "revision_notes": ["Replace universal-win claims with an observable mission decision.","Explain the terrain or machinery choice and consequence.","Present alternatives as options, not a single best build.","Cite sample fixture IDs for factual claims."]
+      "revision_notes": ["Replace universal-win claims with an observable mission decision.","Explain the terrain or machinery choice and consequence.","Present alternatives as options, not a single best build.","Cite synthetic fixture IDs for factual claims."]
     }
   },
   "approval_status": "revision_required"

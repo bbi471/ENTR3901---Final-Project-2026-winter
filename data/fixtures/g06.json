@@ -1,6 +1,6 @@
 {
   "game_id": "g06",
-  "data_label": "sample data",
+  "data_label": "synthetic fixture",
   "community_posts": [
     {
       "id": "g06_cp01",
@@ -11,7 +11,7 @@
       "timestamp": "2026-11-18T18:00:00Z",
       "sentiment": "positive",
       "synthetic": true,
-      "data_label": "sample data"
+      "data_label": "synthetic fixture"
     },
     {
       "id": "g06_cp02",
@@ -22,7 +22,7 @@
       "timestamp": "2026-11-18T11:00:00Z",
       "sentiment": "neutral",
       "synthetic": true,
-      "data_label": "sample data"
+      "data_label": "synthetic fixture"
     },
     {
       "id": "g06_cp03",
@@ -33,7 +33,7 @@
       "timestamp": "2026-11-18T04:00:00Z",
       "sentiment": "negative",
       "synthetic": true,
-      "data_label": "sample data"
+      "data_label": "synthetic fixture"
     },
     {
       "id": "g06_cp04",
@@ -44,7 +44,7 @@
       "timestamp": "2026-11-17T21:00:00Z",
       "sentiment": "positive",
       "synthetic": true,
-      "data_label": "sample data"
+      "data_label": "synthetic fixture"
     },
     {
       "id": "g06_cp05",
@@ -55,7 +55,7 @@
       "timestamp": "2026-11-17T14:00:00Z",
       "sentiment": "neutral",
       "synthetic": true,
-      "data_label": "sample data"
+      "data_label": "synthetic fixture"
     },
     {
       "id": "g06_cp06",
@@ -66,7 +66,7 @@
       "timestamp": "2026-11-17T07:00:00Z",
       "sentiment": "negative",
       "synthetic": true,
-      "data_label": "sample data"
+      "data_label": "synthetic fixture"
     },
     {
       "id": "g06_cp07",
@@ -77,7 +77,7 @@
       "timestamp": "2026-11-17T00:00:00Z",
       "sentiment": "positive",
       "synthetic": true,
-      "data_label": "sample data"
+      "data_label": "synthetic fixture"
     },
     {
       "id": "g06_cp08",
@@ -88,7 +88,7 @@
       "timestamp": "2026-11-16T17:00:00Z",
       "sentiment": "neutral",
       "synthetic": true,
-      "data_label": "sample data"
+      "data_label": "synthetic fixture"
     },
     {
       "id": "g06_cp09",
@@ -99,7 +99,7 @@
       "timestamp": "2026-11-16T10:00:00Z",
       "sentiment": "negative",
       "synthetic": true,
-      "data_label": "sample data"
+      "data_label": "synthetic fixture"
     },
     {
       "id": "g06_cp10",
@@ -110,7 +110,7 @@
       "timestamp": "2026-11-16T03:00:00Z",
       "sentiment": "positive",
       "synthetic": true,
-      "data_label": "sample data"
+      "data_label": "synthetic fixture"
     },
     {
       "id": "g06_cp11",
@@ -121,7 +121,7 @@
       "timestamp": "2026-11-15T20:00:00Z",
       "sentiment": "neutral",
       "synthetic": true,
-      "data_label": "sample data"
+      "data_label": "synthetic fixture"
     },
     {
       "id": "g06_cp12",
@@ -132,7 +132,7 @@
       "timestamp": "2026-11-15T13:00:00Z",
       "sentiment": "negative",
       "synthetic": true,
-      "data_label": "sample data"
+      "data_label": "synthetic fixture"
     },
     {
       "id": "g06_cp13",
@@ -143,7 +143,7 @@
       "timestamp": "2026-11-15T06:00:00Z",
       "sentiment": "positive",
       "synthetic": true,
-      "data_label": "sample data"
+      "data_label": "synthetic fixture"
     },
     {
       "id": "g06_cp14",
@@ -154,7 +154,7 @@
       "timestamp": "2026-11-14T23:00:00Z",
       "sentiment": "neutral",
       "synthetic": true,
-      "data_label": "sample data"
+      "data_label": "synthetic fixture"
     },
     {
       "id": "g06_cp15",
@@ -165,7 +165,7 @@
       "timestamp": "2026-11-14T16:00:00Z",
       "sentiment": "negative",
       "synthetic": true,
-      "data_label": "sample data"
+      "data_label": "synthetic fixture"
     },
     {
       "id": "g06_cp16",
@@ -176,7 +176,7 @@
       "timestamp": "2026-11-14T09:00:00Z",
       "sentiment": "positive",
       "synthetic": true,
-      "data_label": "sample data"
+      "data_label": "synthetic fixture"
     },
     {
       "id": "g06_cp17",
@@ -187,7 +187,7 @@
       "timestamp": "2026-11-14T02:00:00Z",
       "sentiment": "neutral",
       "synthetic": true,
-      "data_label": "sample data"
+      "data_label": "synthetic fixture"
     },
     {
       "id": "g06_cp18",
@@ -198,7 +198,7 @@
       "timestamp": "2026-11-13T19:00:00Z",
       "sentiment": "negative",
       "synthetic": true,
-      "data_label": "sample data"
+      "data_label": "synthetic fixture"
     },
     {
       "id": "g06_cp19",
@@ -209,7 +209,7 @@
       "timestamp": "2026-11-13T12:00:00Z",
       "sentiment": "positive",
       "synthetic": true,
-      "data_label": "sample data"
+      "data_label": "synthetic fixture"
     },
     {
       "id": "g06_cp20",
@@ -220,7 +220,7 @@
       "timestamp": "2026-11-13T05:00:00Z",
       "sentiment": "neutral",
       "synthetic": true,
-      "data_label": "sample data"
+      "data_label": "synthetic fixture"
     },
     {
       "id": "g06_cp21",
@@ -231,7 +231,7 @@
       "timestamp": "2026-11-12T22:00:00Z",
       "sentiment": "negative",
       "synthetic": true,
-      "data_label": "sample data"
+      "data_label": "synthetic fixture"
     },
     {
       "id": "g06_cp22",
@@ -242,7 +242,7 @@
       "timestamp": "2026-11-12T15:00:00Z",
       "sentiment": "positive",
       "synthetic": true,
-      "data_label": "sample data"
+      "data_label": "synthetic fixture"
     },
     {
       "id": "g06_cp23",
@@ -253,7 +253,7 @@
       "timestamp": "2026-11-12T08:00:00Z",
       "sentiment": "neutral",
       "synthetic": true,
-      "data_label": "sample data"
+      "data_label": "synthetic fixture"
     },
     {
       "id": "g06_cp24",
@@ -264,7 +264,7 @@
       "timestamp": "2026-11-12T01:00:00Z",
       "sentiment": "negative",
       "synthetic": true,
-      "data_label": "sample data"
+      "data_label": "synthetic fixture"
     },
     {
       "id": "g06_cp25",
@@ -275,7 +275,7 @@
       "timestamp": "2026-11-11T18:00:00Z",
       "sentiment": "positive",
       "synthetic": true,
-      "data_label": "sample data"
+      "data_label": "synthetic fixture"
     },
     {
       "id": "g06_cp26",
@@ -286,7 +286,7 @@
       "timestamp": "2026-11-11T11:00:00Z",
       "sentiment": "neutral",
       "synthetic": true,
-      "data_label": "sample data"
+      "data_label": "synthetic fixture"
     },
     {
       "id": "g06_cp27",
@@ -297,7 +297,7 @@
       "timestamp": "2026-11-11T04:00:00Z",
       "sentiment": "negative",
       "synthetic": true,
-      "data_label": "sample data"
+      "data_label": "synthetic fixture"
     },
     {
       "id": "g06_cp28",
@@ -308,7 +308,7 @@
       "timestamp": "2026-11-10T21:00:00Z",
       "sentiment": "positive",
       "synthetic": true,
-      "data_label": "sample data"
+      "data_label": "synthetic fixture"
     },
     {
       "id": "g06_cp29",
@@ -319,7 +319,7 @@
       "timestamp": "2026-11-10T14:00:00Z",
       "sentiment": "neutral",
       "synthetic": true,
-      "data_label": "sample data"
+      "data_label": "synthetic fixture"
     },
     {
       "id": "g06_cp30",
@@ -330,7 +330,7 @@
       "timestamp": "2026-11-10T07:00:00Z",
       "sentiment": "negative",
       "synthetic": true,
-      "data_label": "sample data"
+      "data_label": "synthetic fixture"
     }
   ],
   "reviews": [
@@ -342,7 +342,7 @@
       "review_text": "The rainy-day seed deck makes the game memorable.",
       "helpful_votes": 4,
       "synthetic": true,
-      "data_label": "sample data"
+      "data_label": "synthetic fixture"
     },
     {
       "id": "g06_r02",
@@ -352,7 +352,7 @@
       "review_text": "I enjoy how the game handles greenhouse wagon.",
       "helpful_votes": 7,
       "synthetic": true,
-      "data_label": "sample data"
+      "data_label": "synthetic fixture"
     },
     {
       "id": "g06_r03",
@@ -362,7 +362,7 @@
       "review_text": "Good ideas, though weather charm could be clearer.",
       "helpful_votes": 10,
       "synthetic": true,
-      "data_label": "sample data"
+      "data_label": "synthetic fixture"
     },
     {
       "id": "g06_r04",
@@ -372,7 +372,7 @@
       "review_text": "A satisfying experience centered on plant or travel choice.",
       "helpful_votes": 13,
       "synthetic": true,
-      "data_label": "sample data"
+      "data_label": "synthetic fixture"
     },
     {
       "id": "g06_r05",
@@ -382,7 +382,7 @@
       "review_text": "I wanted more guidance around seed and tool cards.",
       "helpful_votes": 16,
       "synthetic": true,
-      "data_label": "sample data"
+      "data_label": "synthetic fixture"
     },
     {
       "id": "g06_r06",
@@ -392,7 +392,7 @@
       "review_text": "The harvest sharing gave me a reason to return.",
       "helpful_votes": 19,
       "synthetic": true,
-      "data_label": "sample data"
+      "data_label": "synthetic fixture"
     },
     {
       "id": "g06_r07",
@@ -402,7 +402,7 @@
       "review_text": "A pleasant game with thoughtful garden layout.",
       "helpful_votes": 22,
       "synthetic": true,
-      "data_label": "sample data"
+      "data_label": "synthetic fixture"
     },
     {
       "id": "g06_r08",
@@ -412,7 +412,7 @@
       "review_text": "I found changing route difficult to follow.",
       "helpful_votes": 25,
       "synthetic": true,
-      "data_label": "sample data"
+      "data_label": "synthetic fixture"
     },
     {
       "id": "g06_r09",
@@ -422,7 +422,7 @@
       "review_text": "The game makes first garden trip feel rewarding.",
       "helpful_votes": 28,
       "synthetic": true,
-      "data_label": "sample data"
+      "data_label": "synthetic fixture"
     },
     {
       "id": "g06_r10",
@@ -432,7 +432,7 @@
       "review_text": "A strong setting and enjoyable card combination.",
       "helpful_votes": 31,
       "synthetic": true,
-      "data_label": "sample data"
+      "data_label": "synthetic fixture"
     },
     {
       "id": "g06_r11",
@@ -442,7 +442,7 @@
       "review_text": "I would not recommend it because rainy-day seed deck confused me.",
       "helpful_votes": 34,
       "synthetic": true,
-      "data_label": "sample data"
+      "data_label": "synthetic fixture"
     },
     {
       "id": "g06_r12",
@@ -452,7 +452,7 @@
       "review_text": "The greenhouse wagon is a highlight for me.",
       "helpful_votes": 37,
       "synthetic": true,
-      "data_label": "sample data"
+      "data_label": "synthetic fixture"
     },
     {
       "id": "g06_r13",
@@ -462,7 +462,7 @@
       "review_text": "There is room to improve weather charm, but I enjoyed it.",
       "helpful_votes": 40,
       "synthetic": true,
-      "data_label": "sample data"
+      "data_label": "synthetic fixture"
     },
     {
       "id": "g06_r14",
@@ -472,7 +472,7 @@
       "review_text": "I liked the pace and the plant or travel choice.",
       "helpful_votes": 43,
       "synthetic": true,
-      "data_label": "sample data"
+      "data_label": "synthetic fixture"
     },
     {
       "id": "g06_r15",
@@ -482,7 +482,7 @@
       "review_text": "A good fit if you enjoy seed and tool cards.",
       "helpful_votes": 46,
       "synthetic": true,
-      "data_label": "sample data"
+      "data_label": "synthetic fixture"
     }
   ],
   "trends": [

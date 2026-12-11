@@ -1,0 +1,212 @@
+{
+  "data_label": "synthetic fixture",
+  "synthetic": true,
+  "version": 1,
+  "type_groups": [
+    {
+      "id": "action-combat",
+      "label": "Action and combat",
+      "child_types": ["action", "first-person shooter", "third-person shooter", "battle royale", "MOBA", "fighting", "soulslike"]
+    },
+    {
+      "id": "adventure-story",
+      "label": "Adventure and story",
+      "child_types": ["adventure", "RPG", "JRPG", "visual novel", "narrative exploration", "horror"]
+    },
+    {
+      "id": "exploration-progression",
+      "label": "Exploration and progression",
+      "child_types": ["roguelike", "metroidvania", "platformer", "survival-crafting", "open-world sandbox", "farming/life sim", "deckbuilder", "idle/incremental"]
+    },
+    {
+      "id": "strategy-management",
+      "label": "Strategy and management",
+      "child_types": ["real-time strategy", "4X", "turn-based tactics", "city builder"]
+    },
+    {
+      "id": "competition-social",
+      "label": "Competition and social",
+      "child_types": ["racing", "sports", "rhythm", "party/co-op", "MMO"]
+    },
+    {
+      "id": "puzzle-immersive",
+      "label": "Puzzle and immersive",
+      "child_types": ["puzzle", "VR"]
+    }
+  ],
+  "game_ids": [
+    "g01", "g02", "g03", "g04", "g05", "g06", "g07", "g08",
+    "g09", "g10", "g11", "g12", "g13", "g14", "g15", "g16",
+    "g17", "g18", "g19", "g20", "g21", "g22", "g23", "g24",
+    "g25", "g26", "g27", "g28", "g29", "g30", "g31", "g32",
+    "g33", "g34", "g35", "g36", "g37", "g38", "g39", "g40",
+    "g41", "g42", "g43", "g44", "g45", "g46", "g47", "g48"
+  ],
+  "filter_facets": [
+    {
+      "id": "primary_type",
+      "label": "Primary type",
+      "allowed_values": ["action", "adventure", "RPG", "JRPG", "roguelike", "soulslike", "metroidvania", "platformer", "first-person shooter", "third-person shooter", "battle royale", "MOBA", "real-time strategy", "4X", "turn-based tactics", "city builder", "survival-crafting", "open-world sandbox", "farming/life sim", "racing", "sports", "fighting", "rhythm", "puzzle", "horror", "visual novel", "deckbuilder", "party/co-op", "idle/incremental", "MMO", "VR", "narrative exploration"]
+    },
+    {
+      "id": "secondary_types",
+      "label": "Secondary types",
+      "allowed_values": ["action", "adventure", "RPG", "JRPG", "roguelike", "soulslike", "metroidvania", "platformer", "first-person shooter", "third-person shooter", "battle royale", "MOBA", "real-time strategy", "4X", "turn-based tactics", "city builder", "survival-crafting", "open-world sandbox", "farming/life sim", "racing", "sports", "fighting", "rhythm", "puzzle", "horror", "visual novel", "deckbuilder", "party/co-op", "idle/incremental", "MMO", "VR", "narrative exploration"]
+    },
+    {
+      "id": "platforms",
+      "label": "Platform",
+      "allowed_values": ["PC", "Console", "Handheld PC", "Mobile", "VR headset"]
+    },
+    {
+      "id": "modes",
+      "label": "Mode",
+      "allowed_values": ["single-player", "co-op", "PvP", "MMO"]
+    },
+    {
+      "id": "player_count",
+      "label": "Player count",
+      "allowed_values": ["1", "1–4", "2–16", "1–16", "Massive"]
+    },
+    {
+      "id": "art_style",
+      "label": "Art style",
+      "allowed_values": ["pixel art", "hand-drawn", "low-poly 3D", "stylized 3D", "cel-shaded", "realistic 3D", "isometric illustration", "abstract geometric", "voxel art"]
+    },
+    {
+      "id": "price_tier",
+      "label": "Price tier",
+      "allowed_values": ["free", "budget", "standard", "premium"]
+    },
+    {
+      "id": "age_rating",
+      "label": "Age rating",
+      "allowed_values": ["E", "E10+", "T", "M"]
+    },
+    {
+      "id": "release_year",
+      "label": "Release year",
+      "allowed_values": [2021, 2022, 2023, 2024, 2025, 2026]
+    },
+    {
+      "id": "release_decade",
+      "label": "Release decade",
+      "allowed_values": ["2020s"]
+    },
+    {
+      "id": "playtime_hours",
+      "label": "Playtime",
+      "allowed_values": {
+        "type": "number_range",
+        "minimum": 0,
+        "maximum": 100,
+        "operators": ["between", "at_least", "at_most"]
+      }
+    },
+    {
+      "id": "user_rating",
+      "label": "Catalog rating",
+      "allowed_values": {
+        "type": "number_range",
+        "minimum": 0,
+        "maximum": 10,
+        "operators": ["at_least", "at_most", "between"]
+      }
+    },
+    {
+      "id": "rating_count",
+      "label": "Rating count",
+      "allowed_values": {
+        "type": "integer_range",
+        "minimum": 0,
+        "maximum": 10000,
+        "operators": ["at_least", "at_most", "between"]
+      }
+    },
+    {
+      "id": "price",
+      "label": "Price",
+      "allowed_values": {
+        "type": "number_range",
+        "minimum": 0,
+        "maximum": 100,
+        "currency": "USD",
+        "operators": ["at_most", "between"]
+      }
+    },
+    {
+      "id": "languages",
+      "label": "Language",
+      "allowed_values": ["English", "French", "Spanish", "German", "Japanese", "Korean", "Portuguese", "Chinese (Simplified)"]
+    },
+    {
+      "id": "accessibility_features",
+      "label": "Accessibility features",
+      "allowed_values": ["subtitles", "captions", "remappable controls", "colorblind modes", "adjustable difficulty", "screen reader support", "high contrast UI", "hold/toggle options", "assist mode", "reduce motion", "text scaling", "audio cues"]
+    },
+    {
+      "id": "monetization",
+      "label": "Monetization",
+      "allowed_values": ["premium", "free-to-play", "subscription"]
+    },
+    {
+      "id": "genre_match",
+      "label": "Combine selected types",
+      "allowed_values": ["AND", "OR"]
+    },
+    {
+      "id": "genres",
+      "label": "Legacy genre labels",
+      "allowed_values": { "source": "game_catalog.genres" }
+    },
+    {
+      "id": "developers",
+      "label": "Developer",
+      "allowed_values": { "source": "game_catalog.developers" }
+    },
+    {
+      "id": "game_id",
+      "label": "Game",
+      "allowed_values": { "source": "game_ids" }
+    },
+    {
+      "id": "feedback_category",
+      "label": "Feedback category",
+      "allowed_values": ["comment", "question", "suggestion", "complaint", "critic"]
+    },
+    {
+      "id": "sentiment",
+      "label": "Sentiment",
+      "allowed_values": ["positive", "neutral", "negative", "mixed"]
+    },
+    {
+      "id": "topic",
+      "label": "Feedback topic",
+      "allowed_values": ["gameplay", "performance", "pricing", "story", "multiplayer", "accessibility", "content", "community"]
+    },
+    {
+      "id": "feedback_platform",
+      "label": "Feedback platform",
+      "allowed_values": ["PC", "Console", "Handheld PC", "Mobile", "VR headset"]
+    },
+    {
+      "id": "feedback_date",
+      "label": "Feedback date",
+      "allowed_values": {
+        "type": "ISO-8601 date range",
+        "source": "feedback.json timestamp",
+        "operators": ["between", "after", "before"]
+      }
+    },
+    {
+      "id": "helpful_votes",
+      "label": "Helpful votes",
+      "allowed_values": {
+        "type": "integer_range",
+        "minimum": 0,
+        "maximum": 1000,
+        "operators": ["at_least", "at_most", "between"]
+      }
+    }
+  ]
+}

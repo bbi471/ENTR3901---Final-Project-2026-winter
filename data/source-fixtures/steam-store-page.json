@@ -1,0 +1,42 @@
+{
+  "fixture_label": "synthetic fixture",
+  "synthetic": true,
+  "not_live_data": true,
+  "source": "Steam public store product data shape",
+  "fetched_at": null,
+  "purpose": "Tests and explicitly labeled demo fallback only",
+  "response": {
+    "730001": {
+      "success": true,
+      "data": {
+        "type": "game",
+        "name": "Mosslight Harbor",
+        "steam_appid": 730001,
+        "short_description": "Restore a weatherworn harbor and help a small coastal community find its rhythm again.",
+        "developers": ["Bracken Bell Studio"],
+        "publishers": ["Bracken Bell Studio"],
+        "platforms": {
+          "windows": true,
+          "mac": false,
+          "linux": false
+        },
+        "genres": [
+          { "id": "1", "description": "Adventure" },
+          { "id": "2", "description": "Casual" }
+        ],
+        "release_date": {
+          "coming_soon": false,
+          "date": "May 16, 2024"
+        },
+        "price_overview": {
+          "currency": "USD",
+          "initial": 1499,
+          "final": 1499,
+          "discount_percent": 0,
+          "initial_formatted": "$14.99",
+          "final_formatted": "$14.99"
+        }
+      }
+    }
+  }
+}

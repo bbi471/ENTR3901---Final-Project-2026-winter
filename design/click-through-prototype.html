@@ -1,0 +1,606 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f9fc">
+  <title>GameWiseMatch — click-through prototype</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --canvas: #f7f9fc;
+      --surface: #fff;
+      --ink: #102a43;
+      --muted: #52606d;
+      --teal: #006d77;
+      --teal-soft: #e2f4f2;
+      --gold: #f6c453;
+      --coral: #a33b20;
+      --line: #dce5eb;
+      --shadow: 0 18px 48px rgb(16 42 67 / 9%);
+      font-family: "Atkinson Hyperlegible", "Segoe UI", sans-serif;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--canvas); color: var(--ink); }
+    button, input, select { font: inherit; }
+    a { color: var(--teal); }
+    .shell { min-height: 100vh; display: grid; grid-template-columns: 252px 1fr; }
+    aside { padding: 26px 18px; background: #102a43; color: #f7f9fc; display: flex; flex-direction: column; gap: 24px; }
+    .brand img { width: 194px; max-width: 100%; filter: brightness(0) invert(1); }
+    .prototype-label { border-radius: 999px; padding: 7px 10px; background: #254760; color: #d5f7f2; font-size: 12px; font-weight: 700; width: fit-content; }
+    aside label { display: block; margin-bottom: 8px; color: #c2d0dc; font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: .08em; }
+    aside select { width: 100%; padding: 11px 12px; border: 1px solid #557087; border-radius: 10px; background: #1b3550; color: white; }
+    .flow-links { display: grid; gap: 10px; }
+    .flow-links a { color: #f7f9fc; text-decoration: none; padding: 9px 10px; border-radius: 9px; background: #1b3550; font-size: 13px; }
+    .flow-links a:hover, .flow-links a:focus-visible { background: #31536a; outline: 2px solid var(--gold); }
+    .side-note { margin-top: auto; color: #c2d0dc; font-size: 12px; line-height: 1.6; }
+    main { min-width: 0; padding: 24px clamp(18px, 4vw, 58px) 48px; }
+    .topbar { display: flex; align-items: center; justify-content: space-between; gap: 16px; max-width: 1080px; margin: 0 auto 34px; }
+    .topbar .crumb { color: var(--muted); font-size: 13px; }
+    .topbar a { font-weight: 700; text-decoration: none; }
+    #screen { max-width: 1080px; margin: auto; }
+    .eyebrow { color: var(--teal); font-size: 12px; font-weight: 800; letter-spacing: .1em; text-transform: uppercase; }
+    h1, h2, h3 { font-family: Manrope, "Segoe UI", sans-serif; letter-spacing: -.035em; }
+    h1 { font-size: clamp(32px, 5vw, 52px); line-height: 1.08; margin: 12px 0; max-width: 780px; }
+    h2 { font-size: 22px; margin: 0 0 12px; }
+    h3 { font-size: 17px; margin: 0 0 8px; }
+    .lede { max-width: 720px; color: var(--muted); font-size: 17px; line-height: 1.65; }
+    .screen-head { margin: 0 0 26px; }
+    .layout { display: grid; grid-template-columns: minmax(0, 1.35fr) minmax(260px, .75fr); gap: 22px; align-items: start; }
+    .stack { display: grid; gap: 16px; }
+    .card { padding: 22px; background: var(--surface); border-radius: 16px; box-shadow: var(--shadow); }
+    .card.soft { background: #edf4f7; box-shadow: none; }
+    .card.teal { background: var(--teal-soft); box-shadow: none; }
+    .card p, .card li { color: var(--muted); line-height: 1.6; }
+    .card p:last-child { margin-bottom: 0; }
+    .row { display: flex; gap: 12px; flex-wrap: wrap; align-items: center; }
+    .actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 20px; }
+    .button { display: inline-flex; align-items: center; justify-content: center; min-height: 44px; padding: 10px 15px; border: 0; border-radius: 10px; background: var(--teal); color: white; text-decoration: none; font-weight: 750; cursor: pointer; }
+    .button.secondary { color: var(--teal); background: white; box-shadow: inset 0 0 0 1px #bdd4d8; }
+    .button.dark { background: var(--ink); }
+    .button:hover { filter: brightness(.94); }
+    :focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; }
+    .badge { display: inline-flex; align-items: center; border-radius: 999px; padding: 6px 10px; background: #fff2cc; color: #62480a; font-size: 12px; font-weight: 800; }
+    .badge.live { background: #def5e9; color: #155734; }
+    .badge.error { background: #ffe4dc; color: #792d1c; }
+    .agent-grid, .branch-grid, .stats { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+    .score-row { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; margin-top: 15px; }
+    .score { padding: 10px; border-radius: 9px; background: #edf4f7; }
+    .score strong { display: block; font-size: 19px; }
+    .score small { color: var(--muted); line-height: 1.4; }
+    .agent { display: flex; align-items: center; gap: 10px; padding: 12px; border-radius: 12px; background: #f2f6f8; font-weight: 700; }
+    .agent img { width: 34px; height: 34px; }
+    .branch { display: block; padding: 15px; border-radius: 12px; background: #f2f6f8; color: var(--ink); text-decoration: none; }
+    .branch:hover { background: #e7eff3; }
+    .branch strong { display: block; margin-bottom: 5px; }
+    .branch span { color: var(--muted); font-size: 13px; line-height: 1.45; }
+    .field { display: grid; gap: 6px; margin: 14px 0; }
+    .field label { font-size: 13px; font-weight: 750; }
+    .field input, .field select, .field textarea { width: 100%; padding: 12px; border: 1px solid var(--line); border-radius: 9px; color: var(--ink); background: #fbfcfd; }
+    .field small { color: var(--muted); line-height: 1.5; }
+    .checkline { display: flex; gap: 9px; align-items: flex-start; margin: 14px 0; color: var(--muted); font-size: 14px; line-height: 1.5; }
+    .checkline input { margin-top: 4px; }
+    .list { margin: 10px 0 0; padding-left: 20px; }
+    .list li + li { margin-top: 6px; }
+    .steps { display: grid; gap: 10px; }
+    .step { display: flex; gap: 12px; align-items: flex-start; padding: 12px; background: #f2f6f8; border-radius: 10px; }
+    .step b { display: block; }
+    .step small { display: block; margin-top: 3px; color: var(--muted); line-height: 1.45; }
+    .dot { width: 10px; height: 10px; margin-top: 5px; flex: none; border-radius: 50%; background: var(--teal); }
+    .dot.wait { background: #aab8c2; }
+    .dot.warn { background: var(--coral); }
+    .table { width: 100%; border-collapse: collapse; }
+    .table td { padding: 11px 8px; border-bottom: 1px solid var(--line); color: var(--muted); vertical-align: top; }
+    .table td:first-child { color: var(--ink); font-weight: 700; }
+    .table tr:last-child td { border-bottom: 0; }
+    .notice { padding: 13px 15px; border-left: 4px solid var(--gold); background: #fff8e4; border-radius: 8px; color: #4a3b17; line-height: 1.55; }
+    .error-copy { color: var(--coral) !important; }
+    footer { max-width: 1080px; margin: 38px auto 0; padding-top: 20px; border-top: 1px solid var(--line); color: var(--muted); font-size: 12px; line-height: 1.6; }
+    @media (max-width: 820px) {
+      .shell { grid-template-columns: 1fr; }
+      aside { padding: 14px 18px; display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+      .brand { grid-column: 1; align-self: center; }
+      .brand img { width: 170px; }
+      .prototype-label { grid-column: 2; justify-self: end; }
+      aside .picker { grid-column: 1 / -1; }
+      .flow-links { grid-column: 1 / -1; grid-template-columns: repeat(2, 1fr); }
+      .side-note { display: none; }
+      main { padding-top: 20px; }
+      .agent-grid, .branch-grid, .stats { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+    @media (max-width: 560px) {
+      .layout { grid-template-columns: 1fr; }
+      .agent-grid, .branch-grid, .stats { grid-template-columns: 1fr; }
+      .topbar { margin-bottom: 24px; }
+      .card { padding: 18px; }
+      .flow-links { grid-template-columns: 1fr 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <div class="shell">
+    <aside aria-label="Prototype navigation">
+      <a class="brand" href="#landing" aria-label="GameWiseMatch home"><img src="../public/brand/logo.svg" alt="GameWiseMatch"></a>
+      <span class="prototype-label">CLICK-THROUGH PROTOTYPE</span>
+      <div class="picker">
+        <label for="screen-picker">Choose a screen</label>
+        <select id="screen-picker" aria-label="Choose a screen"></select>
+      </div>
+      <nav class="flow-links" aria-label="Start a user journey">
+        <a href="#landing">First-time user</a>
+        <a href="#sign-in">Returning user</a>
+        <a href="#source-failed">Failed source</a>
+        <a href="#vague-request">Vague request</a>
+        <a href="#game-discovery">Game discovery</a>
+        <a href="#insights">Insights dashboard</a>
+        <a href="#feedback-dashboard">Feedback review</a>
+        <a href="#signup-states">Sign-up states</a>
+      </nav>
+      <p class="side-note">Design-only demonstration. All displayed game, account, and source records are synthetic fixtures. No credentials are submitted and no external source is fetched.</p>
+    </aside>
+    <main>
+      <div class="topbar">
+        <span class="crumb">GameWiseMatch <span aria-hidden="true">/</span> <span id="current-route">Landing</span></span>
+        <a href="#help">Help &amp; data policy</a>
+      </div>
+      <section id="screen" aria-live="polite" tabindex="-1"></section>
+      <footer>
+        <strong>Prototype, not a live service.</strong> The account, email, OAuth, API fetch, scraping, persistence, approval enforcement, export, and deployment behaviors require developer-side implementation. Fixtures are never live data.
+      </footer>
+    </main>
+  </div>
+  <script>
+    const views = {
+      landing: {
+        label: "Landing",
+        eyebrow: "Strategy, with its sources in view",
+        title: "Find the right story for your game.",
+        intro: "Turn permitted public game and video signals into a strategy your team can inspect, refine, and approve before anything goes out.",
+        body: `<div class="layout"><div class="stack">
+          <div class="card"><span class="badge">Synthetic fixture · not live</span><h2 style="margin-top:16px">A clear plan starts with a clear question.</h2><p>For Mosslight Harbor, a fictional cozy adventure, start with one goal: introduce boat restoration to cozy-game players on YouTube. Every example here is invented for this prototype.</p><div class="actions"><a class="button" href="#sign-up">Create a strategy</a><a class="button secondary" href="#dashboard">Explore synthetic fixture</a></div></div>
+          <div class="card"><h2>Six visible steps. One human decision.</h2><div class="agent-grid">
+            <div class="agent"><img src="../public/agents/intake-agent.svg" alt=""><span>1 · Intake</span></div><div class="agent"><img src="../public/agents/research-agent.svg" alt=""><span>2 · Research</span></div><div class="agent"><img src="../public/agents/persona-agent.svg" alt=""><span>3 · Persona</span></div><div class="agent"><img src="../public/agents/strategy-agent.svg" alt=""><span>4 · Strategy</span></div><div class="agent"><img src="../public/agents/writer-agent.svg" alt=""><span>5 · Writer</span></div><div class="agent"><img src="../public/agents/critic-agent.svg" alt=""><span>6 · Critic</span></div>
+          </div><p>Review evidence, limitations, and revisions. Only a person can approve content for export.</p></div>
+          <div class="card"><h2>Five honest workflow branches</h2><div class="branch-grid">
+            <a class="branch" href="#progress"><strong>Research ready</strong><span>Continue with available source evidence.</span></a><a class="branch" href="#critic-revision"><strong>Critic revision</strong><span>Route weak claims back to Writer.</span></a><a class="branch" href="#low-data"><strong>Low data</strong><span>Keep genre guidance separate from findings.</span></a><a class="branch" href="#vague-request"><strong>Clarification</strong><span>Ask before guessing at a goal.</span></a><a class="branch" href="#source-failed"><strong>Source unavailable</strong><span>Report failure; never invent live findings.</span></a>
+          </div></div>
+        </div><div class="stack"><div class="card teal"><h2>Where this data comes from</h2><p>When connected, research uses public game metadata, public video metadata, and selected public store-page facts. Each finding shows its source and fetch time. We follow API terms and robots.txt, do not bypass access controls, and do not treat public metadata as proof of audience sentiment.</p><span class="badge">Synthetic fixture · not live</span></div>
+          <div class="card"><h2>Built for a small team</h2><p>Keep source facts, audience-pattern hypotheses, and human decisions in one reviewable workspace. GameWiseMatch supports your team’s judgment; it does not promise views or sales.</p><p><a href="#pricing">See proposed plans</a> · <a href="#help">Read the data policy</a></p></div></div></div>`
+      },
+      "sign-up": {
+        label: "Sign up", eyebrow: "Create an account", title: "Make your next content plan with purpose.",
+        intro: "Create a workspace to save strategies and review content with your team.",
+        body: `<div class="layout"><div class="card"><form onsubmit="location.hash='check-inbox';return false">
+          <div class="field"><label for="signup-name">Your name</label><input id="signup-name" autocomplete="name" placeholder="Alex Rivera"></div>
+          <div class="field"><label for="signup-email">Work email</label><input id="signup-email" type="email" autocomplete="email" placeholder="name@studio.example" required></div>
+          <div class="field"><label for="signup-password">Password</label><input id="signup-password" type="password" autocomplete="new-password" minlength="12" placeholder="Create a password" required><small>Use at least 12 characters. Avoid a password you use elsewhere.</small></div>
+          <label class="checkline"><input type="checkbox" required><span>I agree to the <a href="#terms">Terms</a> and have read the <a href="#privacy">Privacy notice</a>.</span></label>
+          <button class="button" type="submit">Create account</button>
+          <div class="actions"><a class="button secondary" href="#check-inbox">Continue with Google</a><a class="button secondary" href="#check-inbox">Continue with Discord</a></div>
+          <p>Already have an account? <a href="#sign-in">Sign in</a></p><p><a href="#signup-states">View all sign-up and verification states</a></p></form></div>
+          <div class="card soft"><h2>Your account stays yours</h2><p>We use account details for sign-in and workspace access, separately from public research. This prototype does not send or store the form.</p><p>Need help? <a href="#help">Read how GameWiseMatch handles data</a>.</p></div></div>`
+      },
+      "signup-states": {
+        label: "Sign-up and email states", eyebrow: "Account copy · implementation specification", title: "Clear messages for every account step.",
+        intro: "These are static content states. Authentication, delivery, rate limits, and link validation are developer-side.",
+        body: `<div class="card"><table class="table">
+          <tr><td>Success</td><td>“Check your inbox. If this address can receive email, you’ll get a verification link to finish creating your account.” Resend email · Resend available in 60 seconds.</td><td><a href="#check-inbox">Open</a></td></tr>
+          <tr><td>Invalid email</td><td>“Enter a valid email address, such as name@studio.example.”</td><td><a href="#signup-invalid-email">Open</a></td></tr>
+          <tr><td>Address may already be registered</td><td>“We couldn’t create an account with this address. If you already have an account, sign in or reset your password.”</td><td><a href="#signup-existing">Open</a></td></tr>
+          <tr><td>Password rule</td><td>“Use at least 12 characters. Avoid a password you use elsewhere.”</td><td><a href="#signup-password-error">Open</a></td></tr>
+          <tr><td>Expired link</td><td>“This link has expired. Request a new verification email to continue.”</td><td><a href="#email-expired">Open</a></td></tr>
+          <tr><td>Different device</td><td>“This link was opened on a different device or browser. Open it where you started sign-up, or request a new link.”</td><td><a href="#email-different-device">Open</a></td></tr>
+          <tr><td>Confirmed</td><td>“Email confirmed. Your account is ready.”</td><td><a href="#email-verified">Open</a></td></tr>
+          <tr><td>Not confirmed before sign-in</td><td>“Please confirm your email before signing in. Check your inbox or request a new link.”</td><td><a href="#sign-in-unconfirmed">Open</a></td></tr>
+          <tr><td>Email limit</td><td>“Too many emails have been sent. Wait a little while before requesting another link.”</td><td><a href="#signup-rate-limit">Open</a></td></tr>
+          <tr><td>Generic failure</td><td>“We couldn’t complete that request. Your information is still here; try again. If the problem continues, contact support.”</td><td><a href="#auth-generic-error">Open</a></td></tr>
+        </table><div class="actions"><a class="button secondary" href="#account-email-templates">Review account email templates</a><a class="button secondary" href="#sign-up">Back to sign up</a></div></div>`
+      },
+      "signup-invalid-email": {
+        label: "Invalid email", eyebrow: "Create an account", title: "Check the email address.",
+        intro: "Enter a valid email address, such as name@studio.example.",
+        body: `<div class="card"><div class="field"><label for="invalid-email-example">Work email</label><input id="invalid-email-example" type="email" value="alex-at-studio" aria-invalid="true" aria-describedby="invalid-email-message"><small id="invalid-email-message" class="error-copy" role="alert">Enter a valid email address, such as name@studio.example.</small></div><a class="button" href="#sign-up">Correct email</a></div>`
+      },
+      "signup-existing": {
+        label: "Account may exist", eyebrow: "Create an account", title: "We couldn’t create an account with this address.",
+        intro: "If you already have an account, sign in or reset your password.",
+        body: `<div class="card"><p>This privacy-safe message does not confirm whether an account exists.</p><div class="actions"><a class="button" href="#sign-in">Sign in</a><a class="button secondary" href="#password-reset">Reset password</a></div></div>`
+      },
+      "signup-password-error": {
+        label: "Password requirements", eyebrow: "Create an account", title: "Choose a longer password.",
+        intro: "Use at least 12 characters. Avoid a password you use elsewhere.",
+        body: `<div class="card"><div class="field"><label for="short-password">Password</label><input id="short-password" type="password" value="short" aria-invalid="true" aria-describedby="password-rule"><small id="password-rule" class="error-copy" role="alert">Use at least 12 characters.</small></div><p>Password strength checks and enforcement must also run in the authentication service.</p><a class="button" href="#sign-up">Try again</a></div>`
+      },
+      "signup-rate-limit": {
+        label: "Email rate limited", eyebrow: "Account email", title: "Too many emails have been sent.",
+        intro: "Wait a little while before requesting another link.",
+        body: `<div class="card"><p>No additional email was sent in this demo. In production, show the provider’s actual retry time when available and do not imply success.</p><div class="actions"><a class="button" href="#check-inbox">Return to inbox state</a><a class="button secondary" href="#sign-in">Sign in</a></div></div>`
+      },
+      "sign-in-unconfirmed": {
+        label: "Email not confirmed", eyebrow: "Sign in", title: "Please confirm your email before signing in.",
+        intro: "Check your inbox or request a new verification link.",
+        body: `<div class="card"><p>We can’t start a session until the email-confirmation step is complete.</p><div class="actions"><a class="button" href="#check-inbox">Resend verification email</a><a class="button secondary" href="#sign-in">Back to sign in</a></div></div>`
+      },
+      "auth-generic-error": {
+        label: "Account request failed", eyebrow: "Try again", title: "We couldn’t complete that request.",
+        intro: "Your information is still here; try again. If the problem continues, contact support.",
+        body: `<div class="card"><div class="notice error-copy" role="alert">The account service did not confirm success. No account or email action is shown as completed.</div><div class="actions"><a class="button" href="#sign-up">Try again</a><a class="button secondary" href="#help">Contact support</a></div></div>`
+      },
+      "account-email-templates": {
+        label: "Account email templates", eyebrow: "Email copy · developer-side delivery", title: "Three clear account emails.",
+        intro: "Template variables are preserved exactly. This prototype does not send email.",
+        body: `<div class="stack"><div class="card"><h2>Confirm your GameWiseMatch email</h2><p>Hi,</p><p>Use the button below to confirm this email address for your GameWiseMatch account.</p><p><a href="#verify-email">Confirm email: {{ .ConfirmationURL }}</a></p><p>If you didn’t create this account, you can ignore this message. The link expires for your security.</p><p>— GameWiseMatch</p></div><div class="card"><h2>Reset your GameWiseMatch password</h2><p>Hi,</p><p>We received a request to reset the password for this email address. If you made the request, use the button below to choose a new password.</p><p><a href="#set-new-password">Reset password: {{ .ConfirmationURL }}</a></p><p>If you didn’t request a reset, ignore this email; your password has not been changed. The link expires and can be used once.</p><p>— GameWiseMatch</p></div><div class="card"><h2>Welcome to GameWiseMatch</h2><p>Hi,</p><p>Start with one game, one outcome, and one platform. Follow the six-agent workflow, inspect evidence and limitations, then approve any content before exporting it.</p><p><a href="#dashboard">Create your first strategy: {{ .SiteURL }}</a></p><p>Examples are labeled synthetic fixtures and are not live research. We’ll never schedule or publish content without your approval.</p><p>— GameWiseMatch</p></div></div>`
+      },
+      "check-inbox": {
+        label: "Check your inbox", eyebrow: "One more step", title: "Check your inbox.",
+        intro: "If this address can receive email, you’ll get a message with the next step.",
+        body: `<div class="layout"><div class="card"><div class="badge">Email sent · demo state</div><h2 style="margin-top:16px">Confirm your email to continue</h2><p>If this address can receive email, a verification link will arrive at <strong>name@studio.example</strong>. The link expires for your security.</p><div class="actions"><a class="button" href="#verify-email">Open verification link</a><a class="button secondary" href="#signup-rate-limit">Resend email</a></div><p>Resend available in 60 seconds.</p><p>Did you use the wrong address? <a href="#sign-up">Create the account again with another email</a>.</p></div>
+          <div class="card soft"><h3>Didn’t receive it?</h3><ul class="list"><li>Check spam or promotions folders.</li><li>Wait a minute before requesting another email.</li><li>If you didn’t start this request, you can safely ignore it.</li></ul></div></div>`
+      },
+      "email-verified": {
+        label: "Email verified", eyebrow: "Account ready", title: "Email confirmed.",
+        intro: "Your address is verified in this prototype journey. Start with one game, one outcome, and one platform.",
+        body: `<div class="card"><h2>Your first plan can stay focused</h2><p>We’ll show the evidence, mark anything synthetic or unavailable, and keep export locked until you approve it.</p><div class="actions"><a class="button" href="#new-strategy">Start your first strategy</a><a class="button secondary" href="#sign-in">Go to sign in</a></div></div>`
+      },
+      "verify-email": {
+        label: "Verify email", eyebrow: "Email verification", title: "Confirm your email.",
+        intro: "Use the one-time link to confirm name@studio.example and finish setting up your account.",
+        body: `<div class="card"><p>This confirmation is a demonstration state. A production link must be single-use, time-limited, and validated by the authentication service.</p><div class="actions"><a class="button" href="#email-verified">Confirm email</a><a class="button secondary" href="#email-expired">Preview expired-link recovery</a><a class="button secondary" href="#email-different-device">Preview different-device recovery</a></div></div>`
+      },
+      "email-expired": {
+        label: "Expired verification link", eyebrow: "Email verification", title: "This link has expired.",
+        intro: "Request a new verification email to continue. If your email is already confirmed, sign in instead.",
+        body: `<div class="card"><p>For your security, verification links are time-limited and should work only once. This prototype does not issue or validate links.</p><div class="actions"><a class="button" href="#check-inbox">Send a new verification link</a><a class="button secondary" href="#sign-in">Sign in</a></div></div>`
+      },
+      "email-invalid": {
+        label: "Invalid verification link", eyebrow: "Email verification", title: "This link can’t be used.",
+        intro: "It may have already been used or may not match your account.",
+        body: `<div class="card"><p>If your email is already confirmed, sign in. Otherwise, request a new verification link. We do not expose account details on this page.</p><div class="actions"><a class="button" href="#check-inbox">Request a new link</a><a class="button secondary" href="#sign-in">Sign in</a></div></div>`
+      },
+      "email-different-device": {
+        label: "Verification opened on another device", eyebrow: "Email verification", title: "Open this link on the device where you started sign-up.",
+        intro: "This link was opened on a different device or browser.",
+        body: `<div class="card"><p>For your security, open the verification link on the device where you created your account, or request a new link.</p><div class="actions"><a class="button" href="#check-inbox">Send a new link</a><a class="button secondary" href="#sign-in">Return to sign in</a></div></div>`
+      },
+      "sign-in": {
+        label: "Sign in", eyebrow: "Welcome back", title: "Welcome back to GameWiseMatch.",
+        intro: "Sign in to pick up where your team left off.",
+        body: `<div class="layout"><div class="card"><form onsubmit="location.hash='dashboard';return false">
+          <div class="field"><label for="login-email">Email</label><input id="login-email" type="email" autocomplete="email" placeholder="name@studio.example" required></div>
+          <div class="field"><label for="login-password">Password</label><input id="login-password" type="password" autocomplete="current-password" placeholder="Enter your password" required></div>
+          <p><a href="#password-reset">Forgot password?</a></p><button class="button" type="submit">Sign in</button>
+          <div class="actions"><a class="button secondary" href="#dashboard">Continue with Google</a><a class="button secondary" href="#dashboard">Continue with Discord</a></div>
+          <p>New to GameWiseMatch? <a href="#sign-up">Create an account</a></p>
+          <p><a href="#sign-in-error">Preview the sign-in error state</a> · <a href="#sign-in-unconfirmed">Preview unconfirmed-email state</a></p></form></div>
+          <div class="card soft"><h2>Sign-in options</h2><p>Continue with the provider. GameWiseMatch will receive only the account details you approve.</p><p>OAuth provider setup and secure sessions are developer-side. These buttons only demonstrate their placement.</p></div></div>`
+      },
+      "sign-in-error": {
+        label: "Sign-in error", eyebrow: "Try again", title: "We couldn’t sign you in with those details.",
+        intro: "Check your email and password, then try again. For your privacy, we don’t say whether an email address has an account.",
+        body: `<div class="card"><div class="notice error-copy">Sign-in failed. Your email and password were not verified in this prototype.</div><div class="actions"><a class="button" href="#sign-in">Try again</a><a class="button secondary" href="#password-reset">Reset password</a><a class="button secondary" href="#sign-up">Create account</a></div><p>If sign-in with a provider was cancelled, choose an option again or use email and password.</p></div>`
+      },
+      "oauth-cancelled": {
+        label: "OAuth cancelled", eyebrow: "Sign-in paused", title: "Sign-in was cancelled.",
+        intro: "You can try the provider again or use your email and password instead.",
+        body: `<div class="card"><p>Your account has not been changed. GameWiseMatch does not receive provider details when you cancel before consent.</p><div class="actions"><a class="button" href="#sign-in">Choose a sign-in method</a><a class="button secondary" href="#password-reset">Reset password</a></div></div>`
+      },
+      "password-reset": {
+        label: "Password reset", eyebrow: "Account recovery", title: "Reset your password.",
+        intro: "Enter the email address you use for GameWiseMatch. We’ll show the same confirmation whether or not an account matches.",
+        body: `<div class="layout"><div class="card"><form onsubmit="location.hash='password-reset-sent';return false"><div class="field"><label for="reset-email">Email address</label><input id="reset-email" type="email" autocomplete="email" placeholder="name@studio.example" required></div><button class="button" type="submit">Send reset link</button><p><a href="#sign-in">Return to sign in</a></p></form></div><div class="card soft"><h3>Keep your account safe</h3><p>A real reset link should expire, work once, and never expose account existence. Delivery and token validation are developer-side.</p></div></div>`
+      },
+      "password-reset-sent": {
+        label: "Password reset email sent", eyebrow: "Account recovery", title: "Check your inbox.",
+        intro: "If an account matches that email, a password-reset link is on its way.",
+        body: `<div class="card"><p>For your security, this confirmation is the same whether or not an account matches. The link should expire and work once.</p><div class="actions"><a class="button" href="#set-new-password">Open password-reset link</a><a class="button secondary" href="#password-reset">Request another link</a><a class="button secondary" href="#sign-in">Return to sign in</a></div></div>`
+      },
+      "set-new-password": {
+        label: "Choose a new password", eyebrow: "Account recovery", title: "Choose a new password.",
+        intro: "Use a strong password you have not used for another account.",
+        body: `<div class="card"><form onsubmit="location.hash='password-reset-done';return false"><div class="field"><label for="new-password">New password</label><input id="new-password" type="password" autocomplete="new-password" required><small>Use at least 12 characters. The service must validate the one-time reset token.</small></div><div class="field"><label for="confirm-password">Confirm new password</label><input id="confirm-password" type="password" autocomplete="new-password" required></div><button class="button" type="submit">Save new password</button></form></div>`
+      },
+      "password-reset-done": {
+        label: "Password reset complete", eyebrow: "Account recovery", title: "Your password has been updated.",
+        intro: "This is a demo success state only; no password was changed.",
+        body: `<div class="card"><p>In production, revoke old sessions as appropriate and notify the account owner without exposing credentials.</p><a class="button" href="#sign-in">Sign in with your new password</a></div>`
+      },
+      dashboard: {
+        label: "Dashboard", eyebrow: "Workspace · Alex Rivera", title: "Your next strategy starts here.",
+        intro: "Choose a game, goal, and platform to get a grounded plan.",
+        body: `<div class="layout"><div class="stack"><div class="card"><h2>Start with a focused request</h2><p>One clear outcome gives Research and the Critic something concrete to work with.</p><a class="button" href="#new-strategy">Create a strategy</a></div>
+          <div class="card"><h2>Recent strategies</h2><table class="table"><tr><td>Mosslight Harbor</td><td>Restoration discovery · YouTube</td><td><span class="badge">Synthetic fixture</span></td></tr><tr><td>Iron Orchard</td><td>Tactical breakdown · Twitch</td><td><span class="badge">Synthetic fixture</span></td></tr></table><p><a href="#result">Open Mosslight Harbor</a></p></div>
+          <div class="card"><h2>Approval queue · 1 item</h2><p>One draft is ready for human review. Nothing is scheduled or exported yet.</p><a href="#approval">Review content</a></div></div>
+          <div class="stack"><div class="card teal"><h3>Research provenance</h3><p>Fixtures on this page are fictional examples for tests and demos, not live public data.</p><a href="#help">Where this data comes from</a></div>
+          <div class="card"><h3>Workspace</h3><p><a href="#saved">Saved strategies</a><br><a href="#personas">Personas</a><br><a href="#calendar">Content calendar</a><br><a href="#settings">Account settings</a></p></div></div></div>`
+      },
+      "new-strategy": {
+        label: "First strategy", eyebrow: "New strategy · Step 1 of 3", title: "What do you want your content to do?",
+        intro: "Start with the game, outcome, and platform that matters most.",
+        body: `<div class="layout"><div class="card"><form onsubmit="location.hash='progress';return false">
+          <div class="field"><label for="game">Game or niche <span aria-label="required">*</span></label><input id="game" required value="Mosslight Harbor"><small>Example game in this prototype is fictional.</small></div>
+          <div class="field"><label for="goal">Goal <span aria-label="required">*</span></label><textarea id="goal" rows="3" required>Introduce the game through short boat-restoration videos</textarea></div>
+          <div class="field"><label for="platform">Primary platform <span aria-label="required">*</span></label><select id="platform" required><option>YouTube</option><option>TikTok</option><option>Twitch</option><option>Discord</option><option>Reddit</option></select></div>
+          <div class="field"><label for="audience">Audience context (optional)</label><input id="audience" value="Cozy-game players who enjoy relaxed exploration"></div>
+          <div class="field"><label for="notes">Notes (optional)</label><textarea id="notes" rows="2" placeholder="Avoid story spoilers"></textarea></div>
+          <label class="checkline"><input type="checkbox" checked><span>I understand this prototype uses a <strong>synthetic fixture</strong>, not live research.</span></label>
+          <button class="button" type="submit">Review my request</button></form></div>
+          <div class="card soft"><h3>What happens next?</h3><ol class="list"><li>Intake checks that the request has a clear game, goal, and platform.</li><li>Research records permitted sources and limitations.</li><li>Persona, Strategy, Writer, and Critic create and review a plan.</li><li>You decide what is ready to approve.</li></ol></div></div>`
+      },
+      progress: {
+        label: "Agent workflow", eyebrow: "Mosslight Harbor · request in progress", title: "Building your strategy, one step at a time.",
+        intro: "Follow each stage and see where evidence came from. This demo uses synthetic fixtures; there is no live fetch.",
+        body: `<div class="layout"><div class="card"><span class="badge">Synthetic fixture · not live</span><h2 style="margin-top:16px">Introduce boat restoration to cozy-game players · YouTube</h2><div class="steps">
+          <div class="step"><span class="dot"></span><div><b>1 · Intake — complete</b><small>Game, goal, and platform are specific enough to proceed.</small></div></div>
+          <div class="step"><span class="dot"></span><div><b>2 · Research — fixture loaded</b><small>Three synthetic evidence records; no API call or source fetch occurred.</small></div></div>
+          <div class="step"><span class="dot"></span><div><b>3 · Persona — complete</b><small>Mira Vale is a fictional audience pattern, not a real person.</small></div></div>
+          <div class="step"><span class="dot"></span><div><b>4 · Strategy — complete</b><small>Three content pillars and a four-week preview.</small></div></div>
+          <div class="step"><span class="dot"></span><div><b>5 · Writer — complete</b><small>Drafted a restoration video concept and supporting copy.</small></div></div>
+          <div class="step"><span class="dot"></span><div><b>6 · Critic — passed</b><small>Clarity, persona fit, grounding, and originality checked.</small></div></div></div>
+          <div class="actions"><a class="button" href="#result">View current result</a><a class="button secondary" href="#source-failed">Preview source-unavailable branch</a><a class="button secondary" href="#critic-revision">Preview Critic revision branch</a></div></div>
+          <div class="card soft"><h3>Branch status</h3><p>Normal research-ready path. The source panel says “Synthetic fixture · not live.” No export action is available before a human approval.</p></div></div>`
+      },
+      "critic-revision": {
+        label: "Critic revision branch", eyebrow: "Conditional branch · revision required", title: "The Critic found claims that need work.",
+        intro: "Iron Orchard’s first draft calls a build “perfect” and says it “guarantees” wins. The fixture evidence does not support either claim.",
+        body: `<div class="layout"><div class="card"><span class="badge error">Revision required · synthetic fixture</span><h2 style="margin-top:16px">Writer draft: “The Perfect Warden Build”</h2><p>Critic flags universal and guaranteed claims, weak persona fit, and missing reasoning about terrain. Approval and export stay unavailable.</p><h3>Revision notes sent back to Writer</h3><ul class="list"><li>Replace universal-win claims with an observable mission decision.</li><li>Explain the terrain or machinery choice and consequence.</li><li>Present alternatives as options, not a single best build.</li><li>Cite fixture IDs for factual claims.</li></ul><div class="actions"><a class="button" href="#revision-result">Writer returns revised draft</a><a class="button secondary" href="#dashboard">Return to dashboard</a></div></div>
+          <div class="card soft"><h3>Branch rule</h3><p>Critic fail → Writer revision. Allow at most two revisions, then show unresolved notes for human review; do not loop forever.</p></div></div>`
+      },
+      "revision-result": {
+        label: "Revised content", eyebrow: "Writer revision · Critic re-check", title: "One Gear Redirect, One Route Change.",
+        intro: "The revision focuses on one observable choice and avoids claiming a universal best build.",
+        body: `<div class="layout"><div class="card"><span class="badge">Critic passed after revision · synthetic fixture</span><h2 style="margin-top:16px">What changes when the crew redirects this gear?</h2><p>Show the mission context, explain the route before the move, redirect the gear, compare the route afterward, and invite another approach.</p><p><strong>Evidence:</strong> g02_cp01, g02_t01 — synthetic fixture IDs, not live sources.</p><div class="actions"><a class="button" href="#approval">Send revised draft for human approval</a><a class="button secondary" href="#critic-revision">Review the branch notes</a></div></div>
+          <div class="card soft"><h3>Revision history</h3><p>Revision 0: unsupported “perfect build” claims (Critic failed).<br>Revision 1: specific gear redirect and route change (Critic passed).<br>Human approval is still required.</p></div></div>`
+      },
+      "low-data": {
+        label: "Low-data fallback", eyebrow: "Conditional branch · limited evidence", title: "There isn’t enough usable research yet.",
+        intro: "A public forum source returned an empty page. The plan separates broad genre guidance from claims about Hollow Relay players.",
+        body: `<div class="layout"><div class="card"><span class="badge error">Low-data fallback · no community findings</span><h2 style="margin-top:16px">What we know—and what we don’t</h2><p>The catalog fixture describes cooperative repair, shared supplies, a radio network, and adjustable threat intensity. The forum fixture contains no usable records.</p><p><strong>Fallback basis:</strong> qualitative cooperative-survival genre guidance. This is not an observation about Hollow Relay or its players.</p><p>Choose whether to proceed with that limitation visible or wait for more permitted live evidence.</p><div class="actions"><a class="button" href="#result">View limited plan</a><a class="button secondary" href="#source-failed">Review source status</a></div></div>
+          <div class="card soft"><h3>Fallback label</h3><p>“Low-data fallback · genre guidance, not player research.” Synthetic fixtures remain labeled “Synthetic fixture · not live.”</p></div></div>`
+      },
+      personas: {
+        label: "Personas", eyebrow: "Audience patterns · fictional", title: "Meet the audiences behind the play styles.",
+        intro: "These audience patterns organize planning hypotheses. They are fictional and do not describe identified people.",
+        body: `<div class="branch-grid"><div class="card"><h3>Mira Vale · discovery player</h3><p>Enjoys relaxed exploration and visible world changes. Prefers short discovery clips and warm, specific first looks. Pain point: long introductions.</p></div><div class="card"><h3>Devon Pike · systems learner</h3><p>Studies mechanics and tactics. Prefers annotated breakdowns that show a choice and its consequence. Pain point: advice without reasoning.</p></div><div class="card"><h3>Nessa Quill · community organizer</h3><p>Welcomes newcomers and plans flexible group events. Prefers scannable announcements and low-pressure prompts. Pain point: unclear participation steps.</p></div></div><p class="notice" style="margin-top:18px">Fictional audience patterns—not identities, profiles, or scraped personal data.</p>`
+      },
+      calendar: {
+        label: "Content calendar", eyebrow: "Mosslight Harbor · four weeks", title: "Make the plan easy to act on.",
+        intro: "Each item has a suggested format and remains unapproved until a person reviews it.",
+        body: `<div class="card"><table class="table"><tr><td>Week 1 · YouTube</td><td>First look: one harbor restoration<br><span class="badge">Awaiting approval</span></td></tr><tr><td>Week 2 · YouTube / TikTok</td><td>Old dock before-and-after; adapt a short cut<br><span class="badge">Awaiting approval</span></td></tr><tr><td>Week 3 · YouTube / Discord</td><td>Quiet tidepool exploration and a community question<br><span class="badge">Awaiting approval</span></td></tr><tr><td>Week 4 · YouTube</td><td>One resident favor, spoiler-safe<br><span class="badge">Awaiting approval</span></td></tr></table><p>All content is a synthetic fixture. No dates are scheduled or published.</p><div class="actions"><a class="button" href="#approval">Review an item</a><a class="button secondary" href="#dashboard">Dashboard</a></div></div>`
+      },
+      saved: {
+        label: "Saved strategies", eyebrow: "Workspace library", title: "Keep useful plans close.",
+        intro: "Search, reopen, or duplicate a strategy. These rows are synthetic fixture examples.",
+        body: `<div class="card"><div class="field"><label for="saved-search">Search strategies</label><input id="saved-search" placeholder="Search title, goal, or platform"></div><table class="table"><tr><td>Mosslight Harbor</td><td>Restoration discovery · YouTube<br><span class="badge">Synthetic fixture · awaiting approval</span></td><td><a href="#result">Open</a> · Rename · Duplicate</td></tr><tr><td>Iron Orchard</td><td>Tactical breakdown · Twitch<br><span class="badge">Synthetic fixture · Critic revised</span></td><td><a href="#critic-revision">Open</a> · Rename · Duplicate</td></tr></table></div>`
+      },
+      "game-discovery": {
+        label: "Game discovery", eyebrow: "Research library · synthetic catalog", title: "Find games to research.",
+        intro: "Filter 48 fictional games across 32 types. These are synthetic fixture records, not current store listings.",
+        body: `<div class="layout"><div class="card"><h2>Find games to research</h2><div class="field"><label for="search-query">Describe what you’re looking for</label><input id="search-query" value="Co-op adventure games on PC with captions"><small>Review the parsed chips before applying them; we’ll ask instead of guessing when a request is ambiguous.</small></div><div class="row"><span class="badge">Type: adventure</span><span class="badge">Mode: co-op</span><span class="badge">Platform: PC</span><span class="badge">Accessibility: captions</span></div>
+          <div class="field"><label for="type-filter">Game type</label><select id="type-filter" multiple><option>action</option><option>adventure</option><option>RPG</option><option>JRPG</option><option>roguelike</option><option>soulslike</option><option>metroidvania</option><option>platformer</option><option>first-person shooter</option><option>third-person shooter</option><option>battle royale</option><option>MOBA</option><option>real-time strategy</option><option>4X</option><option>turn-based tactics</option><option>city builder</option><option>survival-crafting</option><option>open-world sandbox</option><option>farming/life sim</option><option>racing</option><option>sports</option><option>fighting</option><option>rhythm</option><option>puzzle</option><option>horror</option><option>visual novel</option><option>deckbuilder</option><option>party/co-op</option><option>idle/incremental</option><option>MMO</option><option>VR</option><option>narrative exploration</option></select><small>Hold Ctrl or Command to select more than one type.</small></div>
+          <div class="field"><label for="genre-mode">Combine selected types</label><select id="genre-mode"><option>OR · match any selected type</option><option>AND · require every selected type</option></select></div>
+          <div class="field"><label for="year-range">Release year or decade</label><input id="year-range" value="2022–2026"><small>Choose a year range or decade, not both. Start year must be on or before end year.</small></div>
+          <div class="field"><label for="rating-min">Minimum rating (0–10)</label><input id="rating-min" type="number" min="0" max="10" value="7.5"><small>Enter a number from 0 to 10. Values are synthetic.</small></div>
+          <div class="field"><label for="rating-count">Minimum rating count</label><input id="rating-count" type="number" min="0" value="50"><small>Enter a whole number greater than or equal to 0.</small></div>
+          <div class="field"><label for="playtime-range">Playtime range (hours)</label><input id="playtime-range" value="10–40"><small>Hours cannot be negative. Minimum playtime must not exceed maximum.</small></div>
+          <div class="field"><label for="age-rating">Age rating</label><select id="age-rating"><option>E</option><option>E10+</option><option>T</option><option>M</option></select><small>Fictional demo values; verify official ratings before use.</small></div>
+          <div class="field"><label for="language-filter">Language</label><select id="language-filter"><option>English</option><option>French</option><option>Spanish</option><option>German</option><option>Japanese</option><option>Korean</option><option>Portuguese</option><option>Chinese (Simplified)</option></select></div>
+          <div class="field"><label for="platform-filter">Platform</label><select id="platform-filter"><option>PC</option><option>Console</option><option>Handheld PC</option><option>Mobile</option><option>VR headset</option></select></div>
+          <div class="field"><label for="developer-filter">Developer</label><input id="developer-filter" value="Bracken Bell Studio"><small>Choose a listed developer or clear the filter.</small></div>
+          <div class="field"><label for="mode-filter">Mode and player count</label><select id="mode-filter"><option>co-op · 1–4</option><option>single-player · 1</option><option>PvP · 2–16</option><option>MMO · Massive</option></select></div>
+          <div class="field"><label for="accessibility-filter">Accessibility features</label><select id="accessibility-filter"><option>captions</option><option>subtitles</option><option>remappable controls</option><option>colorblind modes</option><option>adjustable difficulty</option><option>screen reader support</option><option>high contrast UI</option><option>hold/toggle options</option><option>assist mode</option><option>reduce motion</option><option>text scaling</option><option>audio cues</option></select><small>An empty list is not proof that a game is inaccessible.</small></div>
+          <div class="field"><label for="price-tier">Price tier and monetization</label><select id="price-tier"><option>standard · premium</option><option>free · free-to-play</option><option>budget · premium</option><option>premium · subscription</option></select></div>
+          <p><strong>Validation:</strong> “Choose either a year range or a decade.” “Enter a number from 0 to 10.” “Minimum playtime must not exceed maximum.” “Choose AND or OR.”</p>
+          <div class="actions"><a class="button" href="#game-results">Apply filters</a><a class="button secondary" href="#game-discovery">Clear all</a><a class="button secondary" href="#saved-presets">Saved presets</a></div></div>
+          <div class="stack"><div class="card soft"><h3>Saved searches</h3><p>Co-op with strong accessibility options<br>Short-session puzzle picks<br>Accessible PC adventures<br>Family-friendly language options</p><a href="#saved-presets">View all eight presets</a></div><div class="card"><h3>Example chips</h3><p>Type: co-op · Platform: PC · Rating ≥ 7.5 / 10 · Rating count ≥ 50 · Playtime: 10–30 h · Age: E10+ OR T · Language: English · Accessibility: captions</p><a href="#search-examples">See all 15 parsed searches</a></div><div class="card"><h3>No matching games?</h3><p>No fixture games match those filters. Remove one type, widen the year or playtime range, lower the minimum rating or rating count, or clear all filters.</p><span class="badge">Synthetic fixture · not live</span></div></div></div>`
+      },
+      "game-results": {
+        label: "Game results", eyebrow: "Cozy · PC · match preview", title: "Six fixture games to compare.",
+        intro: "Six example cards from the 48-game, 32-type synthetic catalog. Scores use catalog tags, synthetic review polarity, and fictional catalog ratings; they are not predictions of game success.",
+        body: `<div class="row"><span class="badge">Synthetic fixture · not live</span><span class="badge">Last updated: no live fetch</span></div><div class="branch-grid" style="margin-top:16px">
+          <div class="card"><h3>Mosslight Harbor</h3><p>Cozy simulation · PC · 8.0/10 catalog rating</p><div class="score-row"><div class="score" title="75%: 3 of 4 combined query/game tags overlap"><strong>75</strong><small>Content match</small></div><div class="score" title="92%: mean fixture polarity 0.335 compared with target +0.50"><strong>92</strong><small>Sentiment match</small></div><div class="score" title="80: synthetic catalog user_rating 8.0 multiplied by 10"><strong>80</strong><small>Quality</small></div></div><p><a href="#similar-games">Why similar?</a></p></div>
+          <div class="card"><h3>Iron Orchard</h3><p>Turn-based tactics · PC · 7.4/10</p><div class="score-row"><div class="score" title="0%: no selected tags overlap"><strong>0</strong><small>Content match</small></div><div class="score" title="90%: mean fixture polarity 0.293 compared with target +0.50"><strong>90</strong><small>Sentiment match</small></div><div class="score" title="74: synthetic catalog user_rating 7.4 multiplied by 10"><strong>74</strong><small>Quality</small></div></div></div>
+          <div class="card"><h3>Starling Drift</h3><p>Arcade racing · PC · 7.6/10</p><div class="score-row"><div class="score" title="17%: shared short sessions tag"><strong>17</strong><small>Content match</small></div><div class="score" title="87%: mean fixture polarity 0.231 compared with target +0.50"><strong>87</strong><small>Sentiment match</small></div><div class="score" title="76: synthetic catalog user_rating 7.6 multiplied by 10"><strong>76</strong><small>Quality</small></div></div></div>
+          <div class="card"><h3>Velvet Circuit</h3><p>Rhythm · PC · 6.6/10</p><div class="score-row"><div class="score" title="17%: shared short sessions tag"><strong>17</strong><small>Content match</small></div><div class="score" title="82%: mean fixture polarity 0.136 compared with target +0.50"><strong>82</strong><small>Sentiment match</small></div><div class="score" title="66: synthetic catalog user_rating 6.6 multiplied by 10"><strong>66</strong><small>Quality</small></div></div></div>
+          <div class="card"><h3>Hollow Relay</h3><p>Cooperative survival · PC · 6.0/10</p><div class="score-row"><div class="score" title="0%: no selected tags overlap"><strong>0</strong><small>Content match</small></div><div class="score" title="76%: mean fixture polarity 0.025 compared with target +0.50"><strong>76</strong><small>Sentiment match</small></div><div class="score" title="60: synthetic catalog user_rating 6.0 multiplied by 10"><strong>60</strong><small>Quality</small></div></div></div>
+          <div class="card"><h3>Sproutbound</h3><p>Deckbuilding · PC · 7.7/10</p><div class="score-row"><div class="score" title="14%: shared cozy tag"><strong>14</strong><small>Content match</small></div><div class="score" title="93%: mean fixture polarity 0.353 compared with target +0.50"><strong>93</strong><small>Sentiment match</small></div><div class="score" title="77: synthetic catalog user_rating 7.7 multiplied by 10"><strong>77</strong><small>Quality</small></div></div></div></div>
+          <p class="notice" style="margin-top:16px">Content match = tag overlap. Sentiment match = synthetic polarity compared with your tone target. Quality = catalog user rating × 10; it is not an objective quality judgment.</p><div class="actions"><a class="button" href="#saved-games">Save games &amp; suggestions</a><a class="button secondary" href="#compare">Compare 2–3 games</a></div>`
+      },
+      "saved-presets": {
+        label: "Saved filter presets", eyebrow: "Game discovery · saved searches", title: "Start from a useful filter combination.",
+        intro: "Presets only prefill chips. Review the filters and synthetic-data notice before applying.",
+        body: `<div class="branch-grid"><div class="card"><h3>Co-op with strong accessibility options</h3><p>Mode co-op · captions OR remappable controls · any platform.</p></div><div class="card"><h3>Short-session puzzle picks</h3><p>Type puzzle · playtime ≤12 hours · single-player.</p></div><div class="card"><h3>Accessible PC adventures</h3><p>Type adventure · PC · subtitles OR text scaling.</p></div><div class="card"><h3>Family-friendly language options</h3><p>Age E OR E10+ · English · any mode.</p></div><div class="card"><h3>Tactical games with catalog volume</h3><p>Turn-based tactics OR 4X · rating ≥7 · rating count ≥50.</p></div><div class="card"><h3>Free-to-play on mobile</h3><p>Free-to-play · Mobile · price $0.</p></div><div class="card"><h3>Big-screen story night</h3><p>Visual novel OR narrative exploration · Console · single-player.</p></div><div class="card"><h3>Recent competitive games</h3><p>MOBA OR battle royale · PvP · release year ≥2024.</p></div></div><div class="actions"><a class="button secondary" href="#game-discovery">Back to filters</a></div>`
+      },
+      "search-examples": {
+        label: "Natural-language search", eyebrow: "Search examples", title: "See how a request becomes filters.",
+        intro: "These are example parses against the synthetic catalog. Confirm chips before applying; ambiguous requests should ask a question.",
+        body: `<div class="card"><table class="table"><tr><td>“Co-op adventure games on PC and Console for small groups”</td><td>Type adventure · co-op · PC AND Console · 1–4 players</td></tr><tr><td>“PC soulslikes released from 2024 onward”</td><td>Soulslike · PC · 2024–2026</td></tr><tr><td>“Single-player puzzle games under 12 hours”</td><td>Puzzle · single-player · ≤12h</td></tr><tr><td>“E10+ farming games with English and French”</td><td>Farming/life sim · E10+ · English AND French</td></tr><tr><td>“Free-to-play battle royale on console”</td><td>Battle royale · free-to-play · Console</td></tr><tr><td>“Party co-op with captions or remappable controls”</td><td>Party/co-op · co-op · captions OR remappable controls</td></tr><tr><td>“VR exploration with reduce motion”</td><td>VR OR narrative exploration · VR headset · reduce motion</td></tr><tr><td>“Subscription MMOs rated at least 7.5”</td><td>MMO · subscription · rating ≥7.5</td></tr><tr><td>“Turn-based tactics or 4X games by Copper Finch Games”</td><td>Turn-based tactics OR 4X · Copper Finch Games</td></tr><tr><td>“M-rated horror games on PC”</td><td>Horror · M · PC</td></tr><tr><td>“Racing and sports games on Handheld PC”</td><td>Racing OR sports · Handheld PC</td></tr><tr><td>“English or Japanese visual novels”</td><td>Visual novel · English OR Japanese</td></tr><tr><td>“Games between 20 and 40 hours, rated at least 7”</td><td>Playtime 20–40h · rating ≥7</td></tr><tr><td>“Games by Bracken Bell Studio or Pocket Fern Collective, from 2023 to 2025”</td><td>Developer A OR B · release year 2023–2025</td></tr><tr><td>“Zero-cost mobile idle games rated E”</td><td>Idle/incremental · price ≤$0 · Mobile · E</td></tr></table><p>Parsed chips remain editable. We do not silently broaden an ambiguous request.</p><a class="button secondary" href="#game-discovery">Back to filters</a></div>`
+      },
+      "similar-games": {
+        label: "Similar games", eyebrow: "Evidence-linked comparisons", title: "Similar games, explained.",
+        intro: "These links use only shared catalog genres or keywords; similarity is a navigation aid, not a claim of equivalent audiences.",
+        body: `<div class="branch-grid"><div class="card"><h3>Mosslight Harbor → Sproutbound</h3><p>Shared catalog keyword: <strong>cozy</strong> (g01, g06).</p></div><div class="card"><h3>Iron Orchard → Sproutbound</h3><p>Shared catalog keyword: <strong>planning</strong> (g02, g06).</p></div><div class="card"><h3>Starling Drift → Velvet Circuit</h3><p>Shared catalog keyword: <strong>short sessions</strong> (g03, g04).</p></div><div class="card"><h3>Mosslight Harbor → Tern &amp; Tallow</h3><p>Shared catalog genre: <strong>adventure</strong> (g01, g07).</p></div></div><p class="notice" style="margin-top:16px">No “players also liked” claim is made; no user-level audience data is used.</p>`
+      },
+      "saved-games": {
+        label: "Saved games", eyebrow: "Personalized from saved catalog preferences", title: "Your saved games.",
+        intro: "Fictional workspace preferences: PC/Handheld PC, cozy and planning tags, catalog rating at least 7.0.",
+        body: `<div class="layout"><div class="card"><h2>Saved</h2><p>Mosslight Harbor · cozy, exploration · 8.0/10<br>Iron Orchard · tactics, planning · 7.4/10</p><h2>Suggestions</h2><p><strong>Sproutbound · 7.7/10</strong><br>Shared tags cozy and planning; PC and Handheld PC; fixture catalog fields g06.</p><p><strong>Starling Drift · 7.6/10</strong><br>PC and Handheld PC; short sessions keyword. Shown as a platform/rating alternative, not a cozy/planning match.</p><span class="badge">Synthetic fixture · not live</span></div><div class="card soft"><h3>Why this suggestion?</h3><p>Each reason cites saved filters or catalog fields only. No age, income, identity, or inferred private behavior is used.</p><a href="#game-results">View result scores</a></div></div>`
+      },
+      insights: {
+        label: "Insights dashboard", eyebrow: "Game review analytics · synthetic fixture", title: "Read the signal, then check the evidence.",
+        intro: "300 invented review rows; 15 deliberate rating–sentiment mismatches. Every chart is labeled synthetic and not live.",
+        body: `<div class="stack"><div class="card"><h2>Average rating by genre</h2><p>Cozy simulation 4.02 · Deckbuilding 3.86 · Arcade racing 3.80 · Turn-based tactics 3.72 · Rhythm 3.32 · Cooperative survival 3.02 (50 rows per genre).</p><p><strong>What it shows:</strong> Fixture averages range from 3.02 to 4.02. <strong>Why it matters:</strong> Investigate genre-specific feedback; do not infer causes.</p></div><div class="card"><h2>Sentiment vs recommendation</h2><p>Recommended: mean polarity 0.426 (203). Not recommended: -0.183 (97). Rating/polarity correlation 0.839; 15/300 deliberate mismatches.</p><p><strong>What it shows:</strong> Polarity generally tracks recommendation, with exceptions. <strong>Why it matters:</strong> Human-review mismatches rather than trusting automated sentiment.</p></div><div class="card"><h2>Reviewer age by platform</h2><p>Fixture counts (18–24 / 25–34 / 35–44 / 45+): PC 51/38/32/21; Console 24/20/10/12; Handheld PC 19/26/15/7; Mobile 10/10/5/0.</p><p><strong>What it shows:</strong> Synthetic age bands differ by platform. <strong>Why it matters:</strong> Test a visualization only; never collect real reviewer ages for targeting.</p></div><div class="card"><h2>Top 10 posts by helpful votes</h2><p>Top fixture rows: #87 Starling Drift 100; #90 Sproutbound 97; #182 Iron Orchard 94; #185 Hollow Relay 91; #230 Iron Orchard 88; #234 Sproutbound 85; #277 Mosslight Harbor 82; #280 Velvet Circuit 79; #27 Velvet Circuit 76; #72 Mosslight Harbor 73.</p><p><strong>What it shows:</strong> Highest helpful-vote values in this generated CSV. <strong>Why it matters:</strong> Use as a review workflow example, not real community reach.</p></div><div class="card"><h2>Topic trend by synthetic fixture week</h2><p>Restoration 8→10→12→14→16; tactics 16→14→12→10→8; performance 15→14→13→12→11; soundtrack 16→16→15→14→13; community 5→6→8→10→12.</p><p><strong>What it shows:</strong> Topic labels shift across row-order groups. <strong>Why it matters:</strong> Rehearse a calendar view; these are not dated or live trends.</p><span class="badge">Fixture weeks use row order, not timestamps</span></div><a class="button secondary" href="#trending">Open trending fixture</a></div>`
+      },
+      "feedback-dashboard": {
+        label: "Feedback dashboard", eyebrow: "Feedback triage · synthetic fixture", title: "Understand feedback; keep the text in view.",
+        intro: "500 fictional feedback items across 48 game records and 32 game types. All counts below use primary gold labels only; they are not live audience research.",
+        body: `<div class="stack"><div class="card"><div class="row"><span class="badge">Synthetic fixture · not live</span><span class="badge">500 items · 50 mixed-label examples</span></div><h2 style="margin-top:16px">Feedback category mix</h2><div class="row"><span title="An observation or reaction with no request and no problem.">🗨 Comment · 125</span><span title="Asks for information or help.">? Question · 75</span><span title="Proposes a change, feature or improvement.">💡 Suggestion · 100</span><span title="Reports a concrete problem the author experienced (bug, crash, price, server, monetization).">⚠ Complaint · 110</span><span title="A reasoned judgment of quality or design (story, balance, pacing), positive or negative, not tied to a personal problem.">✎ Critic · 90</span></div><p>Every category has an icon and text label; color is never the only cue.</p><div class="row"><div class="field"><label for="feedback-category-filter">Category</label><select id="feedback-category-filter"><option>All categories</option><option>Comment</option><option>Question</option><option>Suggestion</option><option>Complaint</option><option>Critic</option></select></div><div class="field"><label for="feedback-sentiment-filter">Sentiment</label><select id="feedback-sentiment-filter"><option>All sentiments</option><option>Positive</option><option>Neutral</option><option>Negative</option><option>Mixed</option></select></div><div class="field"><label for="feedback-topic-filter">Topic</label><select id="feedback-topic-filter"><option>All topics</option><option>Gameplay</option><option>Performance</option><option>Pricing</option><option>Story</option><option>Multiplayer</option><option>Accessibility</option><option>Content</option><option>Community</option></select></div><div class="field"><label for="feedback-game-filter">Game</label><select id="feedback-game-filter"><option>All games</option><option>g19 · Thornvault</option></select></div><div class="field"><label for="feedback-platform-filter">Platform</label><select id="feedback-platform-filter"><option>All platforms</option><option>PC</option><option>Console</option><option>Handheld PC</option><option>Mobile</option><option>VR headset</option></select></div><div class="field"><label for="feedback-date-filter">Date range</label><input id="feedback-date-filter" type="date" value="2025-11-16"></div><div class="field"><label for="feedback-votes-filter">Minimum helpful votes</label><input id="feedback-votes-filter" type="number" min="0" value="0"></div></div></div>
+          <div class="card"><h2>Category mix by game-type group</h2><p>Action and combat 32/17/35/31/19 · Adventure and story 20/15/17/27/14 · Exploration and progression 27/16/25/22/27 · Strategy and management 22/16/12/15/17 · Competition and social 19/5/8/11/10 · Puzzle and immersive 5/6/3/4/3.</p><p><strong>What it shows:</strong> The synthetic category mix differs across six broad game-type groups. <strong>Why it matters:</strong> Compare feedback around each content area, then inspect the underlying texts before choosing a strategy.</p></div>
+          <div class="card"><h2>Top complaint topics</h2><p>Content 22 · Performance 20 · Accessibility 20 · Pricing 19 · Multiplayer 15 · Community 14.</p><p><strong>What it shows:</strong> Content, performance, accessibility, and pricing lead primary complaint topics in this fixture. <strong>Why it matters:</strong> Counts can guide human review, but do not confirm defects or causes.</p></div>
+          <div class="card"><h2>Questions that could become FAQ videos</h2><p>Pricing 19 · Multiplayer 18 · Gameplay 13 · Accessibility 12 · Story 12 · Performance 1.</p><p><strong>What it shows:</strong> Pricing and multiplayer questions are the largest FAQ candidates in these synthetic records. <strong>Why it matters:</strong> Draft answers for human verification against current product information.</p></div>
+          <div class="card"><h2>Suggestion themes</h2><p>Gameplay 31 · Accessibility 25 · Community 25 · Content 19.</p><p><strong>What it shows:</strong> Gameplay, accessibility, and community are the most frequent primary suggestion themes. <strong>Why it matters:</strong> Organize ideas for review; validate effort, impact, and demand with people.</p></div>
+          <div class="actions"><a class="button" href="#feedback-detail">Open feedback detail</a><a class="button secondary" href="#feedback-actions">Review next-step drafts</a></div></div>`
+      },
+      "feedback-detail": {
+        label: "Feedback detail drawer", eyebrow: "Feedback review · fb019", title: "Review the text before acting.",
+        intro: "The original record stays visible beside the suggested classification and its evidence.",
+        body: `<div class="layout"><div class="card"><span class="badge">Synthetic fixture · not live</span><h2 style="margin-top:16px">fb019 · Thornvault (g19)</h2><p><strong>Text:</strong> “¿Dónde cambio el idioma? I am stuck on this menu.”</p><p><strong>Source:</strong> synthetic_video_comment · <strong>Language:</strong> mixed:es+en · <strong>Platform:</strong> PC · <strong>Timestamp:</strong> 2025-11-16T00:15:54Z · <strong>Helpful votes:</strong> 70</p><p><strong>Category:</strong> ? Question · secondary label: ⚠ Complaint · <strong>Topic:</strong> multiplayer · <strong>Sentiment:</strong> neutral</p><label for="feedback-confidence"><strong>Illustrative confidence meter · low</strong></label><progress id="feedback-confidence" max="100" value="38">38%</progress><small>38% is a display-only synthetic example, not classifier accuracy or a measured model result. Human review required.</small><h3 style="margin-top:18px">Why this label</h3><blockquote>“¿Dónde cambio el idioma?”</blockquote><form onsubmit="location.hash='feedback-actions';return false"><div class="field"><label for="correction-label">Wrong label? Fix it</label><select id="correction-label"><option>comment</option><option selected>question</option><option>suggestion</option><option>complaint</option><option>critic</option></select></div><button class="button" type="submit">Save correction</button></form></div><div class="card soft"><h3>Review note</h3><p>This gold fixture intentionally keeps question as primary and complaint as secondary because “I am stuck” may indicate a problem. The topic label is a fixture field, not evidence that the game has a multiplayer issue.</p><p>Corrections must be reviewed and persisted by a developer-side workflow.</p></div></div>`
+      },
+      "feedback-actions": {
+        label: "Feedback next steps", eyebrow: "Draft outputs · human review", title: "Turn a label into a reviewable next step.",
+        intro: "All outputs are drafts. No issue, reply, FAQ, or post is created or sent automatically.",
+        body: `<div class="branch-grid"><div class="card"><h3>? Question · draft answer + FAQ</h3><p>“Open Settings → Controls to review the available bindings; confirm against the current build.”</p><p><strong>FAQ candidate:</strong> “How do I change controls in Iron Orchard?”</p></div><div class="card"><h3>⚠ Complaint · issue + response draft</h3><p><strong>Issue summary:</strong> Player reports a crash while loading. <strong>Severity:</strong> Needs triage; unverified.</p><p>“Thanks for reporting this. Please share the platform and approximate time through the studio’s support channel; don’t post account details here.”</p></div><div class="card"><h3>💡 Suggestion · idea card</h3><p>Add an optional tutorial for control timing. Effort: estimate medium. Impact: estimate medium; validate with players.</p></div><div class="card"><h3>✎ Critic · critique + content angle</h3><p>Repeated encounter openings may make the late boss predictable. Show how an encounter changes across attempts without claiming a confirmed defect.</p></div><div class="card"><h3>🗨 Comment · engagement idea</h3><p>Ask which map detail players noticed first; keep the prompt optional and spoiler-safe.</p></div><div class="card soft"><h3>Human review queue · low confidence</h3><p>fb019 is mixed-language, has primary question and secondary complaint labels, and needs a person to choose whether either label is useful. Preserve the original text and both candidate labels.</p><a class="button secondary" href="#feedback-detail">Review fb019</a></div></div>`
+      },
+      trending: {
+        label: "Trending fixture", eyebrow: "Topic activity · synthetic weeks", title: "Topic activity in this fixture.",
+        intro: "The CSV has no timestamps. Five groups of 60 rows are test cohorts, not calendar weeks.",
+        body: `<div class="card"><div class="row"><span class="badge">Synthetic fixture · not live</span><span class="badge">Last updated: no live fetch</span></div><table class="table" style="margin-top:14px"><tr><td>Restoration</td><td>8 → 10 → 12 → 14 → 16</td></tr><tr><td>Tactics</td><td>16 → 14 → 12 → 10 → 8</td></tr><tr><td>Performance</td><td>15 → 14 → 13 → 12 → 11</td></tr><tr><td>Soundtrack</td><td>16 → 16 → 15 → 14 → 13</td></tr><tr><td>Community</td><td>5 → 6 → 8 → 10 → 12</td></tr></table><p><strong>Data refreshed:</strong> Fixture data loaded for this demo. It is not live and has no refresh timestamp.</p><p>Live cache copy: “Last updated {date} at {time} UTC · cached.” Show “Data refreshed from {source} at {time} UTC” only after successful refresh.</p></div>`
+      },
+      compare: {
+        label: "Compare games", eyebrow: "Three-title comparison · synthetic", title: "Compare games side by side.",
+        intro: "Fixture leaders are highlighted per metric; they are not universal rankings.",
+        body: `<div class="card"><table class="table"><tr><td>Metric</td><td>Mosslight Harbor</td><td>Hollow Relay</td><td>Sproutbound</td><td>Fixture leader</td></tr><tr><td>Catalog rating / 10</td><td>8.0</td><td>6.0</td><td>7.7</td><td>Mosslight Harbor</td></tr><tr><td>Catalog rating count</td><td>201</td><td>29</td><td>116</td><td>Mosslight Harbor</td></tr><tr><td>Price</td><td>$14.99</td><td>$17.99</td><td>$15.99</td><td>Mosslight Harbor · lowest</td></tr><tr><td>Playtime hours</td><td>28.5</td><td>16.0</td><td>23.0</td><td>Mosslight Harbor · longest</td></tr><tr><td>CSV mean rating / 5</td><td>4.02</td><td>3.02</td><td>3.86</td><td>Mosslight Harbor</td></tr><tr><td>Recommended share</td><td>76%</td><td>52%</td><td>74%</td><td>Mosslight Harbor</td></tr><tr><td>Mean sentiment polarity</td><td>0.335</td><td>0.025</td><td>0.353</td><td>Sproutbound</td></tr></table><p>All values are synthetic fixture data. Leaders use visible labels, not color alone.</p></div>`
+      },
+      safety: {
+        label: "Ethics and safety", eyebrow: "Trust by design", title: "Keep the evidence and the decision visible.",
+        intro: "GameWiseMatch should make limitations clear and leave consequential actions with the user.",
+        body: `<div class="stack"><div class="card"><h3>Grounded in</h3><p>See source, evidence, and fetch time behind every recommendation. Missing evidence is labeled; fixtures are never live evidence.</p></div><div class="card"><h3>Classification confidence</h3><p>Intake confidence is a routing signal, not a calibrated probability. <a href="#vague-request">Not what I meant</a> lets you correct the request before research.</p></div><div class="card"><h3>Your approval comes first</h3><p>Nothing posts, schedules, exports, or sends until you approve it. Agent review is not your approval.</p></div><div class="card"><h3>Public data and privacy</h3><p>Use permitted public data only; do not store personal details from reviews or community posts. Account details are separate. Age values in this synthetic fixture are fictional.</p></div></div>`
+      },
+      "digest-review": {
+        label: "Weekly digest approval", eyebrow: "Pending · digest draft", title: "Review this digest before it is sent.",
+        intro: "This weekly strategy digest remains pending until you approve it. The displayed example is synthetic.",
+        body: `<div class="layout"><div class="card"><span class="badge">pending · not sent</span><h2 style="margin-top:16px">Your GameWiseMatch weekly strategy digest — week of Dec 7</h2><p>Hi Alex, here is the strategy activity for Northloop Games.</p><p><strong>Strategy:</strong> Mosslight Harbor restoration strategy<br><strong>Status:</strong> 1 item pending review<br><strong>What changed:</strong> Writer revised the restoration hook; Critic passed the synthetic fixture review.<br><strong>Evidence:</strong> Synthetic fixture g01_cp01 and g01_t01; not live sources.<br><strong>Limitations:</strong> No live source fetch occurred.</p><p>Nothing is published or exported until you approve each item.</p><div class="actions"><a class="button" href="#digest-sent">Approve and send</a><a class="button secondary" href="#digest-review">Edit digest</a><a class="button secondary" href="#dashboard">Reject draft</a></div></div><div class="card soft"><h3>State transition</h3><p>pending → approved → sent only after explicit approval and successful delivery. Rejected drafts are not sent.</p></div></div>`
+      },
+      "digest-sent": {
+        label: "Digest sent state", eyebrow: "Sent · demo state", title: "Digest marked sent.",
+        intro: "This prototype shows the success state only; it did not send an email.",
+        body: `<div class="card"><span class="badge live">sent · demo only</span><p>A production service must record the approver, approval time, message version, recipient, delivery result, and provider response before showing “Sent.”</p><a class="button secondary" href="#digest-review">Back to digest review</a></div>`
+      },
+      result: {
+        label: "Strategy results", eyebrow: "Mosslight Harbor · YouTube", title: "A plan grounded in your game and audience.",
+        intro: "Review the research, audience pattern, content pillars, and draft before approval.",
+        body: `<div class="layout"><div class="stack"><div class="card"><div class="row"><span class="badge">Synthetic fixture · not live</span><span class="badge">Critic passed first review</span></div><h2 style="margin-top:14px">Research notes</h2><p>The fixture describes a weatherworn harbor, boat repairs, tidepool exploration, and resident favors. These records are invented for this demo; they are not observations about real players or creators.</p><table class="table"><tr><td>Evidence</td><td>g01_cp01 · g01_t01 · g01</td></tr><tr><td>Source time</td><td>No live fetch; fixture timestamp not applicable</td></tr><tr><td>Limit</td><td>Synthetic test records only</td></tr></table></div>
+          <div class="card"><h2>Audience pattern: Mira Vale</h2><p>Fictional persona pattern—not an identified person. Prefers warm, specific discovery, short clips, relaxed first looks, and visible progress.</p></div>
+          <div class="card"><h2>Three content pillars</h2><ol class="list"><li>Small restorations</li><li>Quiet discoveries</li><li>Community choices</li></ol></div>
+          <div class="card"><h2>Week 1 · One Skiff, One Small Harbor Makeover</h2><p><strong>Hook:</strong> “A weatherworn boat is one small project. Here is what changes when we restore it.”</p><p>Show the skiff before repairs, walk through the repair, compare the finished boat and dock, then ask what viewers would restore.</p></div>
+          <div class="actions"><a class="button" href="#approval">Send for approval</a><a class="button secondary" href="#new-strategy">Edit request</a></div></div>
+          <div class="stack"><div class="card teal"><h3>Where this data comes from</h3><p>These are fictional product and research fixtures. A live result must show actual source names and fetch times.</p><span class="badge">Synthetic fixture · not live</span></div><div class="card"><h3>Four-week preview</h3><p>Week 1 · Skiff restoration<br>Week 2 · Dock before-and-after<br>Week 3 · Tidepool walk<br>Week 4 · Resident favor, spoiler-safe</p><p>All items remain unapproved.</p></div></div></div>`
+      },
+      approval: {
+        label: "Approval queue", eyebrow: "Human review required", title: "Your review comes before anything goes out.",
+        intro: "Check the content, evidence, and limitations. Nothing is exported or scheduled until you approve it.",
+        body: `<div class="layout"><div class="card"><div class="row"><span class="badge">Awaiting approval</span><span class="badge">Synthetic fixture · not live</span></div><h2 style="margin-top:16px">One Skiff, One Small Harbor Makeover</h2><p><strong>Format:</strong> YouTube video · <strong>Persona pattern:</strong> Mira Vale</p><p><strong>Hook:</strong> “A weatherworn boat is one small project. Here is what changes when we restore it.”</p><h3>Evidence and limitation</h3><p>Fixture IDs g01_cp01 and g01_t01. Synthetic records only; not live posts, trends, or evidence of actual audience demand.</p><h3>Critic review</h3><p>Clarity 9/10 · Persona fit 9/10 · Data grounding 9/10 · Originality 8/10. No blocking issues in this fixture scenario.</p>
+          <div class="actions"><a class="button" href="#approved">Approve this content</a><a class="button secondary" href="#new-strategy">Request edits</a><a class="button secondary" href="#dashboard">Reject</a></div></div>
+          <div class="card soft"><h3>Approval is not automatic</h3><p>Export remains unavailable until a human approval event is persisted. This prototype demonstrates the button flow but does not record an audit log.</p></div></div>`
+      },
+      approved: {
+        label: "Approval recorded", eyebrow: "Human decision", title: "Approved for export.",
+        intro: "This prototype shows the approved state. A real app must persist who approved what and when.",
+        body: `<div class="layout"><div class="card"><span class="badge live">Approved · demo state</span><h2 style="margin-top:16px">One Skiff, One Small Harbor Makeover</h2><p>Approval is recorded in this visual flow only. Export is shown as available after approval, but no content is sent anywhere.</p><div class="actions"><a class="button" href="#export-ready">View export-ready state</a><a class="button secondary" href="#dashboard">Return to dashboard</a></div></div><div class="card soft"><h3>Audit event (example)</h3><p>Reviewer: Alex Rivera<br>Action: Approved<br>Item: fixture-content-001<br>Timestamp: demo only</p></div></div>`
+      },
+      "export-ready": {
+        label: "Export-ready state", eyebrow: "Approved content", title: "Ready for your next step.",
+        intro: "The approval gate has been passed in this demo. No platform connection or publication happens here.",
+        body: `<div class="card"><h2>Export is available only after approval</h2><p>In production, export would create a downloadable draft or authorized handoff. Publishing and scheduling require their own explicit user action and connected account.</p><div class="actions"><a class="button" href="#dashboard">Back to dashboard</a><a class="button secondary" href="#settings">Account settings</a></div></div>`
+      },
+      settings: {
+        label: "Account settings", eyebrow: "Workspace preferences", title: "Set up your workspace your way.",
+        intro: "Manage your profile, security, accessibility, and data preferences.",
+        body: `<div class="layout"><div class="card"><h2>Profile and security</h2><div class="field"><label for="settings-name">Display name</label><input id="settings-name" value="Alex Rivera"></div><div class="field"><label for="settings-email">Account email</label><input id="settings-email" value="name@studio.example" disabled></div><p>Connected sign-in: Email. <a href="#sign-in">Manage sign-in methods</a></p><h2>Accessibility</h2><label class="checkline"><input type="checkbox" checked><span>Keep high-contrast focus indicators</span></label><label class="checkline"><input type="checkbox"><span>Reduce motion</span></label><label class="checkline"><input type="checkbox" checked><span>Show captions and text alternatives where available</span></label><h2>Data and privacy</h2><p>Research is limited to permitted public sources. Fixture mode is clearly labeled. <a href="#help">Read the data policy</a>.</p><div class="actions"><a class="button" href="#settings-saved">Save changes</a><a class="button secondary" href="#sign-out">Sign out</a><a class="button secondary" href="#delete-account">Delete account</a></div></div>
+          <div class="card soft"><h3>Account controls</h3><p>Real password changes, connected OAuth accounts, notification controls, data export, and account deletion need server-side implementation.</p></div></div>`
+      },
+      "settings-saved": {
+        label: "Settings saved", eyebrow: "Preferences", title: "Your settings are up to date.",
+        intro: "This is a visual success state only; no preference was persisted.",
+        body: `<div class="card"><p>Accessibility and profile changes would be saved to your authenticated account in production.</p><div class="actions"><a class="button" href="#settings">Back to settings</a><a class="button secondary" href="#dashboard">Dashboard</a></div></div>`
+      },
+      "sign-out": {
+        label: "Sign-out confirmation", eyebrow: "Account", title: "Sign out of GameWiseMatch?",
+        intro: "Unsaved edits may be lost. Your saved strategies will remain with your account.",
+        body: `<div class="card"><div class="actions"><a class="button" href="#landing">Sign out</a><a class="button secondary" href="#settings">Stay signed in</a></div><p>The sign-out link returns to the public landing screen in this prototype. Session revocation is developer-side.</p></div>`
+      },
+      "source-failed": {
+        label: "Failed source", eyebrow: "Research · Steam store page", title: "We couldn’t reach this source.",
+        intro: "The Steam page returned a rate-limit response. No live findings were added from it, and we have not filled the gap with invented research.",
+        body: `<div class="layout"><div class="card"><span class="badge error">Source unavailable · HTTP 429</span><h2 style="margin-top:16px">Research is paused for this source</h2><p>Respect the source’s retry timing. Do not retry before the provider allows it. The source, error state, and fetch time should remain visible in a live app.</p><div class="actions"><a class="button" href="#source-retry">Retry after the wait</a><a class="button secondary" href="#source-recovered">Continue with other available live sources</a><a class="button secondary" href="#source-fixture">Open synthetic fixture</a></div><p><a href="#dashboard">Return to dashboard</a></p></div>
+          <div class="card soft"><h3>Recovery choices</h3><ul class="list"><li>Wait and retry after the source permits access.</li><li>Continue only with other available live sources.</li><li>Use a synthetic fixture only in a clearly labeled demo/test path.</li></ul></div></div>`
+      },
+      "source-retry": {
+        label: "Retry after wait", eyebrow: "Research retry · demo state", title: "The source is still unavailable.",
+        intro: "The retry wait has passed in this demonstration, but the source continues to return HTTP 429. No data has been added.",
+        body: `<div class="card"><span class="badge error">Retry returned 429 · synthetic scenario</span><h2 style="margin-top:16px">We stopped instead of retrying repeatedly</h2><p>In production, respect Retry-After or provider guidance, apply bounded backoff, and stop after the allowed attempt. Continue with other permitted sources or show no-data state.</p><div class="actions"><a class="button" href="#source-recovered">Continue with other available live sources</a><a class="button secondary" href="#source-fixture">Open synthetic fixture</a></div></div>`
+      },
+      "source-recovered": {
+        label: "Source recovery", eyebrow: "Research continued", title: "Your plan can continue with available sources.",
+        intro: "Steam is still unavailable. This demo keeps that limitation visible and does not invent a Steam result.",
+        body: `<div class="card"><div class="row"><span class="badge live">Other live sources only · demo state</span><span class="badge error">Steam unavailable</span></div><h2 style="margin-top:16px">Partial research, clearly marked</h2><p>In production, the result would list each successful API source with its real timestamp and omit the failed source. If no permitted live source succeeds, pause or offer an explicitly labeled synthetic fixture—not a live-looking fallback.</p><div class="actions"><a class="button" href="#result">View result with source limitations</a><a class="button secondary" href="#source-fixture">Open synthetic fixture</a></div></div>`
+      },
+      "source-fixture": {
+        label: "Synthetic fixture fallback", eyebrow: "Demo/test data", title: "Synthetic fixture · not live data.",
+        intro: "This is invented test content shaped like a source response. It is not a fetched Steam page or a trend observation.",
+        body: `<div class="card"><h2>Fixture status</h2><table class="table"><tr><td>Source-shaped record</td><td>Steam public store product data</td></tr><tr><td>Live fetch</td><td>No</td></tr><tr><td>Timestamp</td><td>Not applicable</td></tr><tr><td>Allowed use</td><td>Tests and clearly labeled demonstration only</td></tr></table><div class="actions"><a class="button" href="#source-failed">Return to source failure</a><a class="button secondary" href="#dashboard">Dashboard</a></div></div>`
+      },
+      "vague-request": {
+        label: "Vague request", eyebrow: "Intake branch · needs clarification", title: "Let’s make that request actionable.",
+        intro: "“Make it better on all platforms.” doesn’t say which game or what outcome matters. Intake pauses before Research rather than guessing.",
+        body: `<div class="layout"><div class="card"><div class="step"><span class="dot warn"></span><div><b>Intake needs one answer</b><small>Confidence is too low to start evidence gathering. Research, Persona, Strategy, Writer, and Critic have not started.</small></div></div><div class="notice" style="margin-top:18px"><strong>Which game or niche and what outcome should this strategy focus on?</strong></div><div class="actions"><a class="button" href="#clarification">Answer and continue</a><a class="button secondary" href="#new-strategy">Edit my request</a></div></div><div class="card soft"><h3>Why ask first?</h3><p>It avoids inventing a game, goal, or platform. Only the minimum clarification needed is requested.</p></div></div>`
+      },
+      clarification: {
+        label: "Clarification answered", eyebrow: "Intake branch · request clarified", title: "Thanks. Now we have a useful starting point.",
+        intro: "Your answer: “Mosslight Harbor; introduce boat restoration to cozy-game players; YouTube.”",
+        body: `<div class="layout"><div class="card"><h2>Updated request</h2><table class="table"><tr><td>Game</td><td>Mosslight Harbor</td></tr><tr><td>Goal</td><td>Introduce boat restoration to cozy-game players</td></tr><tr><td>Platform</td><td>YouTube</td></tr><tr><td>Intake</td><td>Clarified · eligible to continue</td></tr></table><div class="actions"><a class="button" href="#new-strategy">Continue to strategy form</a><a class="button secondary" href="#result">View synthetic fixture example</a></div></div><div class="card soft"><h3>Next</h3><p>Research begins only after the user’s game, goal, and platform are clear. A live app must display actual connector status.</p></div></div>`
+      },
+      pricing: {
+        label: "Pricing", eyebrow: "Plans for different workflows", title: "Choose a plan that fits your workflow.",
+        intro: "Proposed pricing for discovery only. Validate costs, willingness-to-pay, and commercial data rights before launch.",
+        body: `<div class="branch-grid"><div class="card"><span class="badge">Starter</span><h2>$0 / month</h2><p>3 runs · 1 account</p><ul class="list"><li>Six workflow stages</li><li>Synthetic fixture catalog</li><li>Critic review</li><li>Approval before export</li></ul></div><div class="card"><span class="badge">Solo</span><h2>$19 / month</h2><p>20 runs · 1 account</p><ul class="list"><li>Saved strategies</li><li>Four-week calendars</li><li>Approved-content export</li><li>Source access subject to permission</li></ul></div><div class="card"><span class="badge">Studio</span><h2>$59 / month</h2><p>60 runs · up to 5 accounts</p><ul class="list"><li>Shared strategies</li><li>Team approval queue</li><li>Review history</li><li>Source access subject to permission</li></ul></div></div>`
+      },
+      help: {
+        label: "Help and data policy", eyebrow: "Clear answers", title: "What should you know about research?",
+        intro: "GameWiseMatch should make evidence, limitations, and human decisions easy to see.",
+        body: `<div class="stack"><div class="card"><h3>Where does research come from?</h3><p>Planned sources are IGDB game metadata, YouTube Data API public video metadata, and selected public Steam store facts if their terms permit access. Production source permissions are not yet established.</p></div><div class="card"><h3>What if a source is unavailable?</h3><p>The app should show the source and failure, respect retry timing, and continue only with available live sources. A synthetic fixture is allowed only as an explicitly labeled demo/test fallback.</p></div><div class="card"><h3>Are personas real people?</h3><p>No. Personas are fictional audience patterns, not identities or profiles of specific people.</p></div><div class="card"><h3>Can content be exported without approval?</h3><p>No. Human approval is required before export or scheduling. The prototype shows the intended gate but does not enforce it server-side.</p></div><div class="card"><h3>Does a strategy guarantee performance?</h3><p>No. A strategy is an evidence-informed hypothesis, not a promise of views, engagement, or sales.</p></div></div>`
+      },
+      "delete-account": {
+        label: "Delete account confirmation", eyebrow: "Account controls", title: "Delete this account?",
+        intro: "Account deletion should explain what data will be removed, what must be retained, and when deletion completes.",
+        body: `<div class="card"><div class="notice">This prototype does not delete accounts or data. A production delete action requires re-authentication, clear retention disclosures, and a confirmed server-side deletion workflow.</div><div class="actions"><button class="button" type="button" disabled>Confirm deletion unavailable in prototype</button><a class="button secondary" href="#settings">Keep my account</a></div></div>`
+      },
+      terms: {
+        label: "Terms of service", eyebrow: "Draft for course review", title: "Terms of service.",
+        intro: "These draft terms describe the intended GameWiseMatch experience and require legal review before any production launch.",
+        body: `<div class="stack"><div class="card"><h3>Using the service</h3><p>GameWiseMatch is a planning and review tool. You are responsible for the requests, materials, and final content you choose to use. Do not submit confidential information unless the deployed service expressly supports it.</p></div><div class="card"><h3>Research and generated content</h3><p>Research is limited to sources the service is permitted to access. Source availability and terms may change. The service must identify synthetic fixtures, disclose limitations, and must not represent fixtures as live observations. Generated suggestions are drafts, not guarantees of reach, engagement, revenue, or accuracy.</p></div><div class="card"><h3>Review and publication</h3><p>Content is not approved merely because an automated agent reviewed it. A person must approve each item before export or scheduling. You remain responsible for rights, claims, platform rules, and publication decisions.</p></div><div class="card"><h3>Accounts and plans</h3><p>Keep account credentials secure and provide accurate account information. Any paid plan, run limit, billing term, cancellation policy, and refund policy must be displayed before purchase; the prices shown in this prototype are proposals only.</p></div><div class="card"><h3>Availability and changes</h3><p>External providers may rate-limit or discontinue access. GameWiseMatch may show unavailable states and cannot promise uninterrupted access to third-party sources. These draft terms do not replace the final terms accepted in a deployed product.</p><p><a href="#privacy">Read the draft privacy notice</a>.</p></div></div>`
+      },
+      privacy: {
+        label: "Draft privacy notice", eyebrow: "Draft for course review", title: "Your account data and research are separate.",
+        intro: "This draft explains intended data handling. A deployed privacy notice must be reviewed against actual providers, regions, retention, and user rights.",
+        body: `<div class="stack"><div class="card"><h3>What this prototype collects</h3><p>The click-through prototype stores no account, form, or research data and sends no credentials or requests to an external API.</p></div><div class="card"><h3>What a deployed service would process</h3><p>Account details needed for authentication; workspace requests and saved strategies; source identifiers, response metadata, fetch times, and error states; and approval actions. The deployed service must publish its actual processors and purposes before sign-up.</p></div><div class="card"><h3>Public-source data</h3><p>GameWiseMatch intends to use only permitted public source data. It should minimize fields, avoid profiling individual community members, honor source terms and robots rules, and show provenance. Synthetic fixtures are test/demo records and must be visibly labeled.</p></div><div class="card"><h3>Retention, access, and deletion</h3><p>The production operator must disclose retention periods, account access/export options, deletion steps, legal exceptions, and how to contact the privacy team. Do not promise deletion until the implementation can carry it out.</p></div><div class="card"><h3>Security and contact</h3><p>Credentials and API secrets must be protected by the deployed authentication and server infrastructure. A real privacy notice must include the operator’s legal name, contact address, applicable rights, and effective date before account registration is enabled.</p><p><a href="#terms">Read the draft terms of service</a>.</p></div></div>`
+      },
+      "not-found": {
+        label: "Page not found", eyebrow: "404 · GameWiseMatch", title: "We can’t find that page.",
+        intro: "The link may have changed. Your strategies are still available from the dashboard.",
+        body: `<div class="card"><h2>Let’s get you back on track</h2><p>Choose a familiar destination or start a new strategy.</p><div class="actions"><a class="button" href="#dashboard">Back to dashboard</a><a class="button secondary" href="#new-strategy">Create a strategy</a></div></div>`
+      }
+    };
+    const picker = document.getElementById("screen-picker");
+    const screen = document.getElementById("screen");
+    const routeLabel = document.getElementById("current-route");
+    Object.entries(views).forEach(([key, view]) => {
+      const option = document.createElement("option");
+      option.value = key;
+      option.textContent = view.label;
+      picker.append(option);
+    });
+    picker.addEventListener("change", () => { location.hash = picker.value; });
+    function render() {
+      const key = location.hash.slice(1) || "landing";
+      const view = views[key] || views.landing;
+      picker.value = views[key] ? key : "landing";
+      routeLabel.textContent = view.label;
+      document.title = `${view.label} — GameWiseMatch prototype`;
+      screen.innerHTML = `<header class="screen-head"><div class="eyebrow">${view.eyebrow}</div><h1>${view.title}</h1><p class="lede">${view.intro}</p></header>${view.body}`;
+      screen.focus({ preventScroll: true });
+    }
+    window.addEventListener("hashchange", render);
+    render();
+  </script>
+</body>
+</html>
